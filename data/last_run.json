@@ -1,12 +1,12 @@
 {
  "_run": {
   "date": "2026-12-13",
-  "started": "2026-12-13T08:38:29+00:00"
+  "started": "2026-12-13T09:30:26+00:00"
  },
  "conda": {
   "added": 0,
   "rows": 0,
-  "seconds": 15.4,
+  "seconds": 10.9,
   "status": "ok",
   "updated": 0
  },
@@ -15,45 +15,47 @@
   "status": "ok"
  },
  "ga4": {
-  "message": "GOOGLE_SA_JSON not set",
+  "message": "RuntimeError: GOOGLE_SA_JSON is not valid JSON",
   "seconds": 0.0,
-  "status": "skipped"
+  "status": "error"
  },
  "github_public": {
-  "added": 4,
+  "added": 0,
   "rows": 223,
-  "seconds": 15.9,
+  "seconds": 16.3,
   "status": "ok",
   "updated": 0
  },
  "github_traffic": {
-  "added": 56,
+  "added": 0,
   "rows": 1958,
-  "seconds": 19.1,
+  "seconds": 21.6,
   "status": "ok",
   "updated": 0
  },
  "goatcounter": {
-  "message": "HTTPError: 404 Client Error: Not Found for url: https://complexsystemsintelligence.goatcounter.com/api/v0/stats/hits?start=2026-12-11&end=2026-12-13&limit=100&daily=true",
-  "seconds": 0.6,
-  "status": "error"
+  "added": 0,
+  "rows": 0,
+  "seconds": 1.8,
+  "status": "ok",
+  "updated": 0
  },
  "pypi": {
-  "added": 73,
+  "added": 0,
   "rows": 301,
-  "seconds": 17.9,
+  "seconds": 17.1,
   "status": "ok",
   "updated": 0
  },
  "search_console": {
-  "message": "GOOGLE_SA_JSON not set",
+  "message": "RuntimeError: GOOGLE_SA_JSON is not valid JSON",
   "seconds": 0.0,
-  "status": "skipped"
+  "status": "error"
  },
  "zenodo": {
   "added": 0,
   "rows": 152,
-  "seconds": 0.8,
+  "seconds": 1.2,
   "status": "ok",
   "updated": 0
  }
