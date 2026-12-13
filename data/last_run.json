@@ -1,0 +1,56 @@
+{
+ "_run": {
+  "date": "2026-12-13",
+  "started": "2026-12-13T07:38:58+00:00"
+ },
+ "conda": {
+  "added": 0,
+  "rows": 0,
+  "seconds": 9.8,
+  "status": "ok",
+  "updated": 0
+ },
+ "discovery": {
+  "repos": 29,
+  "status": "ok"
+ },
+ "ga4": {
+  "message": "GOOGLE_SA_JSON not set",
+  "seconds": 0.0,
+  "status": "skipped"
+ },
+ "github_public": {
+  "added": 219,
+  "rows": 219,
+  "seconds": 14.3,
+  "status": "ok",
+  "updated": 0
+ },
+ "github_traffic": {
+  "message": "GH_TRAFFIC_TOKEN not set",
+  "seconds": 0.0,
+  "status": "skipped"
+ },
+ "goatcounter": {
+  "message": "GOATCOUNTER_SITE / GOATCOUNTER_TOKEN not set",
+  "seconds": 0.0,
+  "status": "skipped"
+ },
+ "pypi": {
+  "added": 228,
+  "rows": 228,
+  "seconds": 16.8,
+  "status": "ok",
+  "updated": 0
+ },
+ "search_console": {
+  "message": "GOOGLE_SA_JSON not set",
+  "seconds": 0.0,
+  "status": "skipped"
+ },
+ "zenodo": {
+  "message": "HTTPError: 400 Client Error: BAD REQUEST for url: https://zenodo.org/api/records?q=ComplexSystemsIntelligence&size=100&all_versions=false&page=1",
+  "seconds": 0.3,
+  "status": "error"
+ }
+}

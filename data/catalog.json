@@ -1,0 +1,1104 @@
+{
+ "ComplexSystemsIntelligence": {
+  "asset_kinds": [],
+  "description": "Profile of the HUN-REN–PE Complex Systems Monitoring Research Group (AbonyiLab), University of Pannonia – www.abonyilab.com",
+  "full_name": "ComplexSystemsIntelligence/ComplexSystemsIntelligence",
+  "has_pages": false,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/ComplexSystemsIntelligence",
+  "name": "ComplexSystemsIntelligence",
+  "repo": {
+   "archived": false,
+   "description": "Profile of the HUN-REN–PE Complex Systems Monitoring Research Group (AbonyiLab), University of Pannonia – www.abonyilab.com",
+   "full_name": "ComplexSystemsIntelligence/ComplexSystemsIntelligence",
+   "has_pages": false,
+   "homepage": "",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/ComplexSystemsIntelligence",
+   "language": "",
+   "name": "ComplexSystemsIntelligence",
+   "topics": []
+  },
+  "stars": 0,
+  "topics": [],
+  "type": "other"
+ },
+ "adatbanyaszat": {
+  "asset_kinds": [
+   "book_epub",
+   "book_pdf"
+  ],
+  "description": "Adatbányászat – a hatékonyság eszköze. Nyílt egyetemi tankönyv Python-példákkal, interaktív gyakorló alkalmazásokkal és Colab-jegyzetfüzetekkel (Abonyi János, Pannon Egyetem, 2026)",
+  "full_name": "ComplexSystemsIntelligence/adatbanyaszat",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/adatbanyaszat",
+  "name": "adatbanyaszat",
+  "pages_url": "https://complexsystemsintelligence.github.io/adatbanyaszat/",
+  "repo": {
+   "archived": false,
+   "description": "Adatbányászat – a hatékonyság eszköze. Nyílt egyetemi tankönyv Python-példákkal, interaktív gyakorló alkalmazásokkal és Colab-jegyzetfüzetekkel (Abonyi János, Pannon Egyetem, 2026)",
+   "full_name": "ComplexSystemsIntelligence/adatbanyaszat",
+   "has_pages": true,
+   "homepage": "https://complexsystemsintelligence.github.io/adatbanyaszat/",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/adatbanyaszat",
+   "language": "HTML",
+   "name": "adatbanyaszat",
+   "pages_url": "https://complexsystemsintelligence.github.io/adatbanyaszat/",
+   "topics": [
+    "anomaly-detection",
+    "customer-analytics",
+    "data-mining",
+    "deep-learning",
+    "google-colab",
+    "hungarian",
+    "machine-learning",
+    "open-educational-resources",
+    "process-analytics",
+    "python",
+    "quarto",
+    "text-mining",
+    "textbook",
+    "time-series-analysis"
+   ]
+  },
+  "stars": 0,
+  "topics": [
+   "anomaly-detection",
+   "customer-analytics",
+   "data-mining",
+   "deep-learning",
+   "google-colab",
+   "hungarian",
+   "machine-learning",
+   "open-educational-resources",
+   "process-analytics",
+   "python",
+   "quarto",
+   "text-mining",
+   "textbook",
+   "time-series-analysis"
+  ],
+  "type": "book"
+ },
+ "alarmkit": {
+  "asset_kinds": [],
+  "description": "Data-driven alarm management in Python: KPIs, nuisance alarms, alarm design, floods, prediction, operator support (scikit-learn compatible) + open book",
+  "full_name": "ComplexSystemsIntelligence/alarmkit",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/alarmkit",
+  "name": "alarmkit",
+  "pages_url": "https://complexsystemsintelligence.github.io/alarmkit/",
+  "repo": {
+   "archived": false,
+   "description": "Data-driven alarm management in Python: KPIs, nuisance alarms, alarm design, floods, prediction, operator support (scikit-learn compatible) + open book",
+   "full_name": "ComplexSystemsIntelligence/alarmkit",
+   "has_pages": true,
+   "homepage": "",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/alarmkit",
+   "language": "Python",
+   "name": "alarmkit",
+   "pages_url": "https://complexsystemsintelligence.github.io/alarmkit/",
+   "topics": []
+  },
+  "stars": 0,
+  "topics": [],
+  "type": "book"
+ },
+ "biztonsagkritikus-rendszerek": {
+  "asset_kinds": [
+   "book_epub",
+   "book_pdf"
+  ],
+  "description": "Biztonságkritikus rendszerek – nyílt tankönyv: kézikönyv és gyakorlati útmutató a kockázatról, a megbízhatóságról és a funkcionális biztonságról (web, PDF, EPUB, böngészős alkalmazások, Colab-notebookok)",
+  "full_name": "ComplexSystemsIntelligence/biztonsagkritikus-rendszerek",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/biztonsagkritikus-rendszerek",
+  "name": "biztonsagkritikus-rendszerek",
+  "pages_url": "https://complexsystemsintelligence.github.io/biztonsagkritikus-rendszerek/",
+  "repo": {
+   "archived": false,
+   "description": "Biztonságkritikus rendszerek – nyílt tankönyv: kézikönyv és gyakorlati útmutató a kockázatról, a megbízhatóságról és a funkcionális biztonságról (web, PDF, EPUB, böngészős alkalmazások, Colab-notebookok)",
+   "full_name": "ComplexSystemsIntelligence/biztonsagkritikus-rendszerek",
+   "has_pages": true,
+   "homepage": "https://complexsystemsintelligence.github.io/biztonsagkritikus-rendszerek/",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/biztonsagkritikus-rendszerek",
+   "language": "HTML",
+   "name": "biztonsagkritikus-rendszerek",
+   "pages_url": "https://complexsystemsintelligence.github.io/biztonsagkritikus-rendszerek/",
+   "topics": [
+    "fault-tree-analysis",
+    "functional-safety",
+    "hazop",
+    "iec-61508",
+    "open-textbook",
+    "quarto",
+    "reliability-engineering",
+    "risk-assessment",
+    "safety-critical-systems",
+    "stpa"
+   ]
+  },
+  "stars": 0,
+  "topics": [
+   "fault-tree-analysis",
+   "functional-safety",
+   "hazop",
+   "iec-61508",
+   "open-textbook",
+   "quarto",
+   "reliability-engineering",
+   "risk-assessment",
+   "safety-critical-systems",
+   "stpa"
+  ],
+  "type": "book"
+ },
+ "complexsystemsintelligence.github.io": {
+  "asset_kinds": [],
+  "description": "Landing page of Complex Systems Intelligence – open textbooks, research software and data of the HUN-REN–PE Complex Systems Monitoring Research Group (www.abonyilab.com)",
+  "full_name": "ComplexSystemsIntelligence/complexsystemsintelligence.github.io",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/complexsystemsintelligence.github.io",
+  "name": "complexsystemsintelligence.github.io",
+  "pages_url": "https://complexsystemsintelligence.github.io/",
+  "repo": {
+   "archived": false,
+   "description": "Landing page of Complex Systems Intelligence – open textbooks, research software and data of the HUN-REN–PE Complex Systems Monitoring Research Group (www.abonyilab.com)",
+   "full_name": "ComplexSystemsIntelligence/complexsystemsintelligence.github.io",
+   "has_pages": true,
+   "homepage": "",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/complexsystemsintelligence.github.io",
+   "language": "HTML",
+   "name": "complexsystemsintelligence.github.io",
+   "pages_url": "https://complexsystemsintelligence.github.io/",
+   "topics": []
+  },
+  "stars": 0,
+  "topics": [],
+  "type": "portal"
+ },
+ "easyiec": {
+  "asset_kinds": [
+   "book_epub",
+   "book_pdf",
+   "sdist",
+   "wheel"
+  ],
+  "description": "Interactive evolutionary computation in Python with human, simulated and AI (LLM/VLM) evaluators: EASY-IEC successor, 15 strategies, risk-controlled hybrid evaluation, validation tools; companion book",
+  "full_name": "ComplexSystemsIntelligence/easyiec",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/easyiec",
+  "name": "easyiec",
+  "pages_url": "https://complexsystemsintelligence.github.io/easyiec/",
+  "pypi": "easyiec",
+  "repo": {
+   "archived": false,
+   "description": "Interactive evolutionary computation in Python with human, simulated and AI (LLM/VLM) evaluators: EASY-IEC successor, 15 strategies, risk-controlled hybrid evaluation, validation tools; companion book",
+   "full_name": "ComplexSystemsIntelligence/easyiec",
+   "has_pages": true,
+   "homepage": "https://complexsystemsintelligence.github.io/easyiec",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/easyiec",
+   "language": "Python",
+   "name": "easyiec",
+   "pages_url": "https://complexsystemsintelligence.github.io/easyiec/",
+   "topics": [
+    "bayesian-optimization",
+    "claude",
+    "evolution-strategies",
+    "evolutionary-art",
+    "human-in-the-loop",
+    "interactive-evolutionary-computation",
+    "llm-as-a-judge",
+    "preference-learning",
+    "python",
+    "vision-language-models"
+   ]
+  },
+  "stars": 0,
+  "topics": [
+   "bayesian-optimization",
+   "claude",
+   "evolution-strategies",
+   "evolutionary-art",
+   "human-in-the-loop",
+   "interactive-evolutionary-computation",
+   "llm-as-a-judge",
+   "preference-learning",
+   "python",
+   "vision-language-models"
+  ],
+  "type": "package"
+ },
+ "eqdisco": {
+  "asset_kinds": [
+   "book_epub",
+   "book_pdf",
+   "sdist",
+   "wheel"
+  ],
+  "description": "eqdisco: equation discovery, symbolic regression and genetic programming in Python (successor of the GP-OLS MATLAB toolbox) with a companion book",
+  "full_name": "ComplexSystemsIntelligence/eqdisco",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/eqdisco",
+  "name": "eqdisco",
+  "pages_url": "https://complexsystemsintelligence.github.io/eqdisco/",
+  "pypi": "eqdisco",
+  "repo": {
+   "archived": false,
+   "description": "eqdisco: equation discovery, symbolic regression and genetic programming in Python (successor of the GP-OLS MATLAB toolbox) with a companion book",
+   "full_name": "ComplexSystemsIntelligence/eqdisco",
+   "has_pages": true,
+   "homepage": "https://complexsystemsintelligence.github.io/eqdisco/",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/eqdisco",
+   "language": "TeX",
+   "name": "eqdisco",
+   "pages_url": "https://complexsystemsintelligence.github.io/eqdisco/",
+   "topics": [
+    "equation-discovery",
+    "genetic-programming",
+    "interpretable-ml",
+    "python",
+    "sindy",
+    "symbolic-regression",
+    "system-identification"
+   ]
+  },
+  "stars": 0,
+  "topics": [
+   "equation-discovery",
+   "genetic-programming",
+   "interpretable-ml",
+   "python",
+   "sindy",
+   "symbolic-regression",
+   "system-identification"
+  ],
+  "type": "package"
+ },
+ "erasmus-network": {
+  "asset_kinds": [],
+  "description": "Multilayer, longitudinal and spatial Erasmus mobility network of European HEIs 2008-2024",
+  "full_name": "ComplexSystemsIntelligence/erasmus-network",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/erasmus-network",
+  "name": "erasmus-network",
+  "pages_url": "https://complexsystemsintelligence.github.io/erasmus-network/",
+  "repo": {
+   "archived": false,
+   "description": "Multilayer, longitudinal and spatial Erasmus mobility network of European HEIs 2008-2024",
+   "full_name": "ComplexSystemsIntelligence/erasmus-network",
+   "has_pages": true,
+   "homepage": "",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/erasmus-network",
+   "language": "Python",
+   "name": "erasmus-network",
+   "pages_url": "https://complexsystemsintelligence.github.io/erasmus-network/",
+   "topics": []
+  },
+  "stars": 0,
+  "topics": [],
+  "type": "book"
+ },
+ "fuzzyclust": {
+  "asset_kinds": [
+   "book_epub",
+   "book_pdf",
+   "sdist",
+   "wheel"
+  ],
+  "description": "Fuzzy clustering and data analysis in Python: FCM, Gustafson–Kessel, Gath–Geva, validity, visualization, model identification, time series. Successor of the MATLAB Fuzzy Clustering and Data Analysis Toolbox.",
+  "full_name": "ComplexSystemsIntelligence/fuzzyclust",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/fuzzyclust",
+  "name": "fuzzyclust",
+  "pages_url": "https://complexsystemsintelligence.github.io/fuzzyclust/",
+  "pypi": "fuzzyclust",
+  "repo": {
+   "archived": false,
+   "description": "Fuzzy clustering and data analysis in Python: FCM, Gustafson–Kessel, Gath–Geva, validity, visualization, model identification, time series. Successor of the MATLAB Fuzzy Clustering and Data Analysis Toolbox.",
+   "full_name": "ComplexSystemsIntelligence/fuzzyclust",
+   "has_pages": true,
+   "homepage": "https://complexsystemsintelligence.github.io/fuzzyclust/",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/fuzzyclust",
+   "language": "Python",
+   "name": "fuzzyclust",
+   "pages_url": "https://complexsystemsintelligence.github.io/fuzzyclust/",
+   "topics": [
+    "clustering",
+    "data-analysis",
+    "fuzzy-c-means",
+    "fuzzy-clustering",
+    "fuzzy-logic",
+    "machine-learning",
+    "python",
+    "scikit-learn",
+    "takagi-sugeno",
+    "time-series-segmentation"
+   ]
+  },
+  "stars": 0,
+  "topics": [
+   "clustering",
+   "data-analysis",
+   "fuzzy-c-means",
+   "fuzzy-clustering",
+   "fuzzy-logic",
+   "machine-learning",
+   "python",
+   "scikit-learn",
+   "takagi-sugeno",
+   "time-series-segmentation"
+  ],
+  "type": "package"
+ },
+ "gkgnet": {
+  "asset_kinds": [
+   "book_epub",
+   "book_pdf",
+   "sdist",
+   "wheel"
+  ],
+  "description": "Networks of news attention from the GDELT Global Knowledge Graph on Google BigQuery: SDG lens, mapping-aware interlinkages, time series, multilayer and hypergraph analysis; companion book",
+  "full_name": "ComplexSystemsIntelligence/gkgnet",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/gkgnet",
+  "name": "gkgnet",
+  "pages_url": "https://complexsystemsintelligence.github.io/gkgnet/",
+  "pypi": "gkgnet",
+  "repo": {
+   "archived": false,
+   "description": "Networks of news attention from the GDELT Global Knowledge Graph on Google BigQuery: SDG lens, mapping-aware interlinkages, time series, multilayer and hypergraph analysis; companion book",
+   "full_name": "ComplexSystemsIntelligence/gkgnet",
+   "has_pages": true,
+   "homepage": "",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/gkgnet",
+   "language": "TeX",
+   "name": "gkgnet",
+   "pages_url": "https://complexsystemsintelligence.github.io/gkgnet/",
+   "topics": []
+  },
+  "stars": 0,
+  "topics": [],
+  "type": "package"
+ },
+ "graphclust": {
+  "asset_kinds": [
+   "book_epub",
+   "book_pdf",
+   "sdist",
+   "wheel"
+  ],
+  "description": "Graph-based clustering and data visualization in Python: open book and pip package",
+  "full_name": "ComplexSystemsIntelligence/graphclust",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/graphclust",
+  "name": "graphclust",
+  "pages_url": "https://complexsystemsintelligence.github.io/graphclust/",
+  "pypi": "graphclust",
+  "repo": {
+   "archived": false,
+   "description": "Graph-based clustering and data visualization in Python: open book and pip package",
+   "full_name": "ComplexSystemsIntelligence/graphclust",
+   "has_pages": true,
+   "homepage": "https://complexsystemsintelligence.github.io/graphclust/",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/graphclust",
+   "language": "TeX",
+   "name": "graphclust",
+   "pages_url": "https://complexsystemsintelligence.github.io/graphclust/",
+   "topics": [
+    "clustering",
+    "data-visualization",
+    "dimensionality-reduction",
+    "graph-clustering",
+    "hdbscan",
+    "neural-gas",
+    "open-book",
+    "python",
+    "scikit-learn",
+    "umap"
+   ]
+  },
+  "stars": 0,
+  "topics": [
+   "clustering",
+   "data-visualization",
+   "dimensionality-reduction",
+   "graph-clustering",
+   "hdbscan",
+   "neural-gas",
+   "open-book",
+   "python",
+   "scikit-learn",
+   "umap"
+  ],
+  "type": "package"
+ },
+ "hatvis": {
+  "asset_kinds": [
+   "book_epub",
+   "book_pdf",
+   "sdist",
+   "wheel"
+  ],
+  "description": "Hypergraph analysis and visualization toolbox for Python, with documentation and the companion book",
+  "full_name": "ComplexSystemsIntelligence/hatvis",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/hatvis",
+  "name": "hatvis",
+  "pages_url": "https://complexsystemsintelligence.github.io/hatvis/",
+  "pypi": "hatvis",
+  "repo": {
+   "archived": false,
+   "description": "Hypergraph analysis and visualization toolbox for Python, with documentation and the companion book",
+   "full_name": "ComplexSystemsIntelligence/hatvis",
+   "has_pages": true,
+   "homepage": "https://complexsystemsintelligence.github.io/hatvis",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/hatvis",
+   "language": "TeX",
+   "name": "hatvis",
+   "pages_url": "https://complexsystemsintelligence.github.io/hatvis/",
+   "topics": [
+    "higher-order-networks",
+    "hypergraph",
+    "hypergraph-visualization",
+    "network-science",
+    "python"
+   ]
+  },
+  "stars": 0,
+  "topics": [
+   "higher-order-networks",
+   "hypergraph",
+   "hypergraph-visualization",
+   "network-science",
+   "python"
+  ],
+  "type": "package"
+ },
+ "hingekit": {
+  "asset_kinds": [
+   "book_epub",
+   "book_pdf",
+   "sdist",
+   "wheel"
+  ],
+  "description": "Hinging hyperplane models from identification to use: trees, sums, classification, constraints, exact analysis, fuzzy reading, dynamic models, predictive control and MLOps. With a companion book.",
+  "full_name": "ComplexSystemsIntelligence/hingekit",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/hingekit",
+  "name": "hingekit",
+  "pages_url": "https://complexsystemsintelligence.github.io/hingekit/",
+  "pypi": "hingekit",
+  "repo": {
+   "archived": false,
+   "description": "Hinging hyperplane models from identification to use: trees, sums, classification, constraints, exact analysis, fuzzy reading, dynamic models, predictive control and MLOps. With a companion book.",
+   "full_name": "ComplexSystemsIntelligence/hingekit",
+   "has_pages": true,
+   "homepage": "https://complexsystemsintelligence.github.io/hingekit/",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/hingekit",
+   "language": "Python",
+   "name": "hingekit",
+   "pages_url": "https://complexsystemsintelligence.github.io/hingekit/",
+   "topics": [
+    "hinging-hyperplanes",
+    "interpretable-machine-learning",
+    "model-predictive-control",
+    "piecewise-linear",
+    "python",
+    "scikit-learn",
+    "system-identification"
+   ]
+  },
+  "stars": 0,
+  "topics": [
+   "hinging-hyperplanes",
+   "interpretable-machine-learning",
+   "model-predictive-control",
+   "piecewise-linear",
+   "python",
+   "scikit-learn",
+   "system-identification"
+  ],
+  "type": "package"
+ },
+ "llm-ontology-feedback": {
+  "asset_kinds": [],
+  "description": "Prompts, ontology, code and aggregated results for ontology-guided LLM analysis of textual feedback (traceable problem priorities)",
+  "full_name": "ComplexSystemsIntelligence/llm-ontology-feedback",
+  "has_pages": false,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/llm-ontology-feedback",
+  "name": "llm-ontology-feedback",
+  "repo": {
+   "archived": false,
+   "description": "Prompts, ontology, code and aggregated results for ontology-guided LLM analysis of textual feedback (traceable problem priorities)",
+   "full_name": "ComplexSystemsIntelligence/llm-ontology-feedback",
+   "has_pages": false,
+   "homepage": "",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/llm-ontology-feedback",
+   "language": "Python",
+   "name": "llm-ontology-feedback",
+   "topics": []
+  },
+  "stars": 0,
+  "topics": [],
+  "type": "other"
+ },
+ "mi-kommunikacio": {
+  "asset_kinds": [],
+  "description": "MI a kommunikációban – kézikönyv és gyakorlati útmutató (Pannon Egyetem, nyílt tankönyv)",
+  "full_name": "ComplexSystemsIntelligence/mi-kommunikacio",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/mi-kommunikacio",
+  "name": "mi-kommunikacio",
+  "pages_url": "https://complexsystemsintelligence.github.io/mi-kommunikacio/",
+  "repo": {
+   "archived": false,
+   "description": "MI a kommunikációban – kézikönyv és gyakorlati útmutató (Pannon Egyetem, nyílt tankönyv)",
+   "full_name": "ComplexSystemsIntelligence/mi-kommunikacio",
+   "has_pages": true,
+   "homepage": "https://complexsystemsintelligence.github.io/mi-kommunikacio/",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/mi-kommunikacio",
+   "language": "HTML",
+   "name": "mi-kommunikacio",
+   "pages_url": "https://complexsystemsintelligence.github.io/mi-kommunikacio/",
+   "topics": [
+    "communication",
+    "data-science",
+    "generative-ai",
+    "open-educational-resources",
+    "pannon-egyetem",
+    "quarto",
+    "textbook"
+   ]
+  },
+  "stars": 0,
+  "topics": [
+   "communication",
+   "data-science",
+   "generative-ai",
+   "open-educational-resources",
+   "pannon-egyetem",
+   "quarto",
+   "textbook"
+  ],
+  "type": "book"
+ },
+ "modellalapu-donteshozas": {
+  "asset_kinds": [
+   "book_epub",
+   "book_pdf"
+  ],
+  "description": "Modellalapú döntéshozatal – nyílt tankönyv és Döntési műhely: gondolkodási eszközök, többkritériumos módszerek, bizonytalanság, dinamikus és társas modellek (web, PDF, EPUB, böngészős alkalmazások, Excel, Colab)",
+  "full_name": "ComplexSystemsIntelligence/modellalapu-donteshozas",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/modellalapu-donteshozas",
+  "name": "modellalapu-donteshozas",
+  "pages_url": "https://complexsystemsintelligence.github.io/modellalapu-donteshozas/",
+  "repo": {
+   "archived": false,
+   "description": "Modellalapú döntéshozatal – nyílt tankönyv és Döntési műhely: gondolkodási eszközök, többkritériumos módszerek, bizonytalanság, dinamikus és társas modellek (web, PDF, EPUB, böngészős alkalmazások, Excel, Colab)",
+   "full_name": "ComplexSystemsIntelligence/modellalapu-donteshozas",
+   "has_pages": true,
+   "homepage": "https://complexsystemsintelligence.github.io/modellalapu-donteshozas/",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/modellalapu-donteshozas",
+   "language": "HTML",
+   "name": "modellalapu-donteshozas",
+   "pages_url": "https://complexsystemsintelligence.github.io/modellalapu-donteshozas/",
+   "topics": [
+    "ahp",
+    "decision-analysis",
+    "decision-making",
+    "game-theory",
+    "hungarian",
+    "mcda",
+    "model-thinking",
+    "monte-carlo-simulation",
+    "multi-criteria-decision-analysis",
+    "open-educational-resources",
+    "open-textbook",
+    "quarto",
+    "university-of-pannonia"
+   ]
+  },
+  "stars": 0,
+  "topics": [
+   "ahp",
+   "decision-analysis",
+   "decision-making",
+   "game-theory",
+   "hungarian",
+   "mcda",
+   "model-thinking",
+   "monte-carlo-simulation",
+   "multi-criteria-decision-analysis",
+   "open-educational-resources",
+   "open-textbook",
+   "quarto",
+   "university-of-pannonia"
+  ],
+  "type": "book"
+ },
+ "mvtsa": {
+  "asset_kinds": [
+   "book_epub",
+   "book_pdf",
+   "sdist",
+   "wheel"
+  ],
+  "description": "Segmentation, warping and clustering of multivariate time series in Python - package, documentation and open book",
+  "full_name": "ComplexSystemsIntelligence/mvtsa",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/mvtsa",
+  "name": "mvtsa",
+  "pages_url": "https://complexsystemsintelligence.github.io/mvtsa/",
+  "pypi": "mvtsa",
+  "repo": {
+   "archived": false,
+   "description": "Segmentation, warping and clustering of multivariate time series in Python - package, documentation and open book",
+   "full_name": "ComplexSystemsIntelligence/mvtsa",
+   "has_pages": true,
+   "homepage": "https://complexsystemsintelligence.github.io/mvtsa/",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/mvtsa",
+   "language": "TeX",
+   "name": "mvtsa",
+   "pages_url": "https://complexsystemsintelligence.github.io/mvtsa/",
+   "topics": [
+    "change-point-detection",
+    "dynamic-time-warping",
+    "multivariate-time-series",
+    "open-book",
+    "principal-component-analysis",
+    "process-monitoring",
+    "python",
+    "time-series",
+    "time-series-clustering",
+    "time-series-segmentation"
+   ]
+  },
+  "stars": 0,
+  "topics": [
+   "change-point-detection",
+   "dynamic-time-warping",
+   "multivariate-time-series",
+   "open-book",
+   "principal-component-analysis",
+   "process-monitoring",
+   "python",
+   "time-series",
+   "time-series-clustering",
+   "time-series-segmentation"
+  ],
+  "type": "package"
+ },
+ "nocad": {
+  "asset_kinds": [
+   "book_epub",
+   "book_pdf",
+   "sdist",
+   "wheel"
+  ],
+  "description": "nocad: network-based controllability and observability analysis of dynamical systems in Python (successor of the NOCAD MATLAB toolbox) with a companion book",
+  "full_name": "ComplexSystemsIntelligence/nocad",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/nocad",
+  "name": "nocad",
+  "pages_url": "https://complexsystemsintelligence.github.io/nocad/",
+  "pypi": "nocad",
+  "repo": {
+   "archived": false,
+   "description": "nocad: network-based controllability and observability analysis of dynamical systems in Python (successor of the NOCAD MATLAB toolbox) with a companion book",
+   "full_name": "ComplexSystemsIntelligence/nocad",
+   "has_pages": true,
+   "homepage": "https://complexsystemsintelligence.github.io/nocad/",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/nocad",
+   "language": "TeX",
+   "name": "nocad",
+   "pages_url": "https://complexsystemsintelligence.github.io/nocad/",
+   "topics": [
+    "controllability",
+    "network-science",
+    "networkx",
+    "observability",
+    "python",
+    "structural-controllability"
+   ]
+  },
+  "stars": 0,
+  "topics": [
+   "controllability",
+   "network-science",
+   "networkx",
+   "observability",
+   "python",
+   "structural-controllability"
+  ],
+  "type": "package"
+ },
+ "oejts-embedding-axes": {
+  "asset_kinds": [],
+  "description": "Bipolar psychological item contrasts predict held-out item statistics in language-model embedding space: data, code and results dashboard",
+  "full_name": "ComplexSystemsIntelligence/oejts-embedding-axes",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/oejts-embedding-axes",
+  "name": "oejts-embedding-axes",
+  "pages_url": "https://complexsystemsintelligence.github.io/oejts-embedding-axes/",
+  "repo": {
+   "archived": false,
+   "description": "Bipolar psychological item contrasts predict held-out item statistics in language-model embedding space: data, code and results dashboard",
+   "full_name": "ComplexSystemsIntelligence/oejts-embedding-axes",
+   "has_pages": true,
+   "homepage": "https://complexsystemsintelligence.github.io/oejts-embedding-axes/",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/oejts-embedding-axes",
+   "language": "Jupyter Notebook",
+   "name": "oejts-embedding-axes",
+   "pages_url": "https://complexsystemsintelligence.github.io/oejts-embedding-axes/",
+   "topics": [
+    "item-development",
+    "language-model-embeddings",
+    "oejts",
+    "psychometrics",
+    "reproducibility",
+    "semantic-geometry"
+   ]
+  },
+  "stars": 0,
+  "topics": [
+   "item-development",
+   "language-model-embeddings",
+   "oejts",
+   "psychometrics",
+   "reproducibility",
+   "semantic-geometry"
+  ],
+  "type": "book"
+ },
+ "rendezvenynaptar": {
+  "asset_kinds": [
+   "other"
+  ],
+  "description": "Egyetemi rendezvénynaptár – a „Vibe coding és hatékony szoftverfejlesztés MI-ágensekkel” tankönyv mintaprojektje (modulonkénti címkékkel)",
+  "full_name": "ComplexSystemsIntelligence/rendezvenynaptar",
+  "has_pages": false,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/rendezvenynaptar",
+  "name": "rendezvenynaptar",
+  "repo": {
+   "archived": false,
+   "description": "Egyetemi rendezvénynaptár – a „Vibe coding és hatékony szoftverfejlesztés MI-ágensekkel” tankönyv mintaprojektje (modulonkénti címkékkel)",
+   "full_name": "ComplexSystemsIntelligence/rendezvenynaptar",
+   "has_pages": false,
+   "homepage": "",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/rendezvenynaptar",
+   "language": "Python",
+   "name": "rendezvenynaptar",
+   "topics": []
+  },
+  "stars": 0,
+  "topics": [],
+  "type": "other"
+ },
+ "rendszermernokseg": {
+  "asset_kinds": [
+   "book_epub",
+   "book_pdf"
+  ],
+  "description": "Rendszermérnöki ismeretek és módszerek – Ötlettől a működő rendszerig a V-modell mentén: nyílt tankönyv és gyakorlati útmutató (Pannon Egyetem, Abonyi János)",
+  "full_name": "ComplexSystemsIntelligence/rendszermernokseg",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/rendszermernokseg",
+  "name": "rendszermernokseg",
+  "pages_url": "https://complexsystemsintelligence.github.io/rendszermernokseg/",
+  "repo": {
+   "archived": false,
+   "description": "Rendszermérnöki ismeretek és módszerek – Ötlettől a működő rendszerig a V-modell mentén: nyílt tankönyv és gyakorlati útmutató (Pannon Egyetem, Abonyi János)",
+   "full_name": "ComplexSystemsIntelligence/rendszermernokseg",
+   "has_pages": true,
+   "homepage": "https://complexsystemsintelligence.github.io/rendszermernokseg/",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/rendszermernokseg",
+   "language": "Jupyter Notebook",
+   "name": "rendszermernokseg",
+   "pages_url": "https://complexsystemsintelligence.github.io/rendszermernokseg/",
+   "topics": [
+    "human-systems-integration",
+    "hungarian",
+    "open-educational-resources",
+    "open-textbook",
+    "quality-engineering",
+    "quarto",
+    "reliability-engineering",
+    "requirements-engineering",
+    "systems-engineering",
+    "textbook",
+    "university-of-pannonia",
+    "v-model"
+   ]
+  },
+  "stars": 0,
+  "topics": [
+   "human-systems-integration",
+   "hungarian",
+   "open-educational-resources",
+   "open-textbook",
+   "quality-engineering",
+   "quarto",
+   "reliability-engineering",
+   "requirements-engineering",
+   "systems-engineering",
+   "textbook",
+   "university-of-pannonia",
+   "v-model"
+  ],
+  "type": "book"
+ },
+ "spmviz": {
+  "asset_kinds": [
+   "book_epub",
+   "book_pdf",
+   "sdist",
+   "wheel"
+  ],
+  "description": "Mining and visualizing frequent sequences in Python: sequential pattern mining, network-based visualization of frequent sequences (NBVFS), trees, flows and maps; companion book",
+  "full_name": "ComplexSystemsIntelligence/spmviz",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/spmviz",
+  "name": "spmviz",
+  "pages_url": "https://complexsystemsintelligence.github.io/spmviz/",
+  "pypi": "spmviz",
+  "repo": {
+   "archived": false,
+   "description": "Mining and visualizing frequent sequences in Python: sequential pattern mining, network-based visualization of frequent sequences (NBVFS), trees, flows and maps; companion book",
+   "full_name": "ComplexSystemsIntelligence/spmviz",
+   "has_pages": true,
+   "homepage": "https://complexsystemsintelligence.github.io/spmviz/",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/spmviz",
+   "language": "Python",
+   "name": "spmviz",
+   "pages_url": "https://complexsystemsintelligence.github.io/spmviz/",
+   "topics": [
+    "data-visualization",
+    "event-logs",
+    "frequent-sequences",
+    "network-visualization",
+    "networkx",
+    "open-book",
+    "prefixspan",
+    "process-mining",
+    "python",
+    "sequential-pattern-mining"
+   ]
+  },
+  "stars": 0,
+  "topics": [
+   "data-visualization",
+   "event-logs",
+   "frequent-sequences",
+   "network-visualization",
+   "networkx",
+   "open-book",
+   "prefixspan",
+   "process-mining",
+   "python",
+   "sequential-pattern-mining"
+  ],
+  "type": "package"
+ },
+ "srdkit": {
+  "asset_kinds": [
+   "book_epub",
+   "book_pdf",
+   "sdist",
+   "wheel"
+  ],
+  "description": "Sum of ranking differences (SRD) in Python: exact null distributions, validation, the SRD family (DnE/DnM, uSRD, P-SRD, NMF-SRD), MCDM consensus, visualization; companion book",
+  "full_name": "ComplexSystemsIntelligence/srdkit",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/srdkit",
+  "name": "srdkit",
+  "pages_url": "https://complexsystemsintelligence.github.io/srdkit/",
+  "pypi": "srdkit",
+  "repo": {
+   "archived": false,
+   "description": "Sum of ranking differences (SRD) in Python: exact null distributions, validation, the SRD family (DnE/DnM, uSRD, P-SRD, NMF-SRD), MCDM consensus, visualization; companion book",
+   "full_name": "ComplexSystemsIntelligence/srdkit",
+   "has_pages": true,
+   "homepage": "",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/srdkit",
+   "language": "Python",
+   "name": "srdkit",
+   "pages_url": "https://complexsystemsintelligence.github.io/srdkit/",
+   "topics": []
+  },
+  "stars": 0,
+  "topics": [],
+  "type": "package"
+ },
+ "survml": {
+  "asset_kinds": [
+   "book_pdf",
+   "sdist",
+   "wheel"
+  ],
+  "description": "Integrated survival analysis and machine learning inPython",
+  "full_name": "ComplexSystemsIntelligence/survml",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/survml",
+  "name": "survml",
+  "pages_url": "https://complexsystemsintelligence.github.io/survml/",
+  "pypi": "survml",
+  "repo": {
+   "archived": false,
+   "description": "Integrated survival analysis and machine learning inPython",
+   "full_name": "ComplexSystemsIntelligence/survml",
+   "has_pages": true,
+   "homepage": "",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/survml",
+   "language": "TeX",
+   "name": "survml",
+   "pages_url": "https://complexsystemsintelligence.github.io/survml/",
+   "topics": []
+  },
+  "stars": 0,
+  "topics": [],
+  "type": "package"
+ },
+ "tcdtree": {
+  "asset_kinds": [
+   "sdist",
+   "wheel"
+  ],
+  "description": "Temporally consistent decision trees for early warning and hazard estimation on shrinking risk sets: Python package, documentation and illustrative applications",
+  "full_name": "ComplexSystemsIntelligence/tcdtree",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/tcdtree",
+  "name": "tcdtree",
+  "pages_url": "https://complexsystemsintelligence.github.io/tcdtree/",
+  "pypi": "tcdtree",
+  "repo": {
+   "archived": false,
+   "description": "Temporally consistent decision trees for early warning and hazard estimation on shrinking risk sets: Python package, documentation and illustrative applications",
+   "full_name": "ComplexSystemsIntelligence/tcdtree",
+   "has_pages": true,
+   "homepage": "https://complexsystemsintelligence.github.io/tcdtree/",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/tcdtree",
+   "language": "Python",
+   "name": "tcdtree",
+   "pages_url": "https://complexsystemsintelligence.github.io/tcdtree/",
+   "topics": [
+    "decision-trees",
+    "early-warning",
+    "interpretable-machine-learning",
+    "learning-analytics",
+    "python",
+    "survival-analysis"
+   ]
+  },
+  "stars": 0,
+  "topics": [
+   "decision-trees",
+   "early-warning",
+   "interpretable-machine-learning",
+   "learning-analytics",
+   "python",
+   "survival-analysis"
+  ],
+  "type": "package"
+ },
+ "triz-embedding-axes": {
+  "asset_kinds": [],
+  "description": "Code and data: Recovering TRIZ trade-off parameters from text embeddings (battery technologies)",
+  "full_name": "ComplexSystemsIntelligence/triz-embedding-axes",
+  "has_pages": false,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/triz-embedding-axes",
+  "name": "triz-embedding-axes",
+  "repo": {
+   "archived": false,
+   "description": "Code and data: Recovering TRIZ trade-off parameters from text embeddings (battery technologies)",
+   "full_name": "ComplexSystemsIntelligence/triz-embedding-axes",
+   "has_pages": false,
+   "homepage": "",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/triz-embedding-axes",
+   "language": "Jupyter Notebook",
+   "name": "triz-embedding-axes",
+   "topics": []
+  },
+  "stars": 0,
+  "topics": [],
+  "type": "other"
+ },
+ "vibe-coding": {
+  "asset_kinds": [],
+  "description": "Vibe coding és hatékony szoftverfejlesztés MI-ágensekkel – nyílt tankönyv (Pannon Egyetem): kézikönyv, gyakorlati útmutató, Claude Code-plugin",
+  "full_name": "ComplexSystemsIntelligence/vibe-coding",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/vibe-coding",
+  "name": "vibe-coding",
+  "pages_url": "https://complexsystemsintelligence.github.io/vibe-coding/",
+  "pypi": "vibe-coding",
+  "repo": {
+   "archived": false,
+   "description": "Vibe coding és hatékony szoftverfejlesztés MI-ágensekkel – nyílt tankönyv (Pannon Egyetem): kézikönyv, gyakorlati útmutató, Claude Code-plugin",
+   "full_name": "ComplexSystemsIntelligence/vibe-coding",
+   "has_pages": true,
+   "homepage": "",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/vibe-coding",
+   "language": "HTML",
+   "name": "vibe-coding",
+   "pages_url": "https://complexsystemsintelligence.github.io/vibe-coding/",
+   "topics": []
+  },
+  "stars": 0,
+  "topics": [],
+  "type": "package"
+ },
+ "visibgraph": {
+  "asset_kinds": [
+   "book_epub",
+   "book_pdf",
+   "sdist",
+   "wheel"
+  ],
+  "description": "Visibility graphs of time series in Python: construction of the whole visibility graph family, measures, SPC-labelled graphs, segmentation and visualization; companion book",
+  "full_name": "ComplexSystemsIntelligence/visibgraph",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/visibgraph",
+  "name": "visibgraph",
+  "pages_url": "https://complexsystemsintelligence.github.io/visibgraph/",
+  "pypi": "visibgraph",
+  "repo": {
+   "archived": false,
+   "description": "Visibility graphs of time series in Python: construction of the whole visibility graph family, measures, SPC-labelled graphs, segmentation and visualization; companion book",
+   "full_name": "ComplexSystemsIntelligence/visibgraph",
+   "has_pages": true,
+   "homepage": "",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/visibgraph",
+   "language": "TeX",
+   "name": "visibgraph",
+   "pages_url": "https://complexsystemsintelligence.github.io/visibgraph/",
+   "topics": []
+  },
+  "stars": 0,
+  "topics": [],
+  "type": "package"
+ },
+ "who-gains-crossing-borders": {
+  "asset_kinds": [],
+  "description": "Code, data access and results dashboard for 'Who gains from crossing borders? A within-researcher accounting of the international collaboration premium'",
+  "full_name": "ComplexSystemsIntelligence/who-gains-crossing-borders",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/who-gains-crossing-borders",
+  "name": "who-gains-crossing-borders",
+  "pages_url": "https://complexsystemsintelligence.github.io/who-gains-crossing-borders/",
+  "repo": {
+   "archived": false,
+   "description": "Code, data access and results dashboard for 'Who gains from crossing borders? A within-researcher accounting of the international collaboration premium'",
+   "full_name": "ComplexSystemsIntelligence/who-gains-crossing-borders",
+   "has_pages": true,
+   "homepage": "https://complexsystemsintelligence.github.io/who-gains-crossing-borders/",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/who-gains-crossing-borders",
+   "language": "Jupyter Notebook",
+   "name": "who-gains-crossing-borders",
+   "pages_url": "https://complexsystemsintelligence.github.io/who-gains-crossing-borders/",
+   "topics": []
+  },
+  "stars": 0,
+  "topics": [],
+  "type": "book"
+ }
+}
