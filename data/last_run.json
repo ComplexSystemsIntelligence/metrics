@@ -1,17 +1,17 @@
 {
  "_run": {
   "date": "2026-12-13",
-  "started": "2026-12-13T07:55:29+00:00"
+  "started": "2026-12-13T08:38:29+00:00"
  },
  "conda": {
   "added": 0,
   "rows": 0,
-  "seconds": 11.5,
+  "seconds": 15.4,
   "status": "ok",
   "updated": 0
  },
  "discovery": {
-  "repos": 29,
+  "repos": 30,
   "status": "ok"
  },
  "ga4": {
@@ -20,28 +20,28 @@
   "status": "skipped"
  },
  "github_public": {
-  "added": 0,
-  "rows": 219,
-  "seconds": 14.7,
+  "added": 4,
+  "rows": 223,
+  "seconds": 15.9,
   "status": "ok",
   "updated": 0
  },
  "github_traffic": {
-  "added": 1902,
-  "rows": 1902,
-  "seconds": 20.7,
+  "added": 56,
+  "rows": 1958,
+  "seconds": 19.1,
   "status": "ok",
   "updated": 0
  },
  "goatcounter": {
-  "message": "GOATCOUNTER_SITE / GOATCOUNTER_TOKEN not set",
-  "seconds": 0.0,
-  "status": "skipped"
+  "message": "HTTPError: 404 Client Error: Not Found for url: https://complexsystemsintelligence.goatcounter.com/api/v0/stats/hits?start=2026-12-11&end=2026-12-13&limit=100&daily=true",
+  "seconds": 0.6,
+  "status": "error"
  },
  "pypi": {
-  "added": 0,
-  "rows": 228,
-  "seconds": 15.6,
+  "added": 73,
+  "rows": 301,
+  "seconds": 17.9,
   "status": "ok",
   "updated": 0
  },

@@ -178,6 +178,31 @@
   "topics": [],
   "type": "portal"
  },
+ "data-mining": {
+  "asset_kinds": [],
+  "description": "Data Mining – A Tool for Efficiency: open textbook (English edition), Quarto + Python",
+  "full_name": "ComplexSystemsIntelligence/data-mining",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/data-mining",
+  "name": "data-mining",
+  "pages_url": "https://complexsystemsintelligence.github.io/data-mining/",
+  "pypi": "data-mining",
+  "repo": {
+   "archived": false,
+   "description": "Data Mining – A Tool for Efficiency: open textbook (English edition), Quarto + Python",
+   "full_name": "ComplexSystemsIntelligence/data-mining",
+   "has_pages": true,
+   "homepage": "",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/data-mining",
+   "language": "HTML",
+   "name": "data-mining",
+   "pages_url": "https://complexsystemsintelligence.github.io/data-mining/",
+   "topics": []
+  },
+  "stars": 0,
+  "topics": [],
+  "type": "package"
+ },
  "easyiec": {
   "asset_kinds": [
    "book_epub",

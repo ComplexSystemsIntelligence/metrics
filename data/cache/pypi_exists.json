@@ -15,6 +15,10 @@
   "checked": "2026-12-13",
   "exists": false
  },
+ "data-mining": {
+  "checked": "2026-12-13",
+  "exists": true
+ },
  "easyiec": {
   "checked": "2026-12-13",
   "exists": true
