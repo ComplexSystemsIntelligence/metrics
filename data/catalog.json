@@ -76,7 +76,10 @@
    "textbook",
    "time-series-analysis"
   ],
-  "type": "book"
+  "type": "book",
+  "zenodo": [
+   "24413676"
+  ]
  },
  "alarmkit": {
   "asset_kinds": [],
@@ -225,7 +228,10 @@
    "python",
    "vision-language-models"
   ],
-  "type": "package"
+  "type": "package",
+  "zenodo": [
+   "24648438"
+  ]
  },
  "eqdisco": {
   "asset_kinds": [
@@ -271,7 +277,10 @@
    "symbolic-regression",
    "system-identification"
   ],
-  "type": "package"
+  "type": "package",
+  "zenodo": [
+   "24646547"
+  ]
  },
  "erasmus-network": {
   "asset_kinds": [],
@@ -295,7 +304,10 @@
   },
   "stars": 0,
   "topics": [],
-  "type": "book"
+  "type": "book",
+  "zenodo": [
+   "24703412"
+  ]
  },
  "fuzzyclust": {
   "asset_kinds": [
@@ -347,7 +359,10 @@
    "takagi-sugeno",
    "time-series-segmentation"
   ],
-  "type": "package"
+  "type": "package",
+  "zenodo": [
+   "24543754"
+  ]
  },
  "gkgnet": {
   "asset_kinds": [
@@ -429,7 +444,10 @@
    "scikit-learn",
    "umap"
   ],
-  "type": "package"
+  "type": "package",
+  "zenodo": [
+   "24638874"
+  ]
  },
  "hatvis": {
   "asset_kinds": [
@@ -471,7 +489,10 @@
    "network-science",
    "python"
   ],
-  "type": "package"
+  "type": "package",
+  "zenodo": [
+   "24639205"
+  ]
  },
  "hingekit": {
   "asset_kinds": [
@@ -517,7 +538,10 @@
    "scikit-learn",
    "system-identification"
   ],
-  "type": "package"
+  "type": "package",
+  "zenodo": [
+   "25146451"
+  ]
  },
  "llm-ontology-feedback": {
   "asset_kinds": [],
@@ -686,7 +710,10 @@
    "time-series-clustering",
    "time-series-segmentation"
   ],
-  "type": "package"
+  "type": "package",
+  "zenodo": [
+   "24646850"
+  ]
  },
  "nocad": {
   "asset_kinds": [
@@ -730,7 +757,10 @@
    "python",
    "structural-controllability"
   ],
-  "type": "package"
+  "type": "package",
+  "zenodo": [
+   "24646320"
+  ]
  },
  "oejts-embedding-axes": {
   "asset_kinds": [],
@@ -897,7 +927,10 @@
    "python",
    "sequential-pattern-mining"
   ],
-  "type": "package"
+  "type": "package",
+  "zenodo": [
+   "24646313"
+  ]
  },
  "srdkit": {
   "asset_kinds": [
@@ -927,7 +960,10 @@
   },
   "stars": 0,
   "topics": [],
-  "type": "package"
+  "type": "package",
+  "zenodo": [
+   "24650550"
+  ]
  },
  "survml": {
   "asset_kinds": [
@@ -956,7 +992,10 @@
   },
   "stars": 0,
   "topics": [],
-  "type": "package"
+  "type": "package",
+  "zenodo": [
+   "24851665"
+  ]
  },
  "tcdtree": {
   "asset_kinds": [
@@ -998,7 +1037,10 @@
    "python",
    "survival-analysis"
   ],
-  "type": "package"
+  "type": "package",
+  "zenodo": [
+   "24734689"
+  ]
  },
  "triz-embedding-axes": {
   "asset_kinds": [],
@@ -1075,7 +1117,10 @@
   },
   "stars": 0,
   "topics": [],
-  "type": "package"
+  "type": "package",
+  "zenodo": [
+   "24645791"
+  ]
  },
  "who-gains-crossing-borders": {
   "asset_kinds": [],
@@ -1099,6 +1144,33 @@
   },
   "stars": 0,
   "topics": [],
-  "type": "book"
+  "type": "book",
+  "zenodo": [
+   "24715109"
+  ]
+ },
+ "zenodo-17310641": {
+  "label": "Questionnaire with videos",
+  "name": "zenodo-17310641",
+  "type": "record",
+  "zenodo": [
+   "17310641"
+  ]
+ },
+ "zenodo-18835866": {
+  "label": "LIA: LLM-based Information distillation and Activity recognition",
+  "name": "zenodo-18835866",
+  "type": "record",
+  "zenodo": [
+   "18835866"
+  ]
+ },
+ "zenodo-7310532": {
+  "label": "Data and code for the matrix factorization-based multi-objective ranking",
+  "name": "zenodo-7310532",
+  "type": "record",
+  "zenodo": [
+   "7310532"
+  ]
  }
 }

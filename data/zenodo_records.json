@@ -1,0 +1,192 @@
+{
+ "17310641": {
+  "conceptdoi": "10.5281/zenodo.17310641",
+  "doi": "10.5281/zenodo.17310642",
+  "item": "zenodo-17310641",
+  "last_seen": "2026-12-13",
+  "record_id": 17310642,
+  "resource_type": "image",
+  "title": "Questionnaire with videos",
+  "url": "https://zenodo.org/records/17310642"
+ },
+ "18835866": {
+  "conceptdoi": "10.5281/zenodo.18835866",
+  "doi": "10.5281/zenodo.18835867",
+  "item": "zenodo-18835866",
+  "last_seen": "2026-12-13",
+  "record_id": 18835867,
+  "resource_type": "dataset",
+  "title": "LIA: LLM-based Information distillation and Activity recognition",
+  "url": "https://zenodo.org/records/18835867"
+ },
+ "24413676": {
+  "conceptdoi": "10.5281/zenodo.24413676",
+  "doi": "10.5281/zenodo.24413677",
+  "item": "adatbanyaszat",
+  "last_seen": "2026-12-13",
+  "record_id": 24413677,
+  "resource_type": "publication",
+  "title": "Adatbányászat – a hatékonyság eszköze. Elmélet és gyakorlat Pythonban (2., teljesen átdolgozott kiadás)",
+  "url": "https://zenodo.org/records/24413677"
+ },
+ "24543754": {
+  "conceptdoi": "10.5281/zenodo.24543754",
+  "doi": "10.5281/zenodo.24543755",
+  "item": "fuzzyclust",
+  "last_seen": "2026-12-13",
+  "record_id": 24543755,
+  "resource_type": "software",
+  "title": "fuzzyclust: fuzzy clustering and data analysis toolbox for Python",
+  "url": "https://zenodo.org/records/24543755"
+ },
+ "24638874": {
+  "conceptdoi": "10.5281/zenodo.24638874",
+  "doi": "10.5281/zenodo.24638875",
+  "item": "graphclust",
+  "last_seen": "2026-12-13",
+  "record_id": 24638875,
+  "resource_type": "software",
+  "title": "graphclust: graph-based clustering and data visualization in Python",
+  "url": "https://zenodo.org/records/24638875"
+ },
+ "24639205": {
+  "conceptdoi": "10.5281/zenodo.24639205",
+  "doi": "10.5281/zenodo.24639206",
+  "item": "hatvis",
+  "last_seen": "2026-12-13",
+  "record_id": 24639206,
+  "resource_type": "software",
+  "title": "hatvis: hypergraph analysis and visualization toolbox for Python",
+  "url": "https://zenodo.org/records/24639206"
+ },
+ "24645791": {
+  "conceptdoi": "10.5281/zenodo.24645791",
+  "doi": "10.5281/zenodo.24645792",
+  "item": "visibgraph",
+  "last_seen": "2026-12-13",
+  "record_id": 24645792,
+  "resource_type": "software",
+  "title": "visibgraph: visibility graphs of time series in Python",
+  "url": "https://zenodo.org/records/24645792"
+ },
+ "24646313": {
+  "conceptdoi": "10.5281/zenodo.24646313",
+  "doi": "10.5281/zenodo.24646314",
+  "item": "spmviz",
+  "last_seen": "2026-12-13",
+  "record_id": 24646314,
+  "resource_type": "software",
+  "title": "spmviz: mining and visualizing frequent sequences in Python",
+  "url": "https://zenodo.org/records/24646314"
+ },
+ "24646320": {
+  "conceptdoi": "10.5281/zenodo.24646320",
+  "doi": "10.5281/zenodo.24646321",
+  "item": "nocad",
+  "last_seen": "2026-12-13",
+  "record_id": 24646321,
+  "resource_type": "software",
+  "title": "nocad: network-based observability and controllability analysis of dynamical systems in Python",
+  "url": "https://zenodo.org/records/24646321"
+ },
+ "24646547": {
+  "conceptdoi": "10.5281/zenodo.24646547",
+  "doi": "10.5281/zenodo.24646548",
+  "item": "eqdisco",
+  "last_seen": "2026-12-13",
+  "record_id": 24646548,
+  "resource_type": "software",
+  "title": "eqdisco: equation discovery, symbolic regression and genetic programming in Python",
+  "url": "https://zenodo.org/records/24646548"
+ },
+ "24646850": {
+  "conceptdoi": "10.5281/zenodo.24646850",
+  "doi": "10.5281/zenodo.24647623",
+  "item": "mvtsa",
+  "last_seen": "2026-12-13",
+  "record_id": 24647623,
+  "resource_type": "software",
+  "title": "mvtsa: segmentation, warping and clustering of multivariate time series in Python",
+  "url": "https://zenodo.org/records/24647623"
+ },
+ "24648438": {
+  "conceptdoi": "10.5281/zenodo.24648438",
+  "doi": "10.5281/zenodo.24648439",
+  "item": "easyiec",
+  "last_seen": "2026-12-13",
+  "record_id": 24648439,
+  "resource_type": "software",
+  "title": "easyiec: interactive evolutionary computation with human, simulated and AI evaluators in Python",
+  "url": "https://zenodo.org/records/24648439"
+ },
+ "24650550": {
+  "conceptdoi": "10.5281/zenodo.24650550",
+  "doi": "10.5281/zenodo.24661862",
+  "item": "srdkit",
+  "last_seen": "2026-12-13",
+  "record_id": 24661862,
+  "resource_type": "software",
+  "title": "srdkit: sum of ranking differences in Python",
+  "url": "https://zenodo.org/records/24661862"
+ },
+ "24703412": {
+  "conceptdoi": "10.5281/zenodo.24703412",
+  "doi": "10.5281/zenodo.24703413",
+  "item": "erasmus-network",
+  "last_seen": "2026-12-13",
+  "record_id": 24703413,
+  "resource_type": "dataset",
+  "title": "A linked multilayer network of Erasmus mobility between European higher education institutions, 2008–2024",
+  "url": "https://zenodo.org/records/24703413"
+ },
+ "24715109": {
+  "conceptdoi": "10.5281/zenodo.24715109",
+  "doi": "10.5281/zenodo.24716176",
+  "item": "who-gains-crossing-borders",
+  "last_seen": "2026-12-13",
+  "record_id": 24716176,
+  "resource_type": "dataset",
+  "title": "Who gains from crossing borders? Analysis data, code and results dashboard",
+  "url": "https://zenodo.org/records/24716176"
+ },
+ "24734689": {
+  "conceptdoi": "10.5281/zenodo.24734689",
+  "doi": "10.5281/zenodo.24734690",
+  "item": "tcdtree",
+  "last_seen": "2026-12-13",
+  "record_id": 24734690,
+  "resource_type": "software",
+  "title": "tcdtree: temporally consistent decision trees in Python",
+  "url": "https://zenodo.org/records/24734690"
+ },
+ "24851665": {
+  "conceptdoi": "10.5281/zenodo.24851665",
+  "doi": "10.5281/zenodo.24851666",
+  "item": "survml",
+  "last_seen": "2026-12-13",
+  "record_id": 24851666,
+  "resource_type": "software",
+  "title": "survml: integrated survival analysis and machine learning in Python",
+  "url": "https://zenodo.org/records/24851666"
+ },
+ "25146451": {
+  "conceptdoi": "10.5281/zenodo.25146451",
+  "doi": "10.5281/zenodo.25146452",
+  "item": "hingekit",
+  "last_seen": "2026-12-13",
+  "record_id": 25146452,
+  "resource_type": "software",
+  "title": "hingekit: hinging hyperplane models from identification to use",
+  "url": "https://zenodo.org/records/25146452"
+ },
+ "7310532": {
+  "conceptdoi": "10.5281/zenodo.7310532",
+  "doi": "10.5281/zenodo.7310533",
+  "item": "zenodo-7310532",
+  "last_seen": "2026-12-13",
+  "record_id": 7310533,
+  "resource_type": "software",
+  "title": "Data and code for the matrix factorization-based multi-objective ranking",
+  "url": "https://zenodo.org/records/7310533"
+ }
+}
