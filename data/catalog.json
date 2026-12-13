@@ -108,7 +108,10 @@
   },
   "stars": 0,
   "topics": [],
-  "type": "package"
+  "type": "package",
+  "zenodo": [
+   "25150501"
+  ]
  },
  "biztonsagkritikus-rendszerek": {
   "asset_kinds": [

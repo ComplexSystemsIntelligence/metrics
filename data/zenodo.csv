@@ -7,6 +7,14 @@ date,source,item,dim,metric,value
 2026-12-13,zenodo,adatbanyaszat,24413676,version_unique_views,9
 2026-12-13,zenodo,adatbanyaszat,24413676,version_views,10
 2026-12-13,zenodo,adatbanyaszat,24413676,views,10
+2026-12-13,zenodo,alarmkit,25150501,downloads,0
+2026-12-13,zenodo,alarmkit,25150501,unique_downloads,0
+2026-12-13,zenodo,alarmkit,25150501,unique_views,0
+2026-12-13,zenodo,alarmkit,25150501,version_downloads,0
+2026-12-13,zenodo,alarmkit,25150501,version_unique_downloads,0
+2026-12-13,zenodo,alarmkit,25150501,version_unique_views,0
+2026-12-13,zenodo,alarmkit,25150501,version_views,0
+2026-12-13,zenodo,alarmkit,25150501,views,0
 2026-12-13,zenodo,easyiec,24648438,downloads,7
 2026-12-13,zenodo,easyiec,24648438,unique_downloads,7
 2026-12-13,zenodo,easyiec,24648438,unique_views,8

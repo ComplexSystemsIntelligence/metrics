@@ -1,12 +1,12 @@
 {
  "_run": {
   "date": "2026-12-13",
-  "started": "2026-12-13T09:53:54+00:00"
+  "started": "2026-12-13T10:50:21+00:00"
  },
  "conda": {
   "added": 0,
   "rows": 0,
-  "seconds": 13.2,
+  "seconds": 27.4,
   "status": "ok",
   "updated": 0
  },
@@ -15,46 +15,48 @@
   "status": "ok"
  },
  "ga4": {
-  "message": "RuntimeError: GOOGLE_SA_JSON is not a service-account key file (length 40, starts with '{': False, mentions service_account: False)",
-  "seconds": 0.0,
-  "status": "error"
+  "added": 65,
+  "rows": 65,
+  "seconds": 2.6,
+  "status": "ok",
+  "updated": 0
  },
  "github_public": {
   "added": 4,
-  "rows": 227,
-  "seconds": 15.1,
+  "rows": 231,
+  "seconds": 17.1,
   "status": "ok",
-  "updated": 0
+  "updated": 4
  },
  "github_traffic": {
   "added": 0,
   "rows": 1958,
-  "seconds": 18.8,
+  "seconds": 20.3,
   "status": "ok",
   "updated": 0
  },
  "goatcounter": {
   "added": 0,
   "rows": 0,
-  "seconds": 2.0,
+  "seconds": 1.9,
   "status": "ok",
   "updated": 0
  },
  "pypi": {
   "added": 0,
   "rows": 301,
-  "seconds": 17.5,
+  "seconds": 17.4,
   "status": "ok",
   "updated": 0
  },
  "search_console": {
-  "message": "RuntimeError: GOOGLE_SA_JSON is not a service-account key file (length 40, starts with '{': False, mentions service_account: False)",
-  "seconds": 0.0,
+  "message": "RuntimeError: all Search Console queries failed",
+  "seconds": 0.5,
   "status": "error"
  },
  "zenodo": {
-  "added": 0,
-  "rows": 152,
+  "added": 8,
+  "rows": 160,
   "seconds": 0.8,
   "status": "ok",
   "updated": 0

@@ -179,6 +179,16 @@
   "title": "hingekit: hinging hyperplane models from identification to use",
   "url": "https://zenodo.org/records/25146452"
  },
+ "25150501": {
+  "conceptdoi": "10.5281/zenodo.25150501",
+  "doi": "10.5281/zenodo.25150502",
+  "item": "alarmkit",
+  "last_seen": "2026-12-13",
+  "record_id": 25150502,
+  "resource_type": "software",
+  "title": "alarmkit: data-driven alarm management in Python",
+  "url": "https://zenodo.org/records/25150502"
+ },
  "7310532": {
   "conceptdoi": "10.5281/zenodo.7310532",
   "doi": "10.5281/zenodo.7310533",
