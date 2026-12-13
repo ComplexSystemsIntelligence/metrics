@@ -34,7 +34,7 @@ conda:
   sleep_seconds: 0.5
 
 zenodo:
-  query: "ComplexSystemsIntelligence"   # Zenodo search query (records API "q")
+  query: 'creators.orcid:"0000-0001-8593-1493"'   # Zenodo search query (records API "q"); anonymous page size max 25
   extra_queries: []                     # further queries, results are merged
   sleep_seconds: 1.0
 

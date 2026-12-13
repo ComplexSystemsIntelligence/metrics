@@ -13,6 +13,7 @@ import re
 from .common import Context, log, row
 
 NAME = "zenodo"
+PAGE = 25  # Zenodo rejects larger pages for anonymous requests
 API = "https://zenodo.org/api/records"
 STAT_KEYS = ("views", "unique_views", "downloads", "unique_downloads", "volume")
 
@@ -59,8 +60,8 @@ def collect(ctx: Context) -> list[dict]:
     seen: dict[str, dict] = {}
     for q in queries:
         page = 1
-        while page <= 10:
-            data = ctx.http.get_json(API, params={"q": q, "size": 100, "all_versions": "false", "page": page})
+        while page <= 40:
+            data = ctx.http.get_json(API, params={"q": q, "size": PAGE, "all_versions": "false", "page": page})
             hits = ((data or {}).get("hits") or {}).get("hits") or []
             for rec in hits:
                 key = str(rec.get("conceptrecid") or rec.get("id"))
@@ -68,7 +69,7 @@ def collect(ctx: Context) -> list[dict]:
             total = ((data or {}).get("hits") or {}).get("total") or 0
             if isinstance(total, dict):
                 total = total.get("value", 0)
-            if len(hits) < 100 or page * 100 >= int(total):
+            if len(hits) < PAGE or page * PAGE >= int(total):
                 break
             page += 1
             ctx.sleep(pause)
