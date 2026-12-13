@@ -1,0 +1,605 @@
+{
+ "rows": [
+  {
+   "keys": [
+    "2026-12-02",
+    "abonyi jános"
+   ],
+   "clicks": 1,
+   "impressions": 77,
+   "ctr": 0.1,
+   "position": 3.45
+  },
+  {
+   "keys": [
+    "2026-12-02",
+    "fuzzy clustering python"
+   ],
+   "clicks": 0,
+   "impressions": 47,
+   "ctr": 0.1,
+   "position": 5.53
+  },
+  {
+   "keys": [
+    "2026-12-02",
+    "adatbányászat jegyzet"
+   ],
+   "clicks": 1,
+   "impressions": 28,
+   "ctr": 0.1,
+   "position": 5.97
+  },
+  {
+   "keys": [
+    "2026-12-02",
+    "complex systems monitoring"
+   ],
+   "clicks": 0,
+   "impressions": 16,
+   "ctr": 0.1,
+   "position": 9.55
+  },
+  {
+   "keys": [
+    "2026-12-02",
+    "process mining ontology"
+   ],
+   "clicks": 1,
+   "impressions": 18,
+   "ctr": 0.1,
+   "position": 9.92
+  },
+  {
+   "keys": [
+    "2026-12-02",
+    "pannon egyetem kutatócsoport"
+   ],
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0.1,
+   "position": 12.1
+  },
+  {
+   "keys": [
+    "2026-12-03",
+    "abonyi jános"
+   ],
+   "clicks": 4,
+   "impressions": 22,
+   "ctr": 0.1,
+   "position": 1.01
+  },
+  {
+   "keys": [
+    "2026-12-03",
+    "fuzzy clustering python"
+   ],
+   "clicks": 3,
+   "impressions": 28,
+   "ctr": 0.1,
+   "position": 4.34
+  },
+  {
+   "keys": [
+    "2026-12-03",
+    "adatbányászat jegyzet"
+   ],
+   "clicks": 1,
+   "impressions": 33,
+   "ctr": 0.1,
+   "position": 7.51
+  },
+  {
+   "keys": [
+    "2026-12-03",
+    "complex systems monitoring"
+   ],
+   "clicks": 1,
+   "impressions": 15,
+   "ctr": 0.1,
+   "position": 7.2
+  },
+  {
+   "keys": [
+    "2026-12-03",
+    "process mining ontology"
+   ],
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0.1,
+   "position": 11.41
+  },
+  {
+   "keys": [
+    "2026-12-03",
+    "pannon egyetem kutatócsoport"
+   ],
+   "clicks": 0,
+   "impressions": 15,
+   "ctr": 0.1,
+   "position": 11.12
+  },
+  {
+   "keys": [
+    "2026-12-04",
+    "abonyi jános"
+   ],
+   "clicks": 1,
+   "impressions": 74,
+   "ctr": 0.1,
+   "position": 1.94
+  },
+  {
+   "keys": [
+    "2026-12-04",
+    "fuzzy clustering python"
+   ],
+   "clicks": 2,
+   "impressions": 10,
+   "ctr": 0.1,
+   "position": 5.26
+  },
+  {
+   "keys": [
+    "2026-12-04",
+    "adatbányászat jegyzet"
+   ],
+   "clicks": 2,
+   "impressions": 27,
+   "ctr": 0.1,
+   "position": 7.35
+  },
+  {
+   "keys": [
+    "2026-12-04",
+    "complex systems monitoring"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0.1,
+   "position": 8.84
+  },
+  {
+   "keys": [
+    "2026-12-04",
+    "process mining ontology"
+   ],
+   "clicks": 1,
+   "impressions": 5,
+   "ctr": 0.1,
+   "position": 9.39
+  },
+  {
+   "keys": [
+    "2026-12-04",
+    "pannon egyetem kutatócsoport"
+   ],
+   "clicks": 1,
+   "impressions": 8,
+   "ctr": 0.1,
+   "position": 13.43
+  },
+  {
+   "keys": [
+    "2026-12-05",
+    "abonyi jános"
+   ],
+   "clicks": 6,
+   "impressions": 58,
+   "ctr": 0.1,
+   "position": 3.16
+  },
+  {
+   "keys": [
+    "2026-12-05",
+    "fuzzy clustering python"
+   ],
+   "clicks": 0,
+   "impressions": 45,
+   "ctr": 0.1,
+   "position": 4.83
+  },
+  {
+   "keys": [
+    "2026-12-05",
+    "adatbányászat jegyzet"
+   ],
+   "clicks": 0,
+   "impressions": 16,
+   "ctr": 0.1,
+   "position": 6.84
+  },
+  {
+   "keys": [
+    "2026-12-05",
+    "complex systems monitoring"
+   ],
+   "clicks": 1,
+   "impressions": 16,
+   "ctr": 0.1,
+   "position": 7.76
+  },
+  {
+   "keys": [
+    "2026-12-05",
+    "process mining ontology"
+   ],
+   "clicks": 1,
+   "impressions": 14,
+   "ctr": 0.1,
+   "position": 10.78
+  },
+  {
+   "keys": [
+    "2026-12-05",
+    "pannon egyetem kutatócsoport"
+   ],
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0.1,
+   "position": 12.12
+  },
+  {
+   "keys": [
+    "2026-12-06",
+    "abonyi jános"
+   ],
+   "clicks": 1,
+   "impressions": 38,
+   "ctr": 0.1,
+   "position": 2.91
+  },
+  {
+   "keys": [
+    "2026-12-06",
+    "fuzzy clustering python"
+   ],
+   "clicks": 1,
+   "impressions": 21,
+   "ctr": 0.1,
+   "position": 4.13
+  },
+  {
+   "keys": [
+    "2026-12-06",
+    "adatbányászat jegyzet"
+   ],
+   "clicks": 2,
+   "impressions": 14,
+   "ctr": 0.1,
+   "position": 7.3
+  },
+  {
+   "keys": [
+    "2026-12-06",
+    "complex systems monitoring"
+   ],
+   "clicks": 0,
+   "impressions": 28,
+   "ctr": 0.1,
+   "position": 9.9
+  },
+  {
+   "keys": [
+    "2026-12-06",
+    "process mining ontology"
+   ],
+   "clicks": 0,
+   "impressions": 15,
+   "ctr": 0.1,
+   "position": 11.07
+  },
+  {
+   "keys": [
+    "2026-12-06",
+    "pannon egyetem kutatócsoport"
+   ],
+   "clicks": 1,
+   "impressions": 7,
+   "ctr": 0.1,
+   "position": 12.61
+  },
+  {
+   "keys": [
+    "2026-12-07",
+    "abonyi jános"
+   ],
+   "clicks": 6,
+   "impressions": 61,
+   "ctr": 0.1,
+   "position": 2.11
+  },
+  {
+   "keys": [
+    "2026-12-07",
+    "fuzzy clustering python"
+   ],
+   "clicks": 1,
+   "impressions": 23,
+   "ctr": 0.1,
+   "position": 3.44
+  },
+  {
+   "keys": [
+    "2026-12-07",
+    "adatbányászat jegyzet"
+   ],
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0.1,
+   "position": 5.69
+  },
+  {
+   "keys": [
+    "2026-12-07",
+    "complex systems monitoring"
+   ],
+   "clicks": 1,
+   "impressions": 30,
+   "ctr": 0.1,
+   "position": 7.89
+  },
+  {
+   "keys": [
+    "2026-12-07",
+    "process mining ontology"
+   ],
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0.1,
+   "position": 11.9
+  },
+  {
+   "keys": [
+    "2026-12-07",
+    "pannon egyetem kutatócsoport"
+   ],
+   "clicks": 1,
+   "impressions": 21,
+   "ctr": 0.1,
+   "position": 13.69
+  },
+  {
+   "keys": [
+    "2026-12-08",
+    "abonyi jános"
+   ],
+   "clicks": 5,
+   "impressions": 62,
+   "ctr": 0.1,
+   "position": 1.66
+  },
+  {
+   "keys": [
+    "2026-12-08",
+    "fuzzy clustering python"
+   ],
+   "clicks": 1,
+   "impressions": 35,
+   "ctr": 0.1,
+   "position": 4.25
+  },
+  {
+   "keys": [
+    "2026-12-08",
+    "adatbányászat jegyzet"
+   ],
+   "clicks": 0,
+   "impressions": 6,
+   "ctr": 0.1,
+   "position": 6.47
+  },
+  {
+   "keys": [
+    "2026-12-08",
+    "complex systems monitoring"
+   ],
+   "clicks": 1,
+   "impressions": 5,
+   "ctr": 0.1,
+   "position": 7.16
+  },
+  {
+   "keys": [
+    "2026-12-08",
+    "process mining ontology"
+   ],
+   "clicks": 0,
+   "impressions": 10,
+   "ctr": 0.1,
+   "position": 10.57
+  },
+  {
+   "keys": [
+    "2026-12-08",
+    "pannon egyetem kutatócsoport"
+   ],
+   "clicks": 0,
+   "impressions": 11,
+   "ctr": 0.1,
+   "position": 11.9
+  },
+  {
+   "keys": [
+    "2026-12-09",
+    "abonyi jános"
+   ],
+   "clicks": 1,
+   "impressions": 35,
+   "ctr": 0.1,
+   "position": 3.49
+  },
+  {
+   "keys": [
+    "2026-12-09",
+    "fuzzy clustering python"
+   ],
+   "clicks": 0,
+   "impressions": 7,
+   "ctr": 0.1,
+   "position": 5.4
+  },
+  {
+   "keys": [
+    "2026-12-09",
+    "adatbányászat jegyzet"
+   ],
+   "clicks": 1,
+   "impressions": 20,
+   "ctr": 0.1,
+   "position": 5.19
+  },
+  {
+   "keys": [
+    "2026-12-09",
+    "complex systems monitoring"
+   ],
+   "clicks": 0,
+   "impressions": 22,
+   "ctr": 0.1,
+   "position": 7.81
+  },
+  {
+   "keys": [
+    "2026-12-09",
+    "process mining ontology"
+   ],
+   "clicks": 1,
+   "impressions": 25,
+   "ctr": 0.1,
+   "position": 9.17
+  },
+  {
+   "keys": [
+    "2026-12-09",
+    "pannon egyetem kutatócsoport"
+   ],
+   "clicks": 1,
+   "impressions": 20,
+   "ctr": 0.1,
+   "position": 12.78
+  },
+  {
+   "keys": [
+    "2026-12-10",
+    "abonyi jános"
+   ],
+   "clicks": 4,
+   "impressions": 52,
+   "ctr": 0.1,
+   "position": 2.55
+  },
+  {
+   "keys": [
+    "2026-12-10",
+    "fuzzy clustering python"
+   ],
+   "clicks": 1,
+   "impressions": 14,
+   "ctr": 0.1,
+   "position": 3.0
+  },
+  {
+   "keys": [
+    "2026-12-10",
+    "adatbányászat jegyzet"
+   ],
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0.1,
+   "position": 5.56
+  },
+  {
+   "keys": [
+    "2026-12-10",
+    "complex systems monitoring"
+   ],
+   "clicks": 0,
+   "impressions": 29,
+   "ctr": 0.1,
+   "position": 7.31
+  },
+  {
+   "keys": [
+    "2026-12-10",
+    "process mining ontology"
+   ],
+   "clicks": 0,
+   "impressions": 18,
+   "ctr": 0.1,
+   "position": 9.59
+  },
+  {
+   "keys": [
+    "2026-12-10",
+    "pannon egyetem kutatócsoport"
+   ],
+   "clicks": 0,
+   "impressions": 13,
+   "ctr": 0.1,
+   "position": 12.93
+  },
+  {
+   "keys": [
+    "2026-12-11",
+    "abonyi jános"
+   ],
+   "clicks": 5,
+   "impressions": 39,
+   "ctr": 0.1,
+   "position": 2.84
+  },
+  {
+   "keys": [
+    "2026-12-11",
+    "fuzzy clustering python"
+   ],
+   "clicks": 2,
+   "impressions": 9,
+   "ctr": 0.1,
+   "position": 4.88
+  },
+  {
+   "keys": [
+    "2026-12-11",
+    "adatbányászat jegyzet"
+   ],
+   "clicks": 2,
+   "impressions": 30,
+   "ctr": 0.1,
+   "position": 6.43
+  },
+  {
+   "keys": [
+    "2026-12-11",
+    "complex systems monitoring"
+   ],
+   "clicks": 1,
+   "impressions": 14,
+   "ctr": 0.1,
+   "position": 8.31
+  },
+  {
+   "keys": [
+    "2026-12-11",
+    "process mining ontology"
+   ],
+   "clicks": 1,
+   "impressions": 5,
+   "ctr": 0.1,
+   "position": 10.97
+  },
+  {
+   "keys": [
+    "2026-12-11",
+    "pannon egyetem kutatócsoport"
+   ],
+   "clicks": 0,
+   "impressions": 22,
+   "ctr": 0.1,
+   "position": 11.78
+  }
+ ],
+ "responseAggregationType": "byProperty"
+}

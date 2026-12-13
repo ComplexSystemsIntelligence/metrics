@@ -1,0 +1,74 @@
+{
+ "fuzzyclust": {
+  "info": {
+   "name": "fuzzyclust",
+   "version": "1.0",
+   "summary": "fuzzyclust toolbox",
+   "author": "Complex Systems Intelligence",
+   "license": "MIT",
+   "project_urls": {
+    "Homepage": "https://github.com/ComplexSystemsIntelligence/fuzzyclust"
+   },
+   "requires_python": ">=3.9"
+  },
+  "last_serial": 2600000,
+  "releases": {
+   "1.0": [
+    {
+     "filename": "fuzzyclust-1.0-py3-none-any.whl",
+     "packagetype": "bdist_wheel"
+    }
+   ]
+  },
+  "urls": [],
+  "vulnerabilities": []
+ },
+ "eqdisco": {
+  "info": {
+   "name": "eqdisco",
+   "version": "0.2",
+   "summary": "eqdisco toolbox",
+   "author": "Complex Systems Intelligence",
+   "license": "MIT",
+   "project_urls": {
+    "Homepage": "https://github.com/ComplexSystemsIntelligence/eqdisco"
+   },
+   "requires_python": ">=3.9"
+  },
+  "last_serial": 2600000,
+  "releases": {
+   "0.2": [
+    {
+     "filename": "eqdisco-0.2-py3-none-any.whl",
+     "packagetype": "bdist_wheel"
+    }
+   ]
+  },
+  "urls": [],
+  "vulnerabilities": []
+ },
+ "mvtsa": {
+  "info": {
+   "name": "mvtsa",
+   "version": "0.3.1",
+   "summary": "mvtsa toolbox",
+   "author": "Complex Systems Intelligence",
+   "license": "MIT",
+   "project_urls": {
+    "Homepage": "https://github.com/ComplexSystemsIntelligence/mvtsa"
+   },
+   "requires_python": ">=3.9"
+  },
+  "last_serial": 2600000,
+  "releases": {
+   "0.3.1": [
+    {
+     "filename": "mvtsa-0.3.1-py3-none-any.whl",
+     "packagetype": "bdist_wheel"
+    }
+   ]
+  },
+  "urls": [],
+  "vulnerabilities": []
+ }
+}

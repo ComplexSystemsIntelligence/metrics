@@ -1,0 +1,351 @@
+{
+ "dimensionHeaders": [
+  {
+   "name": "date"
+  },
+  {
+   "name": "eventName"
+  },
+  {
+   "name": "linkUrl"
+  }
+ ],
+ "metricHeaders": [
+  {
+   "name": "eventCount",
+   "type": "TYPE_INTEGER"
+  }
+ ],
+ "rows": [
+  {
+   "dimensionValues": [
+    {
+     "value": "20261211"
+    },
+    {
+     "value": "click"
+    },
+    {
+     "value": "https://github.com/ComplexSystemsIntelligence/fuzzyclust"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261211"
+    },
+    {
+     "value": "click"
+    },
+    {
+     "value": "https://complexsystemsintelligence.github.io/adatbanyaszat/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261211"
+    },
+    {
+     "value": "click"
+    },
+    {
+     "value": "https://zenodo.org/records/17000101"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261211"
+    },
+    {
+     "value": "file_download"
+    },
+    {
+     "value": "https://github.com/ComplexSystemsIntelligence/fuzzyclust/releases/download/v1.0/fuzzyclust-1.0-book.pdf"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261211"
+    },
+    {
+     "value": "click"
+    },
+    {
+     "value": "https://scholar.google.com/citations?user=abc"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261211"
+    },
+    {
+     "value": "click"
+    },
+    {
+     "value": "https://www.linkedin.com/in/someone"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261212"
+    },
+    {
+     "value": "click"
+    },
+    {
+     "value": "https://github.com/ComplexSystemsIntelligence/fuzzyclust"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261212"
+    },
+    {
+     "value": "click"
+    },
+    {
+     "value": "https://complexsystemsintelligence.github.io/adatbanyaszat/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261212"
+    },
+    {
+     "value": "click"
+    },
+    {
+     "value": "https://zenodo.org/records/17000101"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261212"
+    },
+    {
+     "value": "file_download"
+    },
+    {
+     "value": "https://github.com/ComplexSystemsIntelligence/fuzzyclust/releases/download/v1.0/fuzzyclust-1.0-book.pdf"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261212"
+    },
+    {
+     "value": "click"
+    },
+    {
+     "value": "https://scholar.google.com/citations?user=abc"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261212"
+    },
+    {
+     "value": "click"
+    },
+    {
+     "value": "https://www.linkedin.com/in/someone"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261213"
+    },
+    {
+     "value": "click"
+    },
+    {
+     "value": "https://github.com/ComplexSystemsIntelligence/fuzzyclust"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261213"
+    },
+    {
+     "value": "click"
+    },
+    {
+     "value": "https://complexsystemsintelligence.github.io/adatbanyaszat/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261213"
+    },
+    {
+     "value": "click"
+    },
+    {
+     "value": "https://zenodo.org/records/17000101"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261213"
+    },
+    {
+     "value": "file_download"
+    },
+    {
+     "value": "https://github.com/ComplexSystemsIntelligence/fuzzyclust/releases/download/v1.0/fuzzyclust-1.0-book.pdf"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261213"
+    },
+    {
+     "value": "click"
+    },
+    {
+     "value": "https://scholar.google.com/citations?user=abc"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261213"
+    },
+    {
+     "value": "click"
+    },
+    {
+     "value": "https://www.linkedin.com/in/someone"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  }
+ ],
+ "rowCount": 18,
+ "metadata": {
+  "currencyCode": "HUF",
+  "timeZone": "Europe/Budapest"
+ },
+ "kind": "analyticsData#runReport"
+}

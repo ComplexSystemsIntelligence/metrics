@@ -1,0 +1,83 @@
+{
+ "dimensionHeaders": [
+  {
+   "name": "date"
+  }
+ ],
+ "metricHeaders": [
+  {
+   "name": "activeUsers",
+   "type": "TYPE_INTEGER"
+  },
+  {
+   "name": "screenPageViews",
+   "type": "TYPE_INTEGER"
+  },
+  {
+   "name": "sessions",
+   "type": "TYPE_INTEGER"
+  }
+ ],
+ "rows": [
+  {
+   "dimensionValues": [
+    {
+     "value": "20261211"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "41"
+    },
+    {
+     "value": "95"
+    },
+    {
+     "value": "58"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261212"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "40"
+    },
+    {
+     "value": "93"
+    },
+    {
+     "value": "45"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261213"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "40"
+    },
+    {
+     "value": "89"
+    },
+    {
+     "value": "48"
+    }
+   ]
+  }
+ ],
+ "rowCount": 3,
+ "metadata": {
+  "currencyCode": "HUF",
+  "timeZone": "Europe/Budapest"
+ },
+ "kind": "analyticsData#runReport"
+}

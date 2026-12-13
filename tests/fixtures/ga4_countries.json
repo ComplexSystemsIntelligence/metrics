@@ -1,0 +1,249 @@
+{
+ "dimensionHeaders": [
+  {
+   "name": "date"
+  },
+  {
+   "name": "country"
+  }
+ ],
+ "metricHeaders": [
+  {
+   "name": "activeUsers",
+   "type": "TYPE_INTEGER"
+  }
+ ],
+ "rows": [
+  {
+   "dimensionValues": [
+    {
+     "value": "20261211"
+    },
+    {
+     "value": "Hungary"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "26"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261211"
+    },
+    {
+     "value": "Germany"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "14"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261211"
+    },
+    {
+     "value": "United States"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261211"
+    },
+    {
+     "value": "China"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261211"
+    },
+    {
+     "value": "India"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261212"
+    },
+    {
+     "value": "Hungary"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261212"
+    },
+    {
+     "value": "Germany"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261212"
+    },
+    {
+     "value": "United States"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261212"
+    },
+    {
+     "value": "China"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261212"
+    },
+    {
+     "value": "India"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261213"
+    },
+    {
+     "value": "Hungary"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261213"
+    },
+    {
+     "value": "Germany"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261213"
+    },
+    {
+     "value": "United States"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261213"
+    },
+    {
+     "value": "China"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261213"
+    },
+    {
+     "value": "India"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  }
+ ],
+ "rowCount": 15,
+ "metadata": {
+  "currencyCode": "HUF",
+  "timeZone": "Europe/Budapest"
+ },
+ "kind": "analyticsData#runReport"
+}

@@ -1,0 +1,64 @@
+# Configuration for the readership / download monitor.
+# Everything is discovered dynamically every run; this file only holds
+# defaults and overrides. Environment variables (GitHub Actions secrets and
+# variables) take precedence where noted.
+
+github:
+  owner: ComplexSystemsIntelligence
+  owner_type: user            # "user" -> /users/{owner}/repos, "org" -> /orgs/{owner}/repos
+  include_forks: false        # forks (repo.fork == true) are skipped automatically
+  exclude:                    # repository names never tracked
+    - metrics
+  extra_repos: []             # additional repositories, as "owner/name"
+
+products:
+  # Optional manual type override: repo name -> package | book | portal | other.
+  # Without an override the type is inferred: *.github.io -> portal,
+  # published on PyPI -> package, GitHub Pages or book PDF/EPUB assets -> book.
+  types: {}
+  # Optional display names: repo name -> label shown on the dashboard.
+  labels: {}
+
+pypi:
+  # Extra PyPI distributions to track: pypi_name -> repo name (or null).
+  extra: {}
+  exclude: []                 # PyPI names to ignore even if a repo matches
+  sleep_seconds: 1.0          # politeness delay between pypistats.org calls
+  recheck_missing_days: 7     # re-check repos that were not on PyPI after N days
+
+conda:
+  channel: conda-forge
+  # Extra conda package names to track: conda_name -> repo name (or null).
+  # Every package found on PyPI is also tried on conda-forge automatically.
+  extra: {}
+  sleep_seconds: 0.5
+
+zenodo:
+  query: "ComplexSystemsIntelligence"   # Zenodo search query (records API "q")
+  extra_queries: []                     # further queries, results are merged
+  sleep_seconds: 1.0
+
+goatcounter:
+  # Secrets: GOATCOUNTER_SITE (e.g. "abonyilab"), GOATCOUNTER_TOKEN.
+  days: 3
+  # Optional explicit path prefix mapping, e.g. "/old-book-name/": new-repo.
+  # By default the first path segment is matched against repo names and
+  # everything else is attributed to the portal repository.
+  path_map: {}
+
+ga4:
+  # Secret GOOGLE_SA_JSON; variable GA4_PROPERTY_ID overrides the value below.
+  property_id: "439259975"
+  site_label: abonyilab.com
+  days: 3
+
+search_console:
+  # Same service account; variable GSC_SITE_URL overrides the value below.
+  site_url: "sc-domain:abonyilab.com"
+  site_label: abonyilab.com
+  days: 10
+
+dashboard:
+  title: "Readership and downloads"
+  subtitle: "Books, Python packages and website of the Complex Systems Intelligence group"
+  window_days: 28             # window used for referrers, top pages and funnel

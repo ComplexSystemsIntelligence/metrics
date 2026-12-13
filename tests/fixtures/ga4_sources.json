@@ -1,0 +1,339 @@
+{
+ "dimensionHeaders": [
+  {
+   "name": "date"
+  },
+  {
+   "name": "sessionSource"
+  }
+ ],
+ "metricHeaders": [
+  {
+   "name": "sessions",
+   "type": "TYPE_INTEGER"
+  }
+ ],
+ "rows": [
+  {
+   "dimensionValues": [
+    {
+     "value": "20261211"
+    },
+    {
+     "value": "google"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261211"
+    },
+    {
+     "value": "(direct)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261211"
+    },
+    {
+     "value": "linkedin.com"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261211"
+    },
+    {
+     "value": "bing"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261211"
+    },
+    {
+     "value": "uni-pannon.hu"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261211"
+    },
+    {
+     "value": "scholar.google.com"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261211"
+    },
+    {
+     "value": "chatgpt.com"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261212"
+    },
+    {
+     "value": "google"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261212"
+    },
+    {
+     "value": "(direct)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261212"
+    },
+    {
+     "value": "linkedin.com"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261212"
+    },
+    {
+     "value": "bing"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261212"
+    },
+    {
+     "value": "uni-pannon.hu"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261212"
+    },
+    {
+     "value": "scholar.google.com"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261212"
+    },
+    {
+     "value": "chatgpt.com"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261213"
+    },
+    {
+     "value": "google"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261213"
+    },
+    {
+     "value": "(direct)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261213"
+    },
+    {
+     "value": "linkedin.com"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261213"
+    },
+    {
+     "value": "bing"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261213"
+    },
+    {
+     "value": "uni-pannon.hu"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261213"
+    },
+    {
+     "value": "scholar.google.com"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261213"
+    },
+    {
+     "value": "chatgpt.com"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  }
+ ],
+ "rowCount": 21,
+ "metadata": {
+  "currencyCode": "HUF",
+  "timeZone": "Europe/Budapest"
+ },
+ "kind": "analyticsData#runReport"
+}

@@ -1,0 +1,24 @@
+{
+ "fuzzyclust": [
+  {
+   "path": "/ComplexSystemsIntelligence/fuzzyclust",
+   "title": "fuzzyclust: Fuzzy clustering toolbox",
+   "count": 170,
+   "uniques": 71
+  },
+  {
+   "path": "/ComplexSystemsIntelligence/fuzzyclust/releases",
+   "title": "Releases · fuzzyclust",
+   "count": 41,
+   "uniques": 25
+  }
+ ],
+ "adatbanyaszat": [
+  {
+   "path": "/ComplexSystemsIntelligence/adatbanyaszat",
+   "title": "adatbanyaszat",
+   "count": 210,
+   "uniques": 120
+  }
+ ]
+}

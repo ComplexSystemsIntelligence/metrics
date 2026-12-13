@@ -1,0 +1,35 @@
+{
+ "stats": [
+  {
+   "name": "google.com",
+   "id": "google.com",
+   "count": 41,
+   "ref_scheme": "o"
+  },
+  {
+   "name": "moodle.uni-pannon.hu",
+   "id": "moodle.uni-pannon.hu",
+   "count": 18,
+   "ref_scheme": "h"
+  },
+  {
+   "name": "github.com",
+   "id": "github.com",
+   "count": 11,
+   "ref_scheme": "h"
+  },
+  {
+   "name": "",
+   "id": "",
+   "count": 25,
+   "ref_scheme": null
+  },
+  {
+   "name": "www.abonyilab.com",
+   "id": "www.abonyilab.com",
+   "count": 7,
+   "ref_scheme": "h"
+  }
+ ],
+ "more": false
+}

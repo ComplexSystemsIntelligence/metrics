@@ -1,0 +1,225 @@
+{
+ "aggregations": {},
+ "hits": {
+  "hits": [
+   {
+    "created": "2026-10-01T09:00:00+00:00",
+    "modified": "2026-12-01T09:00:00+00:00",
+    "id": 17000101,
+    "conceptrecid": "17000100",
+    "doi": "10.5281/zenodo.17000101",
+    "conceptdoi": "10.5281/zenodo.17000100",
+    "doi_url": "https://doi.org/10.5281/zenodo.17000101",
+    "title": "ComplexSystemsIntelligence/fuzzyclust: v1.0",
+    "links": {
+     "self": "https://zenodo.org/api/records/17000101",
+     "html": "https://zenodo.org/records/17000101"
+    },
+    "metadata": {
+     "title": "ComplexSystemsIntelligence/fuzzyclust: v1.0",
+     "doi": "10.5281/zenodo.17000101",
+     "publication_date": "2026-10-01",
+     "resource_type": {
+      "title": "Software",
+      "type": "software"
+     },
+     "creators": [
+      {
+       "name": "Complex Systems Intelligence"
+      }
+     ],
+     "related_identifiers": [
+      {
+       "identifier": "https://github.com/ComplexSystemsIntelligence/fuzzyclust/tree/v1.0",
+       "relation": "isSupplementTo",
+       "resource_type": "software",
+       "scheme": "url"
+      }
+     ],
+     "relations": {
+      "version": [
+       {
+        "index": 1,
+        "is_last": true
+       }
+      ]
+     }
+    },
+    "stats": {
+     "downloads": 64,
+     "unique_downloads": 51,
+     "views": 311,
+     "unique_views": 270,
+     "version_downloads": 102,
+     "version_unique_downloads": 85,
+     "version_unique_views": 401,
+     "version_views": 466,
+     "version_volume": 91000000.0,
+     "volume": 60000000.0
+    },
+    "state": "done",
+    "submitted": true
+   },
+   {
+    "created": "2026-10-01T09:00:00+00:00",
+    "modified": "2026-12-01T09:00:00+00:00",
+    "id": 17000201,
+    "conceptrecid": "17000200",
+    "doi": "10.5281/zenodo.17000201",
+    "conceptdoi": "10.5281/zenodo.17000200",
+    "doi_url": "https://doi.org/10.5281/zenodo.17000201",
+    "title": "Adatbányászat – nyílt tankönyv (adatbanyaszat)",
+    "links": {
+     "self": "https://zenodo.org/api/records/17000201",
+     "html": "https://zenodo.org/records/17000201"
+    },
+    "metadata": {
+     "title": "Adatbányászat – nyílt tankönyv (adatbanyaszat)",
+     "doi": "10.5281/zenodo.17000201",
+     "publication_date": "2026-10-01",
+     "resource_type": {
+      "title": "Publication",
+      "type": "publication"
+     },
+     "creators": [
+      {
+       "name": "Complex Systems Intelligence"
+      }
+     ],
+     "related_identifiers": [],
+     "relations": {
+      "version": [
+       {
+        "index": 1,
+        "is_last": true
+       }
+      ]
+     }
+    },
+    "stats": {
+     "downloads": 140,
+     "unique_downloads": 118,
+     "views": 520,
+     "unique_views": 470,
+     "version_downloads": 140,
+     "version_unique_downloads": 118,
+     "version_unique_views": 470,
+     "version_views": 520
+    },
+    "state": "done",
+    "submitted": true
+   },
+   {
+    "created": "2026-10-01T09:00:00+00:00",
+    "modified": "2026-12-01T09:00:00+00:00",
+    "id": 17000301,
+    "conceptrecid": "17000300",
+    "doi": "10.5281/zenodo.17000301",
+    "conceptdoi": "10.5281/zenodo.17000300",
+    "doi_url": "https://doi.org/10.5281/zenodo.17000301",
+    "title": "Equation discovery companion book",
+    "links": {
+     "self": "https://zenodo.org/api/records/17000301",
+     "html": "https://zenodo.org/records/17000301"
+    },
+    "metadata": {
+     "title": "Equation discovery companion book",
+     "doi": "10.5281/zenodo.17000301",
+     "publication_date": "2026-10-01",
+     "resource_type": {
+      "title": "Software",
+      "type": "software"
+     },
+     "creators": [
+      {
+       "name": "Complex Systems Intelligence"
+      }
+     ],
+     "related_identifiers": [
+      {
+       "identifier": "https://github.com/ComplexSystemsIntelligence/eqdisco/tree/v0.2",
+       "relation": "isSupplementTo",
+       "resource_type": "software",
+       "scheme": "url"
+      }
+     ],
+     "relations": {
+      "version": [
+       {
+        "index": 1,
+        "is_last": true
+       }
+      ]
+     }
+    },
+    "stats": {
+     "this_version": {
+      "views": 77,
+      "unique_views": 70,
+      "downloads": 21,
+      "unique_downloads": 19,
+      "data_volume": 12000000.0
+     },
+     "all_versions": {
+      "views": 90,
+      "unique_views": 81,
+      "downloads": 25,
+      "unique_downloads": 22,
+      "data_volume": 14000000.0
+     }
+    },
+    "state": "done",
+    "submitted": true
+   },
+   {
+    "created": "2026-10-01T09:00:00+00:00",
+    "modified": "2026-12-01T09:00:00+00:00",
+    "id": 17000401,
+    "conceptrecid": "17000400",
+    "doi": "10.5281/zenodo.17000401",
+    "conceptdoi": "10.5281/zenodo.17000400",
+    "doi_url": "https://doi.org/10.5281/zenodo.17000401",
+    "title": "Complex systems lecture slides 2026",
+    "links": {
+     "self": "https://zenodo.org/api/records/17000401",
+     "html": "https://zenodo.org/records/17000401"
+    },
+    "metadata": {
+     "title": "Complex systems lecture slides 2026",
+     "doi": "10.5281/zenodo.17000401",
+     "publication_date": "2026-10-01",
+     "resource_type": {
+      "title": "Presentation",
+      "type": "presentation"
+     },
+     "creators": [
+      {
+       "name": "Complex Systems Intelligence"
+      }
+     ],
+     "related_identifiers": [],
+     "relations": {
+      "version": [
+       {
+        "index": 1,
+        "is_last": true
+       }
+      ]
+     }
+    },
+    "stats": {
+     "downloads": 9,
+     "unique_downloads": 8,
+     "views": 40,
+     "unique_views": 36
+    },
+    "state": "done",
+    "submitted": true
+   }
+  ],
+  "total": 4
+ },
+ "links": {
+  "self": "https://zenodo.org/api/records?page=1&size=100"
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "fuzzyclust": {
+  "name": "fuzzyclust",
+  "owner": {
+   "login": "conda-forge"
+  },
+  "full_name": "conda-forge/fuzzyclust",
+  "summary": "Fuzzy clustering toolbox",
+  "latest_version": "1.0",
+  "versions": [
+   "0.9",
+   "1.0"
+  ],
+  "license": "MIT",
+  "conda_platforms": [
+   "noarch"
+  ],
+  "files": [
+   {
+    "basename": "noarch/fuzzyclust-0.9-pyhd8ed1ab_0.conda",
+    "version": "0.9",
+    "ndownloads": 141,
+    "size": 120000,
+    "upload_time": "2026-06-11 10:00:00.000000+00:00",
+    "attrs": {
+     "subdir": "noarch"
+    }
+   },
+   {
+    "basename": "noarch/fuzzyclust-1.0-pyhd8ed1ab_0.conda",
+    "version": "1.0",
+    "ndownloads": 233,
+    "size": 125000,
+    "upload_time": "2026-10-02 10:00:00.000000+00:00",
+    "attrs": {
+     "subdir": "noarch"
+    }
+   }
+  ]
+ }
+}

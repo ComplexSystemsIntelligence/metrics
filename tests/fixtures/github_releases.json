@@ -1,0 +1,267 @@
+{
+ "fuzzyclust": [
+  {
+   "id": 11,
+   "tag_name": "v1.0",
+   "name": "v1.0",
+   "draft": false,
+   "prerelease": false,
+   "created_at": "2026-10-01T09:00:00Z",
+   "published_at": "2026-10-01T09:00:00Z",
+   "assets": [
+    {
+     "url": "https://api.github.com/repos/ComplexSystemsIntelligence/x/releases/assets/101",
+     "id": 101,
+     "name": "fuzzyclust-1.0-book.pdf",
+     "label": "",
+     "content_type": "application/pdf",
+     "state": "uploaded",
+     "size": 1500000,
+     "download_count": 214,
+     "created_at": "2026-10-01T09:00:00Z",
+     "updated_at": "2026-10-01T09:00:00Z",
+     "browser_download_url": "https://github.com/ComplexSystemsIntelligence/x/releases/download/v/fuzzyclust-1.0-book.pdf"
+    },
+    {
+     "url": "https://api.github.com/repos/ComplexSystemsIntelligence/x/releases/assets/102",
+     "id": 102,
+     "name": "fuzzyclust-1.0-book.epub",
+     "label": "",
+     "content_type": "application/epub+zip",
+     "state": "uploaded",
+     "size": 1500000,
+     "download_count": 37,
+     "created_at": "2026-10-01T09:00:00Z",
+     "updated_at": "2026-10-01T09:00:00Z",
+     "browser_download_url": "https://github.com/ComplexSystemsIntelligence/x/releases/download/v/fuzzyclust-1.0-book.epub"
+    },
+    {
+     "url": "https://api.github.com/repos/ComplexSystemsIntelligence/x/releases/assets/103",
+     "id": 103,
+     "name": "fuzzyclust-1.0-py3-none-any.whl",
+     "label": "",
+     "content_type": "application/zip",
+     "state": "uploaded",
+     "size": 1500000,
+     "download_count": 58,
+     "created_at": "2026-10-01T09:00:00Z",
+     "updated_at": "2026-10-01T09:00:00Z",
+     "browser_download_url": "https://github.com/ComplexSystemsIntelligence/x/releases/download/v/fuzzyclust-1.0-py3-none-any.whl"
+    },
+    {
+     "url": "https://api.github.com/repos/ComplexSystemsIntelligence/x/releases/assets/104",
+     "id": 104,
+     "name": "fuzzyclust-1.0.tar.gz",
+     "label": "",
+     "content_type": "application/gzip",
+     "state": "uploaded",
+     "size": 1500000,
+     "download_count": 12,
+     "created_at": "2026-10-01T09:00:00Z",
+     "updated_at": "2026-10-01T09:00:00Z",
+     "browser_download_url": "https://github.com/ComplexSystemsIntelligence/x/releases/download/v/fuzzyclust-1.0.tar.gz"
+    }
+   ],
+   "html_url": "https://github.com/ComplexSystemsIntelligence/x/releases/tag/v1.0"
+  },
+  {
+   "id": 10,
+   "tag_name": "v0.9",
+   "name": "v0.9",
+   "draft": false,
+   "prerelease": false,
+   "created_at": "2026-10-01T09:00:00Z",
+   "published_at": "2026-10-01T09:00:00Z",
+   "assets": [
+    {
+     "url": "https://api.github.com/repos/ComplexSystemsIntelligence/x/releases/assets/99",
+     "id": 99,
+     "name": "fuzzyclust-0.9-book.pdf",
+     "label": "",
+     "content_type": "application/pdf",
+     "state": "uploaded",
+     "size": 1500000,
+     "download_count": 96,
+     "created_at": "2026-10-01T09:00:00Z",
+     "updated_at": "2026-10-01T09:00:00Z",
+     "browser_download_url": "https://github.com/ComplexSystemsIntelligence/x/releases/download/v/fuzzyclust-0.9-book.pdf"
+    }
+   ],
+   "html_url": "https://github.com/ComplexSystemsIntelligence/x/releases/tag/v0.9"
+  }
+ ],
+ "eqdisco": [
+  {
+   "id": 21,
+   "tag_name": "v0.2",
+   "name": "v0.2",
+   "draft": false,
+   "prerelease": false,
+   "created_at": "2026-10-01T09:00:00Z",
+   "published_at": "2026-10-01T09:00:00Z",
+   "assets": [
+    {
+     "url": "https://api.github.com/repos/ComplexSystemsIntelligence/x/releases/assets/201",
+     "id": 201,
+     "name": "eqdisco-0.2-book.pdf",
+     "label": "",
+     "content_type": "application/pdf",
+     "state": "uploaded",
+     "size": 1500000,
+     "download_count": 88,
+     "created_at": "2026-10-01T09:00:00Z",
+     "updated_at": "2026-10-01T09:00:00Z",
+     "browser_download_url": "https://github.com/ComplexSystemsIntelligence/x/releases/download/v/eqdisco-0.2-book.pdf"
+    },
+    {
+     "url": "https://api.github.com/repos/ComplexSystemsIntelligence/x/releases/assets/202",
+     "id": 202,
+     "name": "eqdisco-0.2-py3-none-any.whl",
+     "label": "",
+     "content_type": "application/zip",
+     "state": "uploaded",
+     "size": 1500000,
+     "download_count": 19,
+     "created_at": "2026-10-01T09:00:00Z",
+     "updated_at": "2026-10-01T09:00:00Z",
+     "browser_download_url": "https://github.com/ComplexSystemsIntelligence/x/releases/download/v/eqdisco-0.2-py3-none-any.whl"
+    }
+   ],
+   "html_url": "https://github.com/ComplexSystemsIntelligence/x/releases/tag/v0.2"
+  }
+ ],
+ "mvtsa": [
+  {
+   "id": 31,
+   "tag_name": "v0.3.1",
+   "name": "v0.3.1",
+   "draft": false,
+   "prerelease": false,
+   "created_at": "2026-10-01T09:00:00Z",
+   "published_at": "2026-10-01T09:00:00Z",
+   "assets": [
+    {
+     "url": "https://api.github.com/repos/ComplexSystemsIntelligence/x/releases/assets/301",
+     "id": 301,
+     "name": "mvtsa-0.3.1-py3-none-any.whl",
+     "label": "",
+     "content_type": "application/zip",
+     "state": "uploaded",
+     "size": 1500000,
+     "download_count": 7,
+     "created_at": "2026-10-01T09:00:00Z",
+     "updated_at": "2026-10-01T09:00:00Z",
+     "browser_download_url": "https://github.com/ComplexSystemsIntelligence/x/releases/download/v/mvtsa-0.3.1-py3-none-any.whl"
+    }
+   ],
+   "html_url": "https://github.com/ComplexSystemsIntelligence/x/releases/tag/v0.3.1"
+  }
+ ],
+ "adatbanyaszat": [
+  {
+   "id": 41,
+   "tag_name": "v2026.1",
+   "name": "v2026.1",
+   "draft": false,
+   "prerelease": false,
+   "created_at": "2026-10-01T09:00:00Z",
+   "published_at": "2026-10-01T09:00:00Z",
+   "assets": [
+    {
+     "url": "https://api.github.com/repos/ComplexSystemsIntelligence/x/releases/assets/401",
+     "id": 401,
+     "name": "adatbanyaszat.pdf",
+     "label": "",
+     "content_type": "application/pdf",
+     "state": "uploaded",
+     "size": 1500000,
+     "download_count": 412,
+     "created_at": "2026-10-01T09:00:00Z",
+     "updated_at": "2026-10-01T09:00:00Z",
+     "browser_download_url": "https://github.com/ComplexSystemsIntelligence/x/releases/download/v/adatbanyaszat.pdf"
+    },
+    {
+     "url": "https://api.github.com/repos/ComplexSystemsIntelligence/x/releases/assets/402",
+     "id": 402,
+     "name": "adatbanyaszat.epub",
+     "label": "",
+     "content_type": "application/epub+zip",
+     "state": "uploaded",
+     "size": 1500000,
+     "download_count": 63,
+     "created_at": "2026-10-01T09:00:00Z",
+     "updated_at": "2026-10-01T09:00:00Z",
+     "browser_download_url": "https://github.com/ComplexSystemsIntelligence/x/releases/download/v/adatbanyaszat.epub"
+    },
+    {
+     "url": "https://api.github.com/repos/ComplexSystemsIntelligence/x/releases/assets/403",
+     "id": 403,
+     "name": "adatbanyaszat-html.zip",
+     "label": "",
+     "content_type": "application/zip",
+     "state": "uploaded",
+     "size": 1500000,
+     "download_count": 9,
+     "created_at": "2026-10-01T09:00:00Z",
+     "updated_at": "2026-10-01T09:00:00Z",
+     "browser_download_url": "https://github.com/ComplexSystemsIntelligence/x/releases/download/v/adatbanyaszat-html.zip"
+    }
+   ],
+   "html_url": "https://github.com/ComplexSystemsIntelligence/x/releases/tag/v2026.1"
+  },
+  {
+   "id": 42,
+   "tag_name": "v2026.2-draft",
+   "name": "v2026.2-draft",
+   "draft": true,
+   "prerelease": false,
+   "created_at": "2026-10-01T09:00:00Z",
+   "published_at": "2026-10-01T09:00:00Z",
+   "assets": [
+    {
+     "url": "https://api.github.com/repos/ComplexSystemsIntelligence/x/releases/assets/404",
+     "id": 404,
+     "name": "draft.pdf",
+     "label": "",
+     "content_type": "application/pdf",
+     "state": "uploaded",
+     "size": 1500000,
+     "download_count": 0,
+     "created_at": "2026-10-01T09:00:00Z",
+     "updated_at": "2026-10-01T09:00:00Z",
+     "browser_download_url": "https://github.com/ComplexSystemsIntelligence/x/releases/download/v/draft.pdf"
+    }
+   ],
+   "html_url": "https://github.com/ComplexSystemsIntelligence/x/releases/tag/v2026.2-draft"
+  }
+ ],
+ "rendszermernokseg": [
+  {
+   "id": 51,
+   "tag_name": "v1.0",
+   "name": "v1.0",
+   "draft": false,
+   "prerelease": false,
+   "created_at": "2026-10-01T09:00:00Z",
+   "published_at": "2026-10-01T09:00:00Z",
+   "assets": [
+    {
+     "url": "https://api.github.com/repos/ComplexSystemsIntelligence/x/releases/assets/501",
+     "id": 501,
+     "name": "rendszermernokseg.pdf",
+     "label": "",
+     "content_type": "application/pdf",
+     "state": "uploaded",
+     "size": 1500000,
+     "download_count": 131,
+     "created_at": "2026-10-01T09:00:00Z",
+     "updated_at": "2026-10-01T09:00:00Z",
+     "browser_download_url": "https://github.com/ComplexSystemsIntelligence/x/releases/download/v/rendszermernokseg.pdf"
+    }
+   ],
+   "html_url": "https://github.com/ComplexSystemsIntelligence/x/releases/tag/v1.0"
+  }
+ ],
+ "vibe-coding": [],
+ "ComplexSystemsIntelligence.github.io": []
+}
