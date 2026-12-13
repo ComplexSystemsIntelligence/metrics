@@ -82,7 +82,12 @@
   ]
  },
  "alarmkit": {
-  "asset_kinds": [],
+  "asset_kinds": [
+   "book_epub",
+   "book_pdf",
+   "sdist",
+   "wheel"
+  ],
   "description": "Data-driven alarm management in Python: KPIs, nuisance alarms, alarm design, floods, prediction, operator support (scikit-learn compatible) + open book",
   "full_name": "ComplexSystemsIntelligence/alarmkit",
   "has_pages": true,
@@ -103,7 +108,7 @@
   },
   "stars": 0,
   "topics": [],
-  "type": "book"
+  "type": "package"
  },
  "biztonsagkritikus-rendszerek": {
   "asset_kinds": [

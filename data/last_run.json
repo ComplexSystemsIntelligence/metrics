@@ -1,12 +1,12 @@
 {
  "_run": {
   "date": "2026-12-13",
-  "started": "2026-12-13T09:33:10+00:00"
+  "started": "2026-12-13T09:53:54+00:00"
  },
  "conda": {
   "added": 0,
   "rows": 0,
-  "seconds": 12.5,
+  "seconds": 13.2,
   "status": "ok",
   "updated": 0
  },
@@ -20,16 +20,16 @@
   "status": "error"
  },
  "github_public": {
-  "added": 0,
-  "rows": 223,
-  "seconds": 15.8,
+  "added": 4,
+  "rows": 227,
+  "seconds": 15.1,
   "status": "ok",
   "updated": 0
  },
  "github_traffic": {
   "added": 0,
   "rows": 1958,
-  "seconds": 23.3,
+  "seconds": 18.8,
   "status": "ok",
   "updated": 0
  },
@@ -43,7 +43,7 @@
  "pypi": {
   "added": 0,
   "rows": 301,
-  "seconds": 17.4,
+  "seconds": 17.5,
   "status": "ok",
   "updated": 0
  },
@@ -55,7 +55,7 @@
  "zenodo": {
   "added": 0,
   "rows": 152,
-  "seconds": 1.5,
+  "seconds": 0.8,
   "status": "ok",
   "updated": 0
  }
