@@ -53,15 +53,36 @@ class GoogleClients:
         return self._gsc.searchanalytics().query(siteUrl=site_url, body=body).execute()
 
 
+def _parse_sa(raw: str) -> dict:
+    """Accept the key file's JSON, also when pasted base64-encoded or wrapped in quotes."""
+    import base64
+    text = raw.strip().lstrip("\ufeff")
+    candidates = [text]
+    if text[:1] in "\"'" and text[-1:] == text[:1]:
+        candidates.append(text[1:-1].encode().decode("unicode_escape"))
+    try:
+        candidates.append(base64.b64decode(text, validate=False).decode("utf-8"))
+    except Exception:  # noqa: BLE001
+        pass
+    for cand in candidates:
+        try:
+            info = json.loads(cand)
+        except ValueError:
+            continue
+        if isinstance(info, dict) and info.get("type") == "service_account":
+            return info
+    # describe the shape only, never the content
+    raise RuntimeError(
+        "GOOGLE_SA_JSON is not a service-account key file "
+        f"(length {len(text)}, starts with '{{': {text[:1] == '{'}, "
+        f"mentions service_account: {'service_account' in text})")
+
 def clients(ctx: Context):
     if ctx.google_factory is not None:
         return ctx.google_factory
     raw = ctx.secret("GOOGLE_SA_JSON")
     if not raw:
         raise SourceSkipped("GOOGLE_SA_JSON not set")
-    try:
-        info = json.loads(raw)
-    except ValueError as exc:
-        raise RuntimeError("GOOGLE_SA_JSON is not valid JSON") from exc
+    info = _parse_sa(raw)
     ctx.google_factory = GoogleClients(info)
     return ctx.google_factory
