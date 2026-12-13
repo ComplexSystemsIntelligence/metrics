@@ -52,7 +52,15 @@ def collect(ctx: Context) -> list[dict]:
         params = {"start": start, "end": end, "limit": 100, "daily": "true"}
         if exclude:
             params["exclude_paths"] = exclude
-        data = ctx.http.get_json(f"{api}/stats/hits", params=params, headers=headers) or {}
+        try:
+            data = ctx.http.get_json(f"{api}/stats/hits", params=params, headers=headers) or {}
+        except Exception as exc:  # noqa: BLE001
+            # GoatCounter answers 404 while a site has not recorded any pageview yet.
+            if "404" in str(exc):
+                log.info("goatcounter: no pageviews recorded yet")
+                data = {}
+            else:
+                raise
         hits = data.get("hits") or []
         for h in hits:
             if h.get("event"):
