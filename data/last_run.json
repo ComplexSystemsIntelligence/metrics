@@ -1,63 +1,63 @@
 {
  "_run": {
-  "date": "2026-12-13",
-  "started": "2026-12-13T10:50:21+00:00"
+  "date": "2026-12-14",
+  "started": "2026-12-14T04:59:59+00:00"
  },
  "conda": {
   "added": 0,
   "rows": 0,
-  "seconds": 27.4,
+  "seconds": 11.4,
   "status": "ok",
   "updated": 0
  },
  "discovery": {
-  "repos": 30,
+  "repos": 31,
   "status": "ok"
  },
  "ga4": {
-  "added": 65,
-  "rows": 65,
-  "seconds": 2.6,
+  "added": 87,
+  "rows": 152,
+  "seconds": 1.4,
+  "status": "ok",
+  "updated": 10
+ },
+ "github_public": {
+  "added": 235,
+  "rows": 235,
+  "seconds": 18.8,
   "status": "ok",
   "updated": 0
  },
- "github_public": {
-  "added": 4,
-  "rows": 231,
-  "seconds": 17.1,
-  "status": "ok",
-  "updated": 4
- },
  "github_traffic": {
-  "added": 0,
-  "rows": 1958,
-  "seconds": 20.3,
+  "added": 346,
+  "rows": 2014,
+  "seconds": 25.5,
   "status": "ok",
   "updated": 0
  },
  "goatcounter": {
-  "added": 0,
-  "rows": 0,
-  "seconds": 1.9,
+  "added": 84,
+  "rows": 84,
+  "seconds": 2.0,
   "status": "ok",
   "updated": 0
  },
  "pypi": {
-  "added": 0,
-  "rows": 301,
-  "seconds": 17.4,
+  "added": 11,
+  "rows": 310,
+  "seconds": 17.7,
   "status": "ok",
   "updated": 0
  },
  "search_console": {
   "message": "RuntimeError: all Search Console queries failed",
-  "seconds": 0.5,
+  "seconds": 0.7,
   "status": "error"
  },
  "zenodo": {
-  "added": 8,
+  "added": 160,
   "rows": 160,
-  "seconds": 0.8,
+  "seconds": 1.7,
   "status": "ok",
   "updated": 0
  }

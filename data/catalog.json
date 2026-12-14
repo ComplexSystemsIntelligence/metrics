@@ -186,6 +186,44 @@
   "topics": [],
   "type": "portal"
  },
+ "context-response-distributions": {
+  "asset_kinds": [],
+  "description": "How context reshapes the distribution of LLM recommendations: method, Python package (ctxdist), data and results",
+  "full_name": "ComplexSystemsIntelligence/context-response-distributions",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/context-response-distributions",
+  "name": "context-response-distributions",
+  "pages_url": "https://complexsystemsintelligence.github.io/context-response-distributions/",
+  "repo": {
+   "archived": false,
+   "description": "How context reshapes the distribution of LLM recommendations: method, Python package (ctxdist), data and results",
+   "full_name": "ComplexSystemsIntelligence/context-response-distributions",
+   "has_pages": true,
+   "homepage": "https://complexsystemsintelligence.github.io/context-response-distributions",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/context-response-distributions",
+   "language": "Jupyter Notebook",
+   "name": "context-response-distributions",
+   "pages_url": "https://complexsystemsintelligence.github.io/context-response-distributions/",
+   "topics": [
+    "embeddings",
+    "energy-distance",
+    "large-language-models",
+    "llm-evaluation",
+    "prompt-engineering",
+    "reproducibility"
+   ]
+  },
+  "stars": 0,
+  "topics": [
+   "embeddings",
+   "energy-distance",
+   "large-language-models",
+   "llm-evaluation",
+   "prompt-engineering",
+   "reproducibility"
+  ],
+  "type": "book"
+ },
  "data-mining": {
   "asset_kinds": [],
   "description": "Data Mining – A Tool for Efficiency: open textbook (English edition), Quarto + Python",

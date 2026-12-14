@@ -300,3 +300,14 @@ date,source,item,dim,metric,value
 2026-12-12,pypi,survml,,downloads,9
 2026-12-12,pypi,tcdtree,,downloads,2
 2026-12-12,pypi,visibgraph,,downloads,3
+2026-12-13,pypi,easyiec,,downloads,1
+2026-12-13,pypi,eqdisco,,downloads,2
+2026-12-13,pypi,fuzzyclust,,downloads,3
+2026-12-13,pypi,gkgnet,,downloads,2
+2026-12-13,pypi,hatvis,,downloads,1
+2026-12-13,pypi,hingekit,,downloads,106
+2026-12-13,pypi,nocad,,downloads,1
+2026-12-13,pypi,spmviz,,downloads,5
+2026-12-13,pypi,srdkit,,downloads,3
+2026-12-13,pypi,survml,,downloads,5
+2026-12-13,pypi,tcdtree,,downloads,2
