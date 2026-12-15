@@ -1,12 +1,12 @@
 {
  "_run": {
-  "date": "2026-12-14",
-  "started": "2026-12-14T04:59:59+00:00"
+  "date": "2026-12-15",
+  "started": "2026-12-15T04:52:04+00:00"
  },
  "conda": {
   "added": 0,
   "rows": 0,
-  "seconds": 11.4,
+  "seconds": 13.9,
   "status": "ok",
   "updated": 0
  },
@@ -15,49 +15,49 @@
   "status": "ok"
  },
  "ga4": {
-  "added": 87,
-  "rows": 152,
-  "seconds": 1.4,
+  "added": 131,
+  "rows": 282,
+  "seconds": 1.5,
   "status": "ok",
-  "updated": 10
+  "updated": 7
  },
  "github_public": {
   "added": 235,
   "rows": 235,
-  "seconds": 18.8,
+  "seconds": 17.7,
   "status": "ok",
   "updated": 0
  },
  "github_traffic": {
-  "added": 346,
-  "rows": 2014,
-  "seconds": 25.5,
+  "added": 438,
+  "rows": 1954,
+  "seconds": 24.8,
   "status": "ok",
-  "updated": 0
+  "updated": 16
  },
  "goatcounter": {
-  "added": 84,
-  "rows": 84,
+  "added": 1,
+  "rows": 1,
   "seconds": 2.0,
   "status": "ok",
   "updated": 0
  },
  "pypi": {
-  "added": 11,
-  "rows": 310,
-  "seconds": 17.7,
+  "added": 12,
+  "rows": 321,
+  "seconds": 17.8,
   "status": "ok",
   "updated": 0
  },
  "search_console": {
   "message": "RuntimeError: all Search Console queries failed",
-  "seconds": 0.7,
+  "seconds": 0.6,
   "status": "error"
  },
  "zenodo": {
-  "added": 160,
-  "rows": 160,
-  "seconds": 1.7,
+  "added": 168,
+  "rows": 168,
+  "seconds": 1.4,
   "status": "ok",
   "updated": 0
  }

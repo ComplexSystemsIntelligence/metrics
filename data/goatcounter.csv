@@ -83,3 +83,4 @@ date,source,item,dim,metric,value
 2026-12-14,goatcounter,srdkit,/srdkit,visits,0
 2026-12-14,goatcounter,srdkit,/srdkit/book,visits,0
 2026-12-14,goatcounter,survml,/survml/book,visits,0
+2026-12-15,goatcounter,all,com.linkedin.android,referrer_visits,1

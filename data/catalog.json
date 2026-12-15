@@ -222,7 +222,10 @@
    "prompt-engineering",
    "reproducibility"
   ],
-  "type": "book"
+  "type": "book",
+  "zenodo": [
+   "25177185"
+  ]
  },
  "data-mining": {
   "asset_kinds": [],
