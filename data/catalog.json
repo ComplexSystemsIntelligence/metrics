@@ -162,6 +162,65 @@
   ],
   "type": "book"
  },
+ "cocross": {
+  "asset_kinds": [
+   "book_epub",
+   "book_pdf",
+   "sdist",
+   "wheel"
+  ],
+  "description": "Co-ordering many linked tables by crossing minimisation: one order per entity set over star, chain and cyclic schemas, single-table seriation, cells, rankings and decision views, with a companion book.",
+  "full_name": "ComplexSystemsIntelligence/cocross",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/cocross",
+  "name": "cocross",
+  "pages_url": "https://complexsystemsintelligence.github.io/cocross/",
+  "pypi": "cocross",
+  "repo": {
+   "archived": false,
+   "description": "Co-ordering many linked tables by crossing minimisation: one order per entity set over star, chain and cyclic schemas, single-table seriation, cells, rankings and decision views, with a companion book.",
+   "full_name": "ComplexSystemsIntelligence/cocross",
+   "has_pages": true,
+   "homepage": "https://complexsystemsintelligence.github.io/cocross/",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/cocross",
+   "language": "TeX",
+   "name": "cocross",
+   "pages_url": "https://complexsystemsintelligence.github.io/cocross/",
+   "topics": [
+    "cell-formation",
+    "co-clustering",
+    "crossing-minimization",
+    "design-structure-matrix",
+    "knowledge-graph",
+    "matrix-reordering",
+    "mcdm",
+    "multipartite-graphs",
+    "python",
+    "ranking",
+    "scikit-learn",
+    "seriation"
+   ]
+  },
+  "stars": 0,
+  "topics": [
+   "cell-formation",
+   "co-clustering",
+   "crossing-minimization",
+   "design-structure-matrix",
+   "knowledge-graph",
+   "matrix-reordering",
+   "mcdm",
+   "multipartite-graphs",
+   "python",
+   "ranking",
+   "scikit-learn",
+   "seriation"
+  ],
+  "type": "package",
+  "zenodo": [
+   "25237855"
+  ]
+ },
  "complexsystemsintelligence.github.io": {
   "asset_kinds": [],
   "description": "Landing page of Complex Systems Intelligence – open textbooks, research software and data of the HUN-REN–PE Complex Systems Monitoring Research Group (www.abonyilab.com)",
@@ -617,6 +676,30 @@
    "25146451"
   ]
  },
+ "knowing-is-not-using": {
+  "asset_kinds": [],
+  "description": "Knowing is not using: a System One decision model recalls facts but does not combine them into a decision. Method, package, complete data and results.",
+  "full_name": "ComplexSystemsIntelligence/knowing-is-not-using",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/knowing-is-not-using",
+  "name": "knowing-is-not-using",
+  "pages_url": "https://complexsystemsintelligence.github.io/knowing-is-not-using/",
+  "repo": {
+   "archived": false,
+   "description": "Knowing is not using: a System One decision model recalls facts but does not combine them into a decision. Method, package, complete data and results.",
+   "full_name": "ComplexSystemsIntelligence/knowing-is-not-using",
+   "has_pages": true,
+   "homepage": "https://complexsystemsintelligence.github.io/knowing-is-not-using",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/knowing-is-not-using",
+   "language": "Jupyter Notebook",
+   "name": "knowing-is-not-using",
+   "pages_url": "https://complexsystemsintelligence.github.io/knowing-is-not-using/",
+   "topics": []
+  },
+  "stars": 0,
+  "topics": [],
+  "type": "book"
+ },
  "llm-ontology-feedback": {
   "asset_kinds": [],
   "description": "Prompts, ontology, code and aggregated results for ontology-guided LLM analysis of textual feedback (traceable problem priorities)",
@@ -872,6 +955,30 @@
    "reproducibility",
    "semantic-geometry"
   ],
+  "type": "book"
+ },
+ "periodic-precedence-networks": {
+  "asset_kinds": [],
+  "description": "Failure tolerance and deadline risk in periodic precedence networks, with course curricula as the worked application (package periodnet)",
+  "full_name": "ComplexSystemsIntelligence/periodic-precedence-networks",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/periodic-precedence-networks",
+  "name": "periodic-precedence-networks",
+  "pages_url": "https://complexsystemsintelligence.github.io/periodic-precedence-networks/",
+  "repo": {
+   "archived": false,
+   "description": "Failure tolerance and deadline risk in periodic precedence networks, with course curricula as the worked application (package periodnet)",
+   "full_name": "ComplexSystemsIntelligence/periodic-precedence-networks",
+   "has_pages": true,
+   "homepage": "https://complexsystemsintelligence.github.io/periodic-precedence-networks/",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/periodic-precedence-networks",
+   "language": "Jupyter Notebook",
+   "name": "periodic-precedence-networks",
+   "pages_url": "https://complexsystemsintelligence.github.io/periodic-precedence-networks/",
+   "topics": []
+  },
+  "stars": 0,
+  "topics": [],
   "type": "book"
  },
  "rendezvenynaptar": {

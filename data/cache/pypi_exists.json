@@ -11,6 +11,10 @@
   "checked": "2026-12-13",
   "exists": false
  },
+ "cocross": {
+  "checked": "2026-12-16",
+  "exists": true
+ },
  "complexsystemsintelligence": {
   "checked": "2026-12-13",
   "exists": false
@@ -55,6 +59,10 @@
   "checked": "2026-12-13",
   "exists": true
  },
+ "knowing-is-not-using": {
+  "checked": "2026-12-16",
+  "exists": false
+ },
  "llm-ontology-feedback": {
   "checked": "2026-12-13",
   "exists": false
@@ -77,6 +85,10 @@
  },
  "oejts-embedding-axes": {
   "checked": "2026-12-13",
+  "exists": false
+ },
+ "periodic-precedence-networks": {
+  "checked": "2026-12-16",
   "exists": false
  },
  "rendezvenynaptar": {
