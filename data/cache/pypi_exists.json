@@ -27,6 +27,10 @@
   "checked": "2026-12-13",
   "exists": true
  },
+ "datareconciliation": {
+  "checked": "2026-12-18",
+  "exists": false
+ },
  "easyiec": {
   "checked": "2026-12-13",
   "exists": true
@@ -91,12 +95,20 @@
   "checked": "2026-12-16",
   "exists": false
  },
+ "pysoftsensor": {
+  "checked": "2026-12-18",
+  "exists": false
+ },
  "rendezvenynaptar": {
   "checked": "2026-12-13",
   "exists": false
  },
  "rendszermernokseg": {
   "checked": "2026-12-13",
+  "exists": false
+ },
+ "soft-sensors": {
+  "checked": "2026-12-18",
   "exists": false
  },
  "spmviz": {

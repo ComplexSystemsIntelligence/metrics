@@ -356,3 +356,15 @@ date,source,item,dim,metric,value
 2026-12-16,pypi,tcdtree,,downloads,1
 2026-12-16,pypi,vibe-coding,,downloads,2
 2026-12-16,pypi,visibgraph,,downloads,1
+2026-12-17,pypi,cocross,,downloads,9
+2026-12-17,pypi,fuzzyclust,,downloads,3
+2026-12-17,pypi,gkgnet,,downloads,2
+2026-12-17,pypi,graphclust,,downloads,2
+2026-12-17,pypi,hatvis,,downloads,1
+2026-12-17,pypi,hingekit,,downloads,2
+2026-12-17,pypi,mvtsa,,downloads,2
+2026-12-17,pypi,nocad,,downloads,1
+2026-12-17,pypi,spmviz,,downloads,1
+2026-12-17,pypi,survml,,downloads,1
+2026-12-17,pypi,tcdtree,,downloads,3
+2026-12-17,pypi,visibgraph,,downloads,4

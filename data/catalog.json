@@ -311,6 +311,46 @@
   "topics": [],
   "type": "package"
  },
+ "datareconciliation": {
+  "asset_kinds": [],
+  "description": "Data Reconciliation and Soft Sensors: open textbook and Python package (University of Pannonia, abonyilab.com)",
+  "full_name": "ComplexSystemsIntelligence/datareconciliation",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/datareconciliation",
+  "name": "datareconciliation",
+  "pages_url": "https://complexsystemsintelligence.github.io/datareconciliation/",
+  "repo": {
+   "archived": false,
+   "description": "Data Reconciliation and Soft Sensors: open textbook and Python package (University of Pannonia, abonyilab.com)",
+   "full_name": "ComplexSystemsIntelligence/datareconciliation",
+   "has_pages": true,
+   "homepage": "https://complexsystemsintelligence.github.io/datareconciliation/",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/datareconciliation",
+   "language": "TeX",
+   "name": "datareconciliation",
+   "pages_url": "https://complexsystemsintelligence.github.io/datareconciliation/",
+   "topics": [
+    "data-reconciliation",
+    "gross-error-detection",
+    "mlops",
+    "open-textbook",
+    "process-monitoring",
+    "python",
+    "soft-sensor"
+   ]
+  },
+  "stars": 0,
+  "topics": [
+   "data-reconciliation",
+   "gross-error-detection",
+   "mlops",
+   "open-textbook",
+   "process-monitoring",
+   "python",
+   "soft-sensor"
+  ],
+  "type": "book"
+ },
  "easyiec": {
   "asset_kinds": [
    "book_epub",
@@ -981,6 +1021,48 @@
   "topics": [],
   "type": "book"
  },
+ "pysoftsensor": {
+  "asset_kinds": [],
+  "description": "Soft sensor development and operation in Python – companion package of the open book Soft Sensors in Practice",
+  "full_name": "ComplexSystemsIntelligence/pysoftsensor",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/pysoftsensor",
+  "name": "pysoftsensor",
+  "pages_url": "https://complexsystemsintelligence.github.io/pysoftsensor/",
+  "repo": {
+   "archived": false,
+   "description": "Soft sensor development and operation in Python – companion package of the open book Soft Sensors in Practice",
+   "full_name": "ComplexSystemsIntelligence/pysoftsensor",
+   "has_pages": true,
+   "homepage": "https://complexsystemsintelligence.github.io/pysoftsensor/",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/pysoftsensor",
+   "language": "TeX",
+   "name": "pysoftsensor",
+   "pages_url": "https://complexsystemsintelligence.github.io/pysoftsensor/",
+   "topics": [
+    "chemometrics",
+    "data-reconciliation",
+    "inferential-sensor",
+    "mlops",
+    "process-analytics",
+    "python",
+    "scikit-learn",
+    "soft-sensor"
+   ]
+  },
+  "stars": 0,
+  "topics": [
+   "chemometrics",
+   "data-reconciliation",
+   "inferential-sensor",
+   "mlops",
+   "process-analytics",
+   "python",
+   "scikit-learn",
+   "soft-sensor"
+  ],
+  "type": "book"
+ },
  "rendezvenynaptar": {
   "asset_kinds": [
    "other"
@@ -1055,6 +1137,48 @@
    "textbook",
    "university-of-pannonia",
    "v-model"
+  ],
+  "type": "book"
+ },
+ "soft-sensors": {
+  "asset_kinds": [],
+  "description": "Soft Sensors in Practice: A Lifecycle Methodology with Python – open-access book (Quarto source, apps, Colab notebooks)",
+  "full_name": "ComplexSystemsIntelligence/soft-sensors",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/soft-sensors",
+  "name": "soft-sensors",
+  "pages_url": "https://complexsystemsintelligence.github.io/soft-sensors/",
+  "repo": {
+   "archived": false,
+   "description": "Soft Sensors in Practice: A Lifecycle Methodology with Python – open-access book (Quarto source, apps, Colab notebooks)",
+   "full_name": "ComplexSystemsIntelligence/soft-sensors",
+   "has_pages": true,
+   "homepage": "https://complexsystemsintelligence.github.io/soft-sensors/",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/soft-sensors",
+   "language": "HTML",
+   "name": "soft-sensors",
+   "pages_url": "https://complexsystemsintelligence.github.io/soft-sensors/",
+   "topics": [
+    "inferential-sensor",
+    "mlops",
+    "open-access",
+    "process-analytics",
+    "python",
+    "quarto",
+    "soft-sensor",
+    "textbook"
+   ]
+  },
+  "stars": 0,
+  "topics": [
+   "inferential-sensor",
+   "mlops",
+   "open-access",
+   "process-analytics",
+   "python",
+   "quarto",
+   "soft-sensor",
+   "textbook"
   ],
   "type": "book"
  },
