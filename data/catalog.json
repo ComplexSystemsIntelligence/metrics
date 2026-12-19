@@ -113,6 +113,28 @@
    "25150501"
   ]
  },
+ "biclustkit": {
+  "asset_kinds": [],
+  "description": "Biclustering, multi-way and multi-block clustering of binary, numeric and count data in Python (MDMBC, closed n-sets, fuzzy blocks). Companion package of the open book.",
+  "full_name": "ComplexSystemsIntelligence/biclustkit",
+  "has_pages": false,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/biclustkit",
+  "name": "biclustkit",
+  "repo": {
+   "archived": false,
+   "description": "Biclustering, multi-way and multi-block clustering of binary, numeric and count data in Python (MDMBC, closed n-sets, fuzzy blocks). Companion package of the open book.",
+   "full_name": "ComplexSystemsIntelligence/biclustkit",
+   "has_pages": false,
+   "homepage": "",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/biclustkit",
+   "language": "TeX",
+   "name": "biclustkit",
+   "topics": []
+  },
+  "stars": 0,
+  "topics": [],
+  "type": "other"
+ },
  "biztonsagkritikus-rendszerek": {
   "asset_kinds": [
    "book_epub",

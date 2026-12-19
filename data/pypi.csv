@@ -368,3 +368,17 @@ date,source,item,dim,metric,value
 2026-12-17,pypi,survml,,downloads,1
 2026-12-17,pypi,tcdtree,,downloads,3
 2026-12-17,pypi,visibgraph,,downloads,4
+2026-12-18,pypi,cocross,,downloads,4
+2026-12-18,pypi,data-mining,,downloads,4
+2026-12-18,pypi,easyiec,,downloads,2
+2026-12-18,pypi,eqdisco,,downloads,1
+2026-12-18,pypi,fuzzyclust,,downloads,2
+2026-12-18,pypi,gkgnet,,downloads,3
+2026-12-18,pypi,graphclust,,downloads,1
+2026-12-18,pypi,hingekit,,downloads,3
+2026-12-18,pypi,mvtsa,,downloads,1
+2026-12-18,pypi,nocad,,downloads,1
+2026-12-18,pypi,srdkit,,downloads,3
+2026-12-18,pypi,survml,,downloads,4
+2026-12-18,pypi,vibe-coding,,downloads,1
+2026-12-18,pypi,visibgraph,,downloads,1
