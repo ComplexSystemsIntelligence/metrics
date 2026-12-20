@@ -70,5 +70,18 @@
   },
   "urls": [],
   "vulnerabilities": []
+ },
+ "vibe-coding": {
+  "info": {
+   "name": "vibe-coding",
+   "version": "0.0.1",
+   "summary": "someone else's project",
+   "author": null,
+   "author_email": "Someone Else <someone@example.org>",
+   "project_urls": null,
+   "home_page": ""
+  },
+  "releases": {},
+  "urls": []
  }
 }

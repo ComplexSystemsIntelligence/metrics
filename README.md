@@ -2,7 +2,7 @@
 
 A small, self-maintaining monitor for the books, Python packages and website of
 the Complex Systems Intelligence group. A GitHub Actions workflow runs once a
-day, collects download and readership figures from eight sources, stores them
+day, collects download and readership figures from eight sources, checks that every GitHub Pages site is actually measured, stores them
 as tidy CSV files in `data/`, and renders a static dashboard into `docs/`,
 which GitHub Pages serves.
 
@@ -16,12 +16,13 @@ are skipped), so a new package or book appears on the dashboard by itself.
 |---|---|---|
 | `github_public` | nothing (uses the workflow's `GITHUB_TOKEN`) | Daily snapshot of stars, forks, watchers and open issues per repository; download counter of every release asset, classified as book PDF, book EPUB, wheel, source distribution or other |
 | `github_traffic` | secret `GH_TRAFFIC_TOKEN` | Daily views and clones (count and unique visitors) per repository; 14-day referrer and popular-path totals as a daily snapshot |
-| `pypi` | nothing | Daily downloads without mirrors from pypistats.org for every repository that exists on PyPI (the first run back-fills about 180 days) |
+| `pypi` | nothing | Daily downloads without mirrors from pypistats.org for every repository that exists on PyPI **and whose PyPI metadata points back to the group** (repository/docs URL or author e-mail; see `pypi.owner_markers`), so same-named projects of other people are not counted. Names not yet on PyPI are re-checked daily. The first run back-fills about 180 days |
 | `conda` | nothing | Lifetime conda-forge download total per package, as a daily snapshot |
 | `zenodo` | nothing | Views, unique views, downloads and unique downloads (this version and all versions) of every Zenodo record matching the search query, mapped to repositories |
 | `goatcounter` | secrets `GOATCOUNTER_SITE`, `GOATCOUNTER_TOKEN` | Daily visits per book page (last 3 days re-read every run) and daily referrers |
 | `ga4` | secret `GOOGLE_SA_JSON`, variable `GA4_PROPERTY_ID` | abonyilab.com: daily users, page views and sessions; views per page; sessions per source; users per country; outbound clicks and file downloads per link |
-| `search_console` | secret `GOOGLE_SA_JSON`, variable `GSC_SITE_URL` | abonyilab.com: daily Google clicks, impressions and average position, per search query and per page |
+| `search_console` | secret `GOOGLE_SA_JSON`, variable `GSC_SITE_URL` | abonyilab.com and every property in `search_console.sites` (by default the GitHub Pages portal): daily Google clicks, impressions and average position, per search query and per page. A property the service account cannot read is skipped |
+| `tracking` | nothing | Daily check of the start page of every GitHub Pages site for the GoatCounter and GA4 snippets; the dashboard flags sites whose visits are not measured yet |
 
 Each source is independent. If a secret is missing the source is skipped; if
 an API fails it is logged and the others continue. The run always exits
@@ -105,7 +106,9 @@ their `linkUrl`.
 
 * `github.exclude`, `github.extra_repos` – repositories to skip or to add (`owner/name`).
 * `products.types`, `products.labels` – manual product type (`package`, `book`, `portal`) and display name.
-* `pypi.extra`, `pypi.exclude` – extra PyPI names (`pypi_name: repo`) and names to ignore.
+* `pypi.extra`, `pypi.exclude`, `pypi.owner_markers` – extra PyPI names (`pypi_name: repo`, trusted without the ownership check), names to ignore, and the strings that identify the group's own PyPI projects.
+* `search_console.sites` – further Search Console properties (grant the service account access in each).
+* `tracking.extra_pages` – sub-pages to check for the snippets besides each site's start page.
 * `conda.extra` – extra conda-forge names (`conda_name: repo`).
 * `zenodo.query`, `zenodo.extra_queries` – Zenodo search queries.
 * `goatcounter.path_map` – map unusual path prefixes to repositories.

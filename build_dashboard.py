@@ -27,7 +27,8 @@ PRIMARY = "#285780"
 PALETTE = ["#2370cd", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2"]
 OTHER = "#9c9c9c"
 EMPTY = "Data collection starts once this source is connected."
-SOURCES = ["github_public", "github_traffic", "pypi", "conda", "zenodo", "goatcounter", "ga4", "search_console"]
+SOURCES = ["github_public", "github_traffic", "pypi", "conda", "zenodo", "goatcounter", "ga4", "search_console",
+           "tracking"]
 SOURCE_LABELS = {
     "github_public": "GitHub API (stars, release asset downloads)",
     "github_traffic": "GitHub traffic API (views, clones, referrers)",
@@ -36,7 +37,8 @@ SOURCE_LABELS = {
     "zenodo": "Zenodo (record views and downloads)",
     "goatcounter": "GoatCounter (book page visits)",
     "ga4": "Google Analytics 4 (abonyilab.com)",
-    "search_console": "Google Search Console (abonyilab.com)",
+    "search_console": "Google Search Console (abonyilab.com and the GitHub Pages portal)",
+    "tracking": "Daily check of the GitHub Pages sites for the GoatCounter and GA4 snippets",
 }
 TYPE_LABELS = {"package": "Package", "book": "Book", "portal": "Portal", "record": "Zenodo record", "other": "Repository"}
 
@@ -234,6 +236,17 @@ class Model:
     def s_site(self):
         return daily_series(sel(self.df, "ga4", "active_users", dim=""))
 
+    def tracking(self) -> dict[str, dict]:
+        """repo -> {"goatcounter": 0/1, "ga4": 0/1, "reachable": 0/1} from the latest check of its start page."""
+        t = sel(self.df, "tracking")
+        if t.empty:
+            return {}
+        t = t[t["date"] == t["date"].max()]
+        out: dict[str, dict] = {}
+        for (item, metric), g in t.groupby(["item", "metric"]):
+            out.setdefault(item, {})[metric] = int(g["value"].min())  # every checked page must carry it
+        return out
+
     def kpis(self) -> list[dict]:
         specs = [
             ("Book readers", "Visits to the online books", self.s_book(), "daily"),
@@ -269,6 +282,7 @@ class Model:
         items.discard("all")
         items.discard("")
         rows = []
+        track = self.tracking()
         for it in sorted(items, key=str.lower):
             def last_cum(rows_):
                 s = cumulative_series(rows_)
@@ -290,7 +304,14 @@ class Model:
                 "zdown": last_cum(zenodo_rows(df[df["item"] == it], "downloads")),
                 "ghviews": total(sel(df, "github_traffic", "views", item=it)),
                 "stars": None,
+                "tracked": None,
             }
+            tr = track.get(it)
+            if tr:
+                if not tr.get("reachable", 1):
+                    rec["tracked"] = "site down"
+                else:
+                    rec["tracked"] = "yes" if tr.get("goatcounter") else "no snippet"
             if not rec["url"]:
                 for key in (self.catalog.get(it) or {}).get("zenodo") or []:
                     rec["url"] = (self.zen_meta.get(key) or {}).get("url", "")
@@ -436,7 +457,7 @@ def render_products(m: Model) -> str:
     cols = [("label", "Product", "text"), ("type", "Type", "text"), ("book", "Book reads", "num"),
             ("assets", "PDF and EPUB", "num"), ("pip", "pip installs", "num"), ("conda", "conda installs", "num"),
             ("zviews", "Zenodo views", "num"), ("zdown", "Zenodo downloads", "num"),
-            ("ghviews", "GitHub views", "num"), ("stars", "Stars", "num")]
+            ("ghviews", "GitHub views", "num"), ("stars", "Stars", "num"), ("tracked", "Page visits measured", "text")]
     head = "".join(f'<th data-kind="{k}" class="{"num" if k == "num" else ""}" tabindex="0" role="button">'
                    f'{esc(t)}</th>' for _, t, k in cols)
     body = []
@@ -453,6 +474,10 @@ def render_products(m: Model) -> str:
             elif key == "type":
                 t = TYPE_LABELS.get(v, "Repository")
                 cells.append(f'<td data-v="{esc(t)}">{esc(t)}</td>')
+            elif key == "tracked":
+                t = v or ""
+                cls = ' class="warn"' if t and t != "yes" else ""
+                cells.append(f'<td data-v="{esc(t)}"{cls}>{esc(t)}</td>')
             else:
                 sv = "" if v is None else f"{v:.0f}"
                 cells.append(f'<td class="num" data-v="{sv}">{fmt_int(v) if v is not None else ""}</td>')
@@ -461,6 +486,10 @@ def render_products(m: Model) -> str:
             'since tracking began; PDF, EPUB, conda and Zenodo figures are lifetime counters reported by each '
             'service. An empty cell means the product is not published on that channel or the source is not '
             'connected yet.</p>')
+    missing = sorted(r["label"] for r in rows if r.get("tracked") in ("no snippet", "site down"))
+    if missing:
+        note += ('<p class="caption warn">Page visits are not measured yet on: ' + esc(", ".join(missing)) +
+                 '. Add the GoatCounter snippet (tools/add_goatcounter.py) to start counting.</p>')
     return (f'<div class="table-wrap"><table class="sortable" id="products"><thead><tr>{head}</tr></thead>'
             f'<tbody>{"".join(body)}</tbody></table></div>{note}')
 
@@ -572,6 +601,9 @@ def render_site(m: Model) -> str:
     if q.empty:
         blocks.append(f'<div class="card"><h3>Top Google search queries</h3>{empty_note()}</div>')
     else:
+        multi = q["item"].nunique() > 1
+        if multi:
+            q = q.assign(dim=[f"{d}\u2003[{i}]" for d, i in zip(q["dim"], q["item"])])
         p = q.pivot_table(index=["dim", "date"], columns="metric", values="value", aggfunc="sum").fillna(0)
         p["wpos"] = p.get("query_position", 0) * p.get("query_impressions", 0)
         g = p.groupby(level=0).sum()
@@ -584,7 +616,8 @@ def render_site(m: Model) -> str:
         blocks.append(f'<div class="card"><h3>Top Google search queries</h3><div class="table-wrap"><table><thead><tr>'
                       f'<th>Query</th><th class="num">Clicks</th><th class="num">Impressions</th>'
                       f'<th class="num">Average position</th></tr></thead><tbody>{rows}</tbody></table></div>'
-                      f'<p class="caption">Google search results that showed {esc(m.site)} in the last {m.window} days. '
+                      f'<p class="caption">Google search results that showed '
+                      f'{"our sites (site in brackets)" if multi else esc(m.site)} in the last {m.window} days. '
                       f'Average position is weighted by impressions; 1 is the top result.</p></div>')
     return f'<div class="grid2">{blocks[0]}{blocks[1]}</div><div class="full">{blocks[2]}</div>'
 
@@ -658,6 +691,7 @@ table{border-collapse:collapse;width:100%;font-size:14px}
 th,td{padding:7px 9px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{font-weight:600;color:var(--primary);background:var(--soft);vertical-align:bottom}
 td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+td.warn,p.warn{color:#a4462b}
 td.path{word-break:break-all;font-size:13px}
 td a{color:var(--primary)}
 table.sortable th{cursor:pointer;user-select:none}

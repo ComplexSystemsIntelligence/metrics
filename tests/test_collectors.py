@@ -163,7 +163,7 @@ def test_search_console(tmp_path, cfg):
     run(tmp_path, cfg, google=g, only=["search_console"])
     rows = csv_rows(tmp_path, "search_console")
     assert {"query_clicks", "query_impressions", "query_position", "page_clicks", "clicks"} <= {r["metric"] for r in rows}
-    assert {s for s, _ in g.requests} == {"sc-domain:abonyilab.com"}
+    assert {s for s, _ in g.requests} == {"sc-domain:abonyilab.com", "https://complexsystemsintelligence.github.io/"}
     assert search_console.parse_rows({"rows": [{"keys": ["2026-12-01", "q"], "clicks": 1}]}, "query_", "x")[0]["metric"] == "query_clicks"
 
 
@@ -251,3 +251,43 @@ def test_ga4_request_and_response_with_client_library():
     rows = ga4.parse_report(camelize(RunReportResponse.to_dict(resp)), ["date", "pagePath"],
                             {"screenPageViews": "page_views", "activeUsers": "page_users"}, "abonyilab.com")
     assert rows and rows[0]["metric"] == "page_views" and rows[0]["date"].startswith("2026-12-")
+
+
+def test_pypi_foreign_name_is_skipped(tmp_path, cfg):
+    # a stale catalog that still maps vibe-coding to PyPI must be corrected
+    (tmp_path / "catalog.json").write_text(json.dumps({"vibe-coding": {"name": "vibe-coding", "pypi": "vibe-coding"}}))
+    run(tmp_path, cfg, only=["github_public", "pypi"])
+    cache = json.loads((tmp_path / "cache" / "pypi_exists.json").read_text())
+    assert cache["vibe-coding"] == {"exists": True, "owned": False, "checked": ANCHOR.isoformat()}
+    assert cache["fuzzyclust"]["owned"] is True
+    catalog = json.loads((tmp_path / "catalog.json").read_text())
+    assert "pypi" not in catalog["vibe-coding"] and catalog["vibe-coding"]["type"] != "package"
+    assert not any(r["item"] == "vibe-coding" for r in csv_rows(tmp_path, "pypi"))
+
+
+def test_pypi_old_cache_and_missing_are_rechecked(tmp_path, cfg):
+    (tmp_path / "cache").mkdir(parents=True)
+    old = {"fuzzyclust": {"exists": True, "checked": ANCHOR.isoformat()},          # no "owned" yet
+           "adatbanyaszat": {"exists": False, "owned": False,
+                             "checked": (ANCHOR - dt.timedelta(days=1)).isoformat()}}
+    (tmp_path / "cache" / "pypi_exists.json").write_text(json.dumps(old))
+    http = FakeHTTP()
+    run(tmp_path, cfg, http=http, only=["github_public", "pypi"])
+    checked = {u.rsplit("/", 2)[-2] for u, _ in http.calls if "pypi.org/pypi" in u}
+    assert {"fuzzyclust", "adatbanyaszat"} <= checked
+
+
+def test_pypi_is_ours():
+    from collectors.pypi import DEFAULT_MARKERS, is_ours
+    assert is_ours({"author_email": "János Abonyi <janos@abonyilab.com>"}, DEFAULT_MARKERS)
+    assert is_ours({"project_urls": {"Docs": "https://complexsystemsintelligence.github.io/biclustkit/"}}, DEFAULT_MARKERS)
+    assert not is_ours({"author_email": "kxy 907250734@qq.com",
+                        "project_urls": {"Homepage": "https://github.com/770120041/DataMiningWebsite"}}, DEFAULT_MARKERS)
+
+
+def test_tracking_coverage(tmp_path, cfg):
+    run(tmp_path, cfg, only=["github_public", "tracking"])
+    rows = csv_rows(tmp_path, "tracking")
+    gc = {r["item"]: r["value"] for r in rows if r["metric"] == "goatcounter"}
+    assert gc["eqdisco"] == "0" and gc["fuzzyclust"] == "1"
+    assert all(r["date"] == ANCHOR.isoformat() for r in rows)

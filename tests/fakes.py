@@ -182,6 +182,21 @@ class FakeHTTP:
         raise FakeResponseError(f"unexpected URL {url}")
 
 
+    def get_text(self, url, headers=None, allow_404=False):
+        self.calls.append((url, {}))
+        self._maybe_fail("pages")
+        u = urlparse(url)
+        if u.netloc.endswith("github.io"):
+            seg = u.path.strip("/").split("/")[0] if u.path.strip("/") else ""
+            if seg == "eqdisco":
+                return "<html><head><title>eqdisco</title></head><body></body></html>"
+            return ('<html><head><script data-goatcounter="https://example.goatcounter.com/count" async '
+                    'src="//gc.zgo.at/count.js"></script></head><body></body></html>')
+        if allow_404:
+            return None
+        raise FakeResponseError(f"unexpected URL {url}")
+
+
 class FakeGoogle:
     def __init__(self, delta_days: int = 0, fail: bool = False):
         self.delta = delta_days

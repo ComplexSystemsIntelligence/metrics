@@ -24,7 +24,16 @@ pypi:
   extra: {}
   exclude: []                 # PyPI names to ignore even if a repo matches
   sleep_seconds: 1.0          # politeness delay between pypistats.org calls
-  recheck_missing_days: 7     # re-check repos that were not on PyPI after N days
+  recheck_missing_days: 1     # re-check repos that were not on PyPI after N days (new packages appear next day)
+  # A PyPI project only counts if its metadata (project URLs, homepage, author or
+  # maintainer e-mail) contains one of these markers; same-named projects of
+  # other people (e.g. "data-mining", "vibe-coding") are skipped. Names under
+  # "extra" are trusted without this check.
+  owner_markers:
+    - github.com/complexsystemsintelligence
+    - complexsystemsintelligence.github.io
+    - abonyilab
+    - uni-pannon.hu
 
 conda:
   channel: conda-forge
@@ -57,6 +66,18 @@ search_console:
   site_url: "sc-domain:abonyilab.com"
   site_label: abonyilab.com
   days: 10
+  # Further Search Console properties read with the same service account.
+  # A property the service account cannot read is logged and skipped.
+  sites:
+    - site_url: "https://complexsystemsintelligence.github.io/"
+      label: complexsystemsintelligence.github.io
+
+tracking:
+  # Start page of every GitHub Pages site is checked for the GoatCounter and
+  # GA4 snippets each run. Optional extra pages per repository:
+  # extra_pages: {fuzzyclust: [book/index.html]}
+  extra_pages: {}
+  sleep_seconds: 0.3
 
 dashboard:
   title: "Readership and downloads"

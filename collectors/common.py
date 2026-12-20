@@ -57,6 +57,25 @@ class HTTP:
             return resp.json()
         raise last_exc or RuntimeError(f"giving up on {url}")
 
+    def get_text(self, url: str, headers: dict | None = None, allow_404: bool = False) -> str | None:
+        last_exc: Exception | None = None
+        for attempt in range(self.max_retries + 1):
+            try:
+                resp = self.session.get(url, headers=headers, timeout=self.timeout)
+            except requests.RequestException as exc:
+                last_exc = exc
+                self._sleep(attempt, None)
+                continue
+            if resp.status_code == 404 and allow_404:
+                return None
+            if resp.status_code == 429 or resp.status_code >= 500:
+                last_exc = requests.HTTPError(f"{resp.status_code} for {url}", response=resp)
+                self._sleep(attempt, resp.headers.get("Retry-After"))
+                continue
+            resp.raise_for_status()
+            return resp.text
+        raise last_exc or RuntimeError(f"giving up on {url}")
+
     def _sleep(self, attempt: int, retry_after: str | None) -> None:
         if attempt >= self.max_retries:
             return
