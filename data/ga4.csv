@@ -567,7 +567,8 @@ date,source,item,dim,metric,value
 2026-12-18,ga4,abonyilab.com,,pageviews,49
 2026-12-18,ga4,abonyilab.com,,sessions,34
 2026-12-18,ga4,abonyilab.com,(direct),source_sessions,28
-2026-12-18,ga4,abonyilab.com,(not set),source_sessions,3
+2026-12-18,ga4,abonyilab.com,(not set),country_users,3
+2026-12-18,ga4,abonyilab.com,(not set),source_sessions,1
 2026-12-18,ga4,abonyilab.com,/,page_users,2
 2026-12-18,ga4,abonyilab.com,/,page_views,5
 2026-12-18,ga4,abonyilab.com,/about-us,page_users,1
@@ -602,7 +603,7 @@ date,source,item,dim,metric,value
 2026-12-18,ga4,abonyilab.com,/data-science/ranking,page_views,2
 2026-12-18,ga4,abonyilab.com,/data-science/visualization,page_users,1
 2026-12-18,ga4,abonyilab.com,/data-science/visualization,page_views,1
-2026-12-18,ga4,abonyilab.com,/environment-sustainability/circular-economy,page_users,1
+2026-12-18,ga4,abonyilab.com,/environment-sustainability/circular-economy,page_users,2
 2026-12-18,ga4,abonyilab.com,/environment-sustainability/circular-economy,page_views,2
 2026-12-18,ga4,abonyilab.com,/environment-sustainability/sustainable-development,page_users,1
 2026-12-18,ga4,abonyilab.com,/environment-sustainability/sustainable-development,page_views,1
@@ -624,7 +625,7 @@ date,source,item,dim,metric,value
 2026-12-18,ga4,abonyilab.com,/systems-engineering/cyber-physical-systems-and-industry-4-0,page_views,2
 2026-12-18,ga4,abonyilab.com,/systems-engineering/quality-management,page_users,1
 2026-12-18,ga4,abonyilab.com,/systems-engineering/quality-management,page_views,1
-2026-12-18,ga4,abonyilab.com,/systems-engineering/soft-sensors,page_users,1
+2026-12-18,ga4,abonyilab.com,/systems-engineering/soft-sensors,page_users,2
 2026-12-18,ga4,abonyilab.com,/systems-engineering/soft-sensors,page_views,2
 2026-12-18,ga4,abonyilab.com,/systems-engineering/supply-chain-management,page_users,4
 2026-12-18,ga4,abonyilab.com,/systems-engineering/supply-chain-management,page_views,3
@@ -636,18 +637,112 @@ date,source,item,dim,metric,value
 2026-12-18,ga4,abonyilab.com,United States,country_users,8
 2026-12-18,ga4,abonyilab.com,google,source_sessions,4
 2026-12-18,ga4,abonyilab.com,linkedin.com,source_sessions,1
-2026-12-19,ga4,abonyilab.com,,active_users,4
-2026-12-19,ga4,abonyilab.com,,pageviews,4
-2026-12-19,ga4,abonyilab.com,,sessions,4
-2026-12-19,ga4,abonyilab.com,(direct),source_sessions,4
-2026-12-19,ga4,abonyilab.com,/data-science/classification,page_users,1
-2026-12-19,ga4,abonyilab.com,/data-science/classification,page_views,1
+2026-12-19,ga4,abonyilab.com,,active_users,61
+2026-12-19,ga4,abonyilab.com,,country_users,2
+2026-12-19,ga4,abonyilab.com,,pageviews,69
+2026-12-19,ga4,abonyilab.com,,sessions,63
+2026-12-19,ga4,abonyilab.com,(direct),source_sessions,58
+2026-12-19,ga4,abonyilab.com,(not set),source_sessions,2
+2026-12-19,ga4,abonyilab.com,/,page_users,4
+2026-12-19,ga4,abonyilab.com,/,page_views,6
+2026-12-19,ga4,abonyilab.com,/about-us,page_users,1
+2026-12-19,ga4,abonyilab.com,/about-us,page_views,1
+2026-12-19,ga4,abonyilab.com,/about-us/members,page_users,1
+2026-12-19,ga4,abonyilab.com,/about-us/members,page_views,1
+2026-12-19,ga4,abonyilab.com,/about-us/publications,page_users,1
+2026-12-19,ga4,abonyilab.com,/about-us/publications,page_views,1
+2026-12-19,ga4,abonyilab.com,/about-us/software-and-data,page_users,1
+2026-12-19,ga4,abonyilab.com,/about-us/software-and-data,page_views,1
+2026-12-19,ga4,abonyilab.com,/ai-data-science/ai-llm,page_users,1
+2026-12-19,ga4,abonyilab.com,/ai-data-science/ai-llm,page_views,1
+2026-12-19,ga4,abonyilab.com,/ai-data-science/biclustering,page_users,1
+2026-12-19,ga4,abonyilab.com,/ai-data-science/biclustering,page_views,1
+2026-12-19,ga4,abonyilab.com,/ai-data-science/deep-learning,page_users,2
+2026-12-19,ga4,abonyilab.com,/ai-data-science/deep-learning,page_views,2
+2026-12-19,ga4,abonyilab.com,/ai-data-science/fuzzy-modeling-and-control,page_users,1
+2026-12-19,ga4,abonyilab.com,/ai-data-science/fuzzy-modeling-and-control,page_views,2
+2026-12-19,ga4,abonyilab.com,/ai-data-science/regression,page_users,1
+2026-12-19,ga4,abonyilab.com,/ai-data-science/regression,page_views,1
+2026-12-19,ga4,abonyilab.com,/ai-data-science/survival-analysis,page_users,1
+2026-12-19,ga4,abonyilab.com,/ai-data-science/survival-analysis,page_views,1
+2026-12-19,ga4,abonyilab.com,/books/fmbook,page_users,1
+2026-12-19,ga4,abonyilab.com,/books/fmbook,page_views,3
+2026-12-19,ga4,abonyilab.com,/data-science,page_users,3
+2026-12-19,ga4,abonyilab.com,/data-science,page_views,3
+2026-12-19,ga4,abonyilab.com,/data-science/classification,page_users,5
+2026-12-19,ga4,abonyilab.com,/data-science/classification,page_views,5
+2026-12-19,ga4,abonyilab.com,/data-science/clustering,page_users,3
+2026-12-19,ga4,abonyilab.com,/data-science/clustering,page_views,3
+2026-12-19,ga4,abonyilab.com,/data-science/deep-learning,page_users,1
+2026-12-19,ga4,abonyilab.com,/data-science/deep-learning,page_views,1
+2026-12-19,ga4,abonyilab.com,/data-science/frequent-itemset-and-association-rule-mining,page_users,1
+2026-12-19,ga4,abonyilab.com,/data-science/frequent-itemset-and-association-rule-mining,page_views,1
+2026-12-19,ga4,abonyilab.com,/data-science/fuzzy-modeling-and-control,page_users,2
+2026-12-19,ga4,abonyilab.com,/data-science/fuzzy-modeling-and-control,page_views,2
+2026-12-19,ga4,abonyilab.com,/data-science/ranking,page_users,4
+2026-12-19,ga4,abonyilab.com,/data-science/ranking,page_views,3
+2026-12-19,ga4,abonyilab.com,/data-science/regression,page_users,4
+2026-12-19,ga4,abonyilab.com,/data-science/regression,page_views,4
+2026-12-19,ga4,abonyilab.com,/data-science/spatial-analysis,page_users,3
+2026-12-19,ga4,abonyilab.com,/data-science/spatial-analysis,page_views,3
+2026-12-19,ga4,abonyilab.com,/data-science/survival-analysis,page_users,1
+2026-12-19,ga4,abonyilab.com,/data-science/survival-analysis,page_views,1
+2026-12-19,ga4,abonyilab.com,/data-science/time-series-mining,page_users,4
+2026-12-19,ga4,abonyilab.com,/data-science/time-series-mining,page_views,4
+2026-12-19,ga4,abonyilab.com,/environment-sustainability/climate-change,page_users,1
+2026-12-19,ga4,abonyilab.com,/environment-sustainability/climate-change,page_views,1
 2026-12-19,ga4,abonyilab.com,/environment-sustainability/environmental-monitoring,page_users,1
 2026-12-19,ga4,abonyilab.com,/environment-sustainability/environmental-monitoring,page_views,1
+2026-12-19,ga4,abonyilab.com,/gp_index/gpols/gpneva,page_users,1
+2026-12-19,ga4,abonyilab.com,/gp_index/gpols/gpneva,page_views,1
+2026-12-19,ga4,abonyilab.com,/industry-4-0-5-0/data-sharing-knowledge-graph,page_users,1
+2026-12-19,ga4,abonyilab.com,/industry-4-0-5-0/data-sharing-knowledge-graph,page_views,1
+2026-12-19,ga4,abonyilab.com,/industry-4-0-5-0/digital-twins,page_users,1
+2026-12-19,ga4,abonyilab.com,/industry-4-0-5-0/digital-twins,page_views,1
+2026-12-19,ga4,abonyilab.com,/industry-4-0-5-0/human-aspects,page_users,3
+2026-12-19,ga4,abonyilab.com,/industry-4-0-5-0/human-aspects,page_views,2
+2026-12-19,ga4,abonyilab.com,/industry-4-0-5-0/i4-0-regional-development-potentials-of-i4-0,page_users,1
+2026-12-19,ga4,abonyilab.com,/industry-4-0-5-0/i4-0-regional-development-potentials-of-i4-0,page_views,1
+2026-12-19,ga4,abonyilab.com,/industry-4-0-5-0/internet-of-things-iot,page_users,1
+2026-12-19,ga4,abonyilab.com,/industry-4-0-5-0/internet-of-things-iot,page_views,1
+2026-12-19,ga4,abonyilab.com,/industry-4-0-5-0/operator-4-0-5-0,page_users,1
+2026-12-19,ga4,abonyilab.com,/industry-4-0-5-0/operator-4-0-5-0,page_views,1
+2026-12-19,ga4,abonyilab.com,/optimization/optimization-under-uncertainty,page_users,1
+2026-12-19,ga4,abonyilab.com,/optimization/optimization-under-uncertainty,page_views,1
+2026-12-19,ga4,abonyilab.com,/optimization/stochastic-systems,page_users,1
+2026-12-19,ga4,abonyilab.com,/optimization/stochastic-systems,page_views,1
 2026-12-19,ga4,abonyilab.com,/systems-engineering/alarm-management,page_users,1
 2026-12-19,ga4,abonyilab.com,/systems-engineering/alarm-management,page_views,1
 2026-12-19,ga4,abonyilab.com,/systems-engineering/cyber-physical-systems-and-industry-4-0,page_users,1
 2026-12-19,ga4,abonyilab.com,/systems-engineering/cyber-physical-systems-and-industry-4-0,page_views,1
-2026-12-19,ga4,abonyilab.com,China,country_users,2
-2026-12-19,ga4,abonyilab.com,Hong Kong,country_users,1
+2026-12-19,ga4,abonyilab.com,/systems-engineering/process-monitoring,page_users,1
+2026-12-19,ga4,abonyilab.com,/systems-engineering/process-monitoring,page_views,1
+2026-12-19,ga4,abonyilab.com,/systems-engineering/quality-management,page_users,1
+2026-12-19,ga4,abonyilab.com,/systems-engineering/quality-management,page_views,1
+2026-12-19,ga4,abonyilab.com,/systems-engineering/safety-and-risk-management,page_users,1
+2026-12-19,ga4,abonyilab.com,/systems-engineering/safety-and-risk-management,page_views,1
+2026-12-19,ga4,abonyilab.com,/systems-engineering/soft-sensors,page_users,1
+2026-12-19,ga4,abonyilab.com,/systems-engineering/soft-sensors,page_views,1
+2026-12-19,ga4,abonyilab.com,China,country_users,37
+2026-12-19,ga4,abonyilab.com,France,country_users,1
+2026-12-19,ga4,abonyilab.com,Germany,country_users,2
+2026-12-19,ga4,abonyilab.com,Hong Kong,country_users,2
+2026-12-19,ga4,abonyilab.com,Hungary,country_users,1
+2026-12-19,ga4,abonyilab.com,Japan,country_users,4
+2026-12-19,ga4,abonyilab.com,Singapore,country_users,1
 2026-12-19,ga4,abonyilab.com,South Korea,country_users,1
+2026-12-19,ga4,abonyilab.com,United Kingdom,country_users,1
+2026-12-19,ga4,abonyilab.com,United States,country_users,9
+2026-12-19,ga4,abonyilab.com,google,source_sessions,3
+2026-12-20,ga4,abonyilab.com,,active_users,3
+2026-12-20,ga4,abonyilab.com,,pageviews,3
+2026-12-20,ga4,abonyilab.com,,sessions,3
+2026-12-20,ga4,abonyilab.com,(direct),source_sessions,3
+2026-12-20,ga4,abonyilab.com,/about-us/members,page_users,1
+2026-12-20,ga4,abonyilab.com,/about-us/members,page_views,1
+2026-12-20,ga4,abonyilab.com,/data-science/frequent-itemset-and-association-rule-mining,page_users,1
+2026-12-20,ga4,abonyilab.com,/data-science/frequent-itemset-and-association-rule-mining,page_views,1
+2026-12-20,ga4,abonyilab.com,/industry-4-0-5-0/operator-4-0-5-0,page_users,1
+2026-12-20,ga4,abonyilab.com,/industry-4-0-5-0/operator-4-0-5-0,page_views,1
+2026-12-20,ga4,abonyilab.com,China,country_users,2
+2026-12-20,ga4,abonyilab.com,United States,country_users,1

@@ -94,6 +94,7 @@
   "html_url": "https://github.com/ComplexSystemsIntelligence/alarmkit",
   "name": "alarmkit",
   "pages_url": "https://complexsystemsintelligence.github.io/alarmkit/",
+  "pypi": "alarmkit",
   "repo": {
    "archived": false,
    "description": "Data-driven alarm management in Python: KPIs, nuisance alarms, alarm design, floods, prediction, operator support (scikit-learn compatible) + open book",
@@ -558,6 +559,46 @@
   "zenodo": [
    "24543754"
   ]
+ },
+ "fuzzymbc": {
+  "asset_kinds": [],
+  "description": "fuzzymbc: fuzzy model identification and model-based control in Python. Companion package of Fuzzy Model Identification for Control, 2nd edition (online book, PDF, EPUB)",
+  "full_name": "ComplexSystemsIntelligence/fuzzymbc",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/fuzzymbc",
+  "name": "fuzzymbc",
+  "pages_url": "https://complexsystemsintelligence.github.io/fuzzymbc/",
+  "repo": {
+   "archived": false,
+   "description": "fuzzymbc: fuzzy model identification and model-based control in Python. Companion package of Fuzzy Model Identification for Control, 2nd edition (online book, PDF, EPUB)",
+   "full_name": "ComplexSystemsIntelligence/fuzzymbc",
+   "has_pages": true,
+   "homepage": "https://complexsystemsintelligence.github.io/fuzzymbc/",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/fuzzymbc",
+   "language": "TeX",
+   "name": "fuzzymbc",
+   "pages_url": "https://complexsystemsintelligence.github.io/fuzzymbc/",
+   "topics": [
+    "fuzzy-logic",
+    "model-predictive-control",
+    "nonlinear-control",
+    "open-textbook",
+    "python",
+    "system-identification",
+    "takagi-sugeno"
+   ]
+  },
+  "stars": 0,
+  "topics": [
+   "fuzzy-logic",
+   "model-predictive-control",
+   "nonlinear-control",
+   "open-textbook",
+   "python",
+   "system-identification",
+   "takagi-sugeno"
+  ],
+  "type": "book"
  },
  "gkgnet": {
   "asset_kinds": [

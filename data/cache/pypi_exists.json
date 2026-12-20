@@ -1,18 +1,18 @@
 {
  "adatbanyaszat": {
-  "checked": "2026-12-13",
+  "checked": "2026-12-20",
   "exists": false
  },
  "alarmkit": {
-  "checked": "2026-12-13",
-  "exists": false
+  "checked": "2026-12-20",
+  "exists": true
  },
  "biclustkit": {
   "checked": "2026-12-19",
   "exists": false
  },
  "biztonsagkritikus-rendszerek": {
-  "checked": "2026-12-13",
+  "checked": "2026-12-20",
   "exists": false
  },
  "cocross": {
@@ -20,7 +20,7 @@
   "exists": true
  },
  "complexsystemsintelligence": {
-  "checked": "2026-12-13",
+  "checked": "2026-12-20",
   "exists": false
  },
  "context-response-distributions": {
@@ -44,12 +44,16 @@
   "exists": true
  },
  "erasmus-network": {
-  "checked": "2026-12-13",
+  "checked": "2026-12-20",
   "exists": false
  },
  "fuzzyclust": {
   "checked": "2026-12-13",
   "exists": true
+ },
+ "fuzzymbc": {
+  "checked": "2026-12-20",
+  "exists": false
  },
  "gkgnet": {
   "checked": "2026-12-13",
@@ -72,15 +76,15 @@
   "exists": false
  },
  "llm-ontology-feedback": {
-  "checked": "2026-12-13",
+  "checked": "2026-12-20",
   "exists": false
  },
  "mi-kommunikacio": {
-  "checked": "2026-12-13",
+  "checked": "2026-12-20",
   "exists": false
  },
  "modellalapu-donteshozas": {
-  "checked": "2026-12-13",
+  "checked": "2026-12-20",
   "exists": false
  },
  "mvtsa": {
@@ -92,7 +96,7 @@
   "exists": true
  },
  "oejts-embedding-axes": {
-  "checked": "2026-12-13",
+  "checked": "2026-12-20",
   "exists": false
  },
  "periodic-precedence-networks": {
@@ -104,11 +108,11 @@
   "exists": false
  },
  "rendezvenynaptar": {
-  "checked": "2026-12-13",
+  "checked": "2026-12-20",
   "exists": false
  },
  "rendszermernokseg": {
-  "checked": "2026-12-13",
+  "checked": "2026-12-20",
   "exists": false
  },
  "soft-sensors": {
@@ -132,7 +136,7 @@
   "exists": true
  },
  "triz-embedding-axes": {
-  "checked": "2026-12-13",
+  "checked": "2026-12-20",
   "exists": false
  },
  "vibe-coding": {
@@ -144,7 +148,7 @@
   "exists": true
  },
  "who-gains-crossing-borders": {
-  "checked": "2026-12-13",
+  "checked": "2026-12-20",
   "exists": false
  }
 }
