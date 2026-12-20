@@ -115,26 +115,37 @@
   ]
  },
  "biclustkit": {
-  "asset_kinds": [],
+  "asset_kinds": [
+   "book_epub",
+   "book_pdf",
+   "sdist",
+   "wheel"
+  ],
   "description": "Biclustering, multi-way and multi-block clustering of binary, numeric and count data in Python (MDMBC, closed n-sets, fuzzy blocks). Companion package of the open book.",
   "full_name": "ComplexSystemsIntelligence/biclustkit",
-  "has_pages": false,
+  "has_pages": true,
   "html_url": "https://github.com/ComplexSystemsIntelligence/biclustkit",
   "name": "biclustkit",
+  "pages_url": "https://complexsystemsintelligence.github.io/biclustkit/",
+  "pypi": "biclustkit",
   "repo": {
    "archived": false,
    "description": "Biclustering, multi-way and multi-block clustering of binary, numeric and count data in Python (MDMBC, closed n-sets, fuzzy blocks). Companion package of the open book.",
    "full_name": "ComplexSystemsIntelligence/biclustkit",
-   "has_pages": false,
+   "has_pages": true,
    "homepage": "",
    "html_url": "https://github.com/ComplexSystemsIntelligence/biclustkit",
    "language": "TeX",
    "name": "biclustkit",
+   "pages_url": "https://complexsystemsintelligence.github.io/biclustkit/",
    "topics": []
   },
   "stars": 0,
   "topics": [],
-  "type": "other"
+  "type": "package",
+  "zenodo": [
+   "25442936"
+  ]
  },
  "biztonsagkritikus-rendszerek": {
   "asset_kinds": [
@@ -334,16 +345,22 @@
   "type": "book"
  },
  "datareconciliation": {
-  "asset_kinds": [],
-  "description": "Data Reconciliation and Soft Sensors: open textbook and Python package (University of Pannonia, abonyilab.com)",
+  "asset_kinds": [
+   "book_epub",
+   "book_pdf",
+   "sdist",
+   "wheel"
+  ],
+  "description": "Data reconciliation and gross error detection in Python: the datareconciliation package (pip install datareconciliation) and its open textbook – balances, observability, sensor placement, soft sensors",
   "full_name": "ComplexSystemsIntelligence/datareconciliation",
   "has_pages": true,
   "html_url": "https://github.com/ComplexSystemsIntelligence/datareconciliation",
   "name": "datareconciliation",
   "pages_url": "https://complexsystemsintelligence.github.io/datareconciliation/",
+  "pypi": "datareconciliation",
   "repo": {
    "archived": false,
-   "description": "Data Reconciliation and Soft Sensors: open textbook and Python package (University of Pannonia, abonyilab.com)",
+   "description": "Data reconciliation and gross error detection in Python: the datareconciliation package (pip install datareconciliation) and its open textbook – balances, observability, sensor placement, soft sensors",
    "full_name": "ComplexSystemsIntelligence/datareconciliation",
    "has_pages": true,
    "homepage": "https://complexsystemsintelligence.github.io/datareconciliation/",
@@ -352,26 +369,41 @@
    "name": "datareconciliation",
    "pages_url": "https://complexsystemsintelligence.github.io/datareconciliation/",
    "topics": [
+    "chemical-engineering",
     "data-reconciliation",
     "gross-error-detection",
+    "kalman-filter",
     "mlops",
+    "multi-objective-optimization",
     "open-textbook",
     "process-monitoring",
+    "process-systems-engineering",
     "python",
-    "soft-sensor"
+    "sensor-placement",
+    "soft-sensor",
+    "state-estimation"
    ]
   },
   "stars": 0,
   "topics": [
+   "chemical-engineering",
    "data-reconciliation",
    "gross-error-detection",
+   "kalman-filter",
    "mlops",
+   "multi-objective-optimization",
    "open-textbook",
    "process-monitoring",
+   "process-systems-engineering",
    "python",
-   "soft-sensor"
+   "sensor-placement",
+   "soft-sensor",
+   "state-estimation"
   ],
-  "type": "book"
+  "type": "package",
+  "zenodo": [
+   "25445522"
+  ]
  },
  "easyiec": {
   "asset_kinds": [
@@ -560,13 +592,19 @@
   ]
  },
  "fuzzymbc": {
-  "asset_kinds": [],
+  "asset_kinds": [
+   "book_epub",
+   "book_pdf",
+   "sdist",
+   "wheel"
+  ],
   "description": "fuzzymbc: fuzzy model identification and model-based control in Python. Companion package of Fuzzy Model Identification for Control, 2nd edition (online book, PDF, EPUB)",
   "full_name": "ComplexSystemsIntelligence/fuzzymbc",
   "has_pages": true,
   "html_url": "https://github.com/ComplexSystemsIntelligence/fuzzymbc",
   "name": "fuzzymbc",
   "pages_url": "https://complexsystemsintelligence.github.io/fuzzymbc/",
+  "pypi": "fuzzymbc",
   "repo": {
    "archived": false,
    "description": "fuzzymbc: fuzzy model identification and model-based control in Python. Companion package of Fuzzy Model Identification for Control, 2nd edition (online book, PDF, EPUB)",
@@ -597,7 +635,10 @@
    "system-identification",
    "takagi-sugeno"
   ],
-  "type": "book"
+  "type": "package",
+  "zenodo": [
+   "25443438"
+  ]
  },
  "gkgnet": {
   "asset_kinds": [
@@ -1084,13 +1125,17 @@
   "type": "book"
  },
  "pysoftsensor": {
-  "asset_kinds": [],
+  "asset_kinds": [
+   "sdist",
+   "wheel"
+  ],
   "description": "Soft sensor development and operation in Python – companion package of the open book Soft Sensors in Practice",
   "full_name": "ComplexSystemsIntelligence/pysoftsensor",
   "has_pages": true,
   "html_url": "https://github.com/ComplexSystemsIntelligence/pysoftsensor",
   "name": "pysoftsensor",
   "pages_url": "https://complexsystemsintelligence.github.io/pysoftsensor/",
+  "pypi": "pysoftsensor",
   "repo": {
    "archived": false,
    "description": "Soft sensor development and operation in Python – companion package of the open book Soft Sensors in Practice",
@@ -1123,7 +1168,10 @@
    "scikit-learn",
    "soft-sensor"
   ],
-  "type": "book"
+  "type": "package",
+  "zenodo": [
+   "25444307"
+  ]
  },
  "rendezvenynaptar": {
   "asset_kinds": [

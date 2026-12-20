@@ -1758,6 +1758,10 @@ date,source,item,dim,metric,value
 2026-12-20,github_public,biclustkit,,open_issues,0
 2026-12-20,github_public,biclustkit,,stars,0
 2026-12-20,github_public,biclustkit,,watchers,0
+2026-12-20,github_public,biclustkit,v0.2.0/biclustkit-0.2.0-book.epub,downloads_book_epub,1
+2026-12-20,github_public,biclustkit,v0.2.0/biclustkit-0.2.0-book.pdf,downloads_book_pdf,1
+2026-12-20,github_public,biclustkit,v0.2.0/biclustkit-0.2.0-py3-none-any.whl,downloads_wheel,0
+2026-12-20,github_public,biclustkit,v0.2.0/biclustkit-0.2.0.tar.gz,downloads_sdist,0
 2026-12-20,github_public,biztonsagkritikus-rendszerek,,forks,0
 2026-12-20,github_public,biztonsagkritikus-rendszerek,,open_issues,0
 2026-12-20,github_public,biztonsagkritikus-rendszerek,,stars,0
@@ -1789,6 +1793,10 @@ date,source,item,dim,metric,value
 2026-12-20,github_public,datareconciliation,,open_issues,0
 2026-12-20,github_public,datareconciliation,,stars,0
 2026-12-20,github_public,datareconciliation,,watchers,0
+2026-12-20,github_public,datareconciliation,v0.4.0/datareconciliation-0.4.0-book.epub,downloads_book_epub,1
+2026-12-20,github_public,datareconciliation,v0.4.0/datareconciliation-0.4.0-book.pdf,downloads_book_pdf,1
+2026-12-20,github_public,datareconciliation,v0.4.0/datareconciliation-0.4.0-py3-none-any.whl,downloads_wheel,1
+2026-12-20,github_public,datareconciliation,v0.4.0/datareconciliation-0.4.0.tar.gz,downloads_sdist,1
 2026-12-20,github_public,easyiec,,forks,0
 2026-12-20,github_public,easyiec,,open_issues,0
 2026-12-20,github_public,easyiec,,stars,0
@@ -1821,6 +1829,10 @@ date,source,item,dim,metric,value
 2026-12-20,github_public,fuzzymbc,,open_issues,0
 2026-12-20,github_public,fuzzymbc,,stars,0
 2026-12-20,github_public,fuzzymbc,,watchers,0
+2026-12-20,github_public,fuzzymbc,v1.2.1/fuzzymbc-1.2.1-book.epub,downloads_book_epub,1
+2026-12-20,github_public,fuzzymbc,v1.2.1/fuzzymbc-1.2.1-book.pdf,downloads_book_pdf,1
+2026-12-20,github_public,fuzzymbc,v1.2.1/fuzzymbc-1.2.1-py3-none-any.whl,downloads_wheel,1
+2026-12-20,github_public,fuzzymbc,v1.2.1/fuzzymbc-1.2.1.tar.gz,downloads_sdist,1
 2026-12-20,github_public,gkgnet,,forks,0
 2026-12-20,github_public,gkgnet,,open_issues,0
 2026-12-20,github_public,gkgnet,,stars,0
@@ -1852,7 +1864,7 @@ date,source,item,dim,metric,value
 2026-12-20,github_public,hingekit,,forks,0
 2026-12-20,github_public,hingekit,,open_issues,0
 2026-12-20,github_public,hingekit,,stars,0
-2026-12-20,github_public,hingekit,,watchers,0
+2026-12-20,github_public,hingekit,,watchers,1
 2026-12-20,github_public,hingekit,v1.0/hingekit-1.0-book.epub,downloads_book_epub,1
 2026-12-20,github_public,hingekit,v1.0/hingekit-1.0-book.pdf,downloads_book_pdf,1
 2026-12-20,github_public,hingekit,v1.0/hingekit-1.0-py3-none-any.whl,downloads_wheel,1
@@ -1912,6 +1924,8 @@ date,source,item,dim,metric,value
 2026-12-20,github_public,pysoftsensor,,open_issues,0
 2026-12-20,github_public,pysoftsensor,,stars,0
 2026-12-20,github_public,pysoftsensor,,watchers,0
+2026-12-20,github_public,pysoftsensor,v1.0.0/pysoftsensor-1.0.0-py3-none-any.whl,downloads_wheel,1
+2026-12-20,github_public,pysoftsensor,v1.0.0/pysoftsensor-1.0.0.tar.gz,downloads_sdist,1
 2026-12-20,github_public,rendezvenynaptar,,forks,0
 2026-12-20,github_public,rendezvenynaptar,,open_issues,6
 2026-12-20,github_public,rendezvenynaptar,,stars,0

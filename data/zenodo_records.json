@@ -21,113 +21,113 @@
  },
  "24413676": {
   "conceptdoi": "10.5281/zenodo.24413676",
-  "doi": "10.5281/zenodo.24413677",
+  "doi": "10.5281/zenodo.25446444",
   "item": "adatbanyaszat",
   "last_seen": "2026-12-20",
-  "record_id": 24413677,
+  "record_id": 25446444,
   "resource_type": "publication",
   "title": "Adatbányászat – a hatékonyság eszköze. Elmélet és gyakorlat Pythonban (2., teljesen átdolgozott kiadás)",
-  "url": "https://zenodo.org/records/24413677"
+  "url": "https://zenodo.org/records/25446444"
  },
  "24543754": {
   "conceptdoi": "10.5281/zenodo.24543754",
-  "doi": "10.5281/zenodo.24543755",
+  "doi": "10.5281/zenodo.25446438",
   "item": "fuzzyclust",
   "last_seen": "2026-12-20",
-  "record_id": 24543755,
+  "record_id": 25446438,
   "resource_type": "software",
   "title": "fuzzyclust: fuzzy clustering and data analysis toolbox for Python",
-  "url": "https://zenodo.org/records/24543755"
+  "url": "https://zenodo.org/records/25446438"
  },
  "24638874": {
   "conceptdoi": "10.5281/zenodo.24638874",
-  "doi": "10.5281/zenodo.24638875",
+  "doi": "10.5281/zenodo.25446504",
   "item": "graphclust",
   "last_seen": "2026-12-20",
-  "record_id": 24638875,
+  "record_id": 25446504,
   "resource_type": "software",
   "title": "graphclust: graph-based clustering and data visualization in Python",
-  "url": "https://zenodo.org/records/24638875"
+  "url": "https://zenodo.org/records/25446504"
  },
  "24639205": {
   "conceptdoi": "10.5281/zenodo.24639205",
-  "doi": "10.5281/zenodo.24639206",
+  "doi": "10.5281/zenodo.25446476",
   "item": "hatvis",
   "last_seen": "2026-12-20",
-  "record_id": 24639206,
+  "record_id": 25446476,
   "resource_type": "software",
   "title": "hatvis: hypergraph analysis and visualization toolbox for Python",
-  "url": "https://zenodo.org/records/24639206"
+  "url": "https://zenodo.org/records/25446476"
  },
  "24645791": {
   "conceptdoi": "10.5281/zenodo.24645791",
-  "doi": "10.5281/zenodo.24645792",
+  "doi": "10.5281/zenodo.25446483",
   "item": "visibgraph",
   "last_seen": "2026-12-20",
-  "record_id": 24645792,
+  "record_id": 25446483,
   "resource_type": "software",
   "title": "visibgraph: visibility graphs of time series in Python",
-  "url": "https://zenodo.org/records/24645792"
+  "url": "https://zenodo.org/records/25446483"
  },
  "24646313": {
   "conceptdoi": "10.5281/zenodo.24646313",
-  "doi": "10.5281/zenodo.24646314",
+  "doi": "10.5281/zenodo.25446382",
   "item": "spmviz",
   "last_seen": "2026-12-20",
-  "record_id": 24646314,
+  "record_id": 25446382,
   "resource_type": "software",
   "title": "spmviz: mining and visualizing frequent sequences in Python",
-  "url": "https://zenodo.org/records/24646314"
+  "url": "https://zenodo.org/records/25446382"
  },
  "24646320": {
   "conceptdoi": "10.5281/zenodo.24646320",
-  "doi": "10.5281/zenodo.24646321",
+  "doi": "10.5281/zenodo.25446508",
   "item": "nocad",
   "last_seen": "2026-12-20",
-  "record_id": 24646321,
+  "record_id": 25446508,
   "resource_type": "software",
   "title": "nocad: network-based observability and controllability analysis of dynamical systems in Python",
-  "url": "https://zenodo.org/records/24646321"
+  "url": "https://zenodo.org/records/25446508"
  },
  "24646547": {
   "conceptdoi": "10.5281/zenodo.24646547",
-  "doi": "10.5281/zenodo.24646548",
+  "doi": "10.5281/zenodo.25446500",
   "item": "eqdisco",
   "last_seen": "2026-12-20",
-  "record_id": 24646548,
+  "record_id": 25446500,
   "resource_type": "software",
   "title": "eqdisco: equation discovery, symbolic regression and genetic programming in Python",
-  "url": "https://zenodo.org/records/24646548"
+  "url": "https://zenodo.org/records/25446500"
  },
  "24646850": {
   "conceptdoi": "10.5281/zenodo.24646850",
-  "doi": "10.5281/zenodo.24647623",
+  "doi": "10.5281/zenodo.25446473",
   "item": "mvtsa",
   "last_seen": "2026-12-20",
-  "record_id": 24647623,
+  "record_id": 25446473,
   "resource_type": "software",
   "title": "mvtsa: segmentation, warping and clustering of multivariate time series in Python",
-  "url": "https://zenodo.org/records/24647623"
+  "url": "https://zenodo.org/records/25446473"
  },
  "24648438": {
   "conceptdoi": "10.5281/zenodo.24648438",
-  "doi": "10.5281/zenodo.24648439",
+  "doi": "10.5281/zenodo.25446464",
   "item": "easyiec",
   "last_seen": "2026-12-20",
-  "record_id": 24648439,
+  "record_id": 25446464,
   "resource_type": "software",
   "title": "easyiec: interactive evolutionary computation with human, simulated and AI evaluators in Python",
-  "url": "https://zenodo.org/records/24648439"
+  "url": "https://zenodo.org/records/25446464"
  },
  "24650550": {
   "conceptdoi": "10.5281/zenodo.24650550",
-  "doi": "10.5281/zenodo.24661862",
+  "doi": "10.5281/zenodo.25446470",
   "item": "srdkit",
   "last_seen": "2026-12-20",
-  "record_id": 24661862,
+  "record_id": 25446470,
   "resource_type": "software",
   "title": "srdkit: sum of ranking differences in Python",
-  "url": "https://zenodo.org/records/24661862"
+  "url": "https://zenodo.org/records/25446470"
  },
  "24703412": {
   "conceptdoi": "10.5281/zenodo.24703412",
@@ -161,33 +161,33 @@
  },
  "24851665": {
   "conceptdoi": "10.5281/zenodo.24851665",
-  "doi": "10.5281/zenodo.24851666",
+  "doi": "10.5281/zenodo.25446509",
   "item": "survml",
   "last_seen": "2026-12-20",
-  "record_id": 24851666,
+  "record_id": 25446509,
   "resource_type": "software",
   "title": "survml: integrated survival analysis and machine learning in Python",
-  "url": "https://zenodo.org/records/24851666"
+  "url": "https://zenodo.org/records/25446509"
  },
  "25146451": {
   "conceptdoi": "10.5281/zenodo.25146451",
-  "doi": "10.5281/zenodo.25146452",
+  "doi": "10.5281/zenodo.25446498",
   "item": "hingekit",
   "last_seen": "2026-12-20",
-  "record_id": 25146452,
+  "record_id": 25446498,
   "resource_type": "software",
   "title": "hingekit: hinging hyperplane models from identification to use",
-  "url": "https://zenodo.org/records/25146452"
+  "url": "https://zenodo.org/records/25446498"
  },
  "25150501": {
   "conceptdoi": "10.5281/zenodo.25150501",
-  "doi": "10.5281/zenodo.25150502",
+  "doi": "10.5281/zenodo.25446482",
   "item": "alarmkit",
   "last_seen": "2026-12-20",
-  "record_id": 25150502,
+  "record_id": 25446482,
   "resource_type": "software",
   "title": "alarmkit: data-driven alarm management in Python",
-  "url": "https://zenodo.org/records/25150502"
+  "url": "https://zenodo.org/records/25446482"
  },
  "25177185": {
   "conceptdoi": "10.5281/zenodo.25177185",
@@ -201,13 +201,53 @@
  },
  "25237855": {
   "conceptdoi": "10.5281/zenodo.25237855",
-  "doi": "10.5281/zenodo.25237856",
+  "doi": "10.5281/zenodo.25446484",
   "item": "cocross",
   "last_seen": "2026-12-20",
-  "record_id": 25237856,
+  "record_id": 25446484,
   "resource_type": "software",
   "title": "cocross: co-ordering many linked matrices by crossing minimisation",
-  "url": "https://zenodo.org/records/25237856"
+  "url": "https://zenodo.org/records/25446484"
+ },
+ "25442936": {
+  "conceptdoi": "10.5281/zenodo.25442936",
+  "doi": "10.5281/zenodo.25446496",
+  "item": "biclustkit",
+  "last_seen": "2026-12-20",
+  "record_id": 25446496,
+  "resource_type": "software",
+  "title": "biclustkit: biclustering, multi-way and multi-block clustering in Python",
+  "url": "https://zenodo.org/records/25446496"
+ },
+ "25443438": {
+  "conceptdoi": "10.5281/zenodo.25443438",
+  "doi": "10.5281/zenodo.25446497",
+  "item": "fuzzymbc",
+  "last_seen": "2026-12-20",
+  "record_id": 25446497,
+  "resource_type": "software",
+  "title": "fuzzymbc: fuzzy model based control in Python, with the open textbook Fuzzy Model Identification for Control (second edition)",
+  "url": "https://zenodo.org/records/25446497"
+ },
+ "25444307": {
+  "conceptdoi": "10.5281/zenodo.25444307",
+  "doi": "10.5281/zenodo.25446511",
+  "item": "pysoftsensor",
+  "last_seen": "2026-12-20",
+  "record_id": 25446511,
+  "resource_type": "software",
+  "title": "pysoftsensor: soft sensor development and operation in Python",
+  "url": "https://zenodo.org/records/25446511"
+ },
+ "25445522": {
+  "conceptdoi": "10.5281/zenodo.25445522",
+  "doi": "10.5281/zenodo.25446449",
+  "item": "datareconciliation",
+  "last_seen": "2026-12-20",
+  "record_id": 25446449,
+  "resource_type": "publication",
+  "title": "Data Reconciliation in Python: Where Models Meet Measurements (book and datareconciliation package)",
+  "url": "https://zenodo.org/records/25446449"
  },
  "7310532": {
   "conceptdoi": "10.5281/zenodo.7310532",
