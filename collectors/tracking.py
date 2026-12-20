@@ -20,6 +20,12 @@ MARKERS = {
 }
 
 
+def is_redirect(html: str) -> bool:
+    """A small page that only forwards the visitor elsewhere (moved site)."""
+    low = (html or "").lower()
+    return len(low) < 3000 and ('http-equiv="refresh"' in low or "location.replace(" in low)
+
+
 def detect(html: str) -> dict[str, int]:
     low = (html or "").lower()
     return {k: int(any(m.lower() in low for m in marks)) for k, marks in MARKERS.items()}
@@ -50,6 +56,9 @@ def collect(ctx: Context) -> list[dict]:
                 rows.append(row(today, NAME, name, "reachable", 0, dim=url))
                 continue
             rows.append(row(today, NAME, name, "reachable", 1, dim=url))
+            if is_redirect(html):
+                rows.append(row(today, NAME, name, "redirect", 1, dim=url))
+                continue
             for key, present in detect(html).items():
                 rows.append(row(today, NAME, name, key, present, dim=url))
     if errors and not checked:

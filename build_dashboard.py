@@ -310,6 +310,8 @@ class Model:
             if tr:
                 if not tr.get("reachable", 1):
                     rec["tracked"] = "site down"
+                elif tr.get("redirect") and "goatcounter" not in tr:
+                    rec["tracked"] = "moved"
                 else:
                     rec["tracked"] = "yes" if tr.get("goatcounter") else "no snippet"
             if not rec["url"]:

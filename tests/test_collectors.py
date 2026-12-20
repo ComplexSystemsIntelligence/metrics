@@ -291,3 +291,9 @@ def test_tracking_coverage(tmp_path, cfg):
     gc = {r["item"]: r["value"] for r in rows if r["metric"] == "goatcounter"}
     assert gc["eqdisco"] == "0" and gc["fuzzyclust"] == "1"
     assert all(r["date"] == ANCHOR.isoformat() for r in rows)
+
+
+def test_tracking_redirect():
+    from collectors.tracking import is_redirect
+    assert is_redirect('<html><head><meta http-equiv="refresh" content="0; url=/x/"></head></html>')
+    assert not is_redirect("<html><head><script src='//gc.zgo.at/count.js'></script></head></html>")
