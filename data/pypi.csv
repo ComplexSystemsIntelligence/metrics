@@ -254,3 +254,17 @@ date,source,item,dim,metric,value
 2026-12-19,pypi,survml,,downloads,3
 2026-12-19,pypi,tcdtree,,downloads,2
 2026-12-19,pypi,visibgraph,,downloads,1
+2026-12-20,pypi,alarmkit,,downloads,16
+2026-12-20,pypi,biclustkit,,downloads,132
+2026-12-20,pypi,cocross,,downloads,8
+2026-12-20,pypi,datareconciliation,,downloads,111
+2026-12-20,pypi,easyiec,,downloads,3
+2026-12-20,pypi,eqdisco,,downloads,1
+2026-12-20,pypi,fuzzyclust,,downloads,67
+2026-12-20,pypi,fuzzymbc,,downloads,125
+2026-12-20,pypi,hatvis,,downloads,2
+2026-12-20,pypi,hingekit,,downloads,1
+2026-12-20,pypi,pysoftsensor,,downloads,107
+2026-12-20,pypi,spmviz,,downloads,3
+2026-12-20,pypi,srdkit,,downloads,4
+2026-12-20,pypi,tcdtree,,downloads,1
