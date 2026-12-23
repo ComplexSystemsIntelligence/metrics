@@ -81,6 +81,48 @@
    "24413676"
   ]
  },
+ "ai-material-constraints": {
+  "asset_kinds": [],
+  "description": "How much AI data-centre capacity can the supply of copper, transformers, electrical steel and gallium support by 2045? Model, data, results and examples.",
+  "full_name": "ComplexSystemsIntelligence/ai-material-constraints",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/ai-material-constraints",
+  "name": "ai-material-constraints",
+  "pages_url": "https://complexsystemsintelligence.github.io/ai-material-constraints/",
+  "repo": {
+   "archived": false,
+   "description": "How much AI data-centre capacity can the supply of copper, transformers, electrical steel and gallium support by 2045? Model, data, results and examples.",
+   "full_name": "ComplexSystemsIntelligence/ai-material-constraints",
+   "has_pages": true,
+   "homepage": "https://complexsystemsintelligence.github.io/ai-material-constraints/",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/ai-material-constraints",
+   "language": "Jupyter Notebook",
+   "name": "ai-material-constraints",
+   "pages_url": "https://complexsystemsintelligence.github.io/ai-material-constraints/",
+   "topics": [
+    "artificial-intelligence",
+    "copper",
+    "critical-materials",
+    "data-centres",
+    "linear-programming",
+    "python",
+    "simulation",
+    "stock-flow-model"
+   ]
+  },
+  "stars": 0,
+  "topics": [
+   "artificial-intelligence",
+   "copper",
+   "critical-materials",
+   "data-centres",
+   "linear-programming",
+   "python",
+   "simulation",
+   "stock-flow-model"
+  ],
+  "type": "book"
+ },
  "alarmkit": {
   "asset_kinds": [
    "book_epub",
@@ -1124,6 +1166,50 @@
   "topics": [],
   "type": "book"
  },
+ "pm2sim": {
+  "asset_kinds": [],
+  "description": "From text-extracted process models to validated discrete-event simulation (SimPy), with parameter provenance and three-level validation.",
+  "full_name": "ComplexSystemsIntelligence/pm2sim",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/pm2sim",
+  "name": "pm2sim",
+  "pages_url": "https://complexsystemsintelligence.github.io/pm2sim/",
+  "repo": {
+   "archived": false,
+   "description": "From text-extracted process models to validated discrete-event simulation (SimPy), with parameter provenance and three-level validation.",
+   "full_name": "ComplexSystemsIntelligence/pm2sim",
+   "has_pages": true,
+   "homepage": "https://complexsystemsintelligence.github.io/pm2sim/",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/pm2sim",
+   "language": "Python",
+   "name": "pm2sim",
+   "pages_url": "https://complexsystemsintelligence.github.io/pm2sim/",
+   "topics": [
+    "bpmn",
+    "discrete-event-simulation",
+    "large-language-models",
+    "manufacturing",
+    "model-validation",
+    "process-modeling",
+    "python",
+    "simpy",
+    "simulation"
+   ]
+  },
+  "stars": 0,
+  "topics": [
+   "bpmn",
+   "discrete-event-simulation",
+   "large-language-models",
+   "manufacturing",
+   "model-validation",
+   "process-modeling",
+   "python",
+   "simpy",
+   "simulation"
+  ],
+  "type": "book"
+ },
  "pysoftsensor": {
   "asset_kinds": [
    "sdist",
@@ -1456,6 +1542,30 @@
   "zenodo": [
    "24734689"
   ]
+ },
+ "training-plan-mpc": {
+  "asset_kinds": [],
+  "description": "Executing periodized training plans under uncertainty: model predictive control of a fitness-fatigue model. Python package, data and reproduction.",
+  "full_name": "ComplexSystemsIntelligence/training-plan-mpc",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/training-plan-mpc",
+  "name": "training-plan-mpc",
+  "pages_url": "https://complexsystemsintelligence.github.io/training-plan-mpc/",
+  "repo": {
+   "archived": false,
+   "description": "Executing periodized training plans under uncertainty: model predictive control of a fitness-fatigue model. Python package, data and reproduction.",
+   "full_name": "ComplexSystemsIntelligence/training-plan-mpc",
+   "has_pages": true,
+   "homepage": "",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/training-plan-mpc",
+   "language": "Jupyter Notebook",
+   "name": "training-plan-mpc",
+   "pages_url": "https://complexsystemsintelligence.github.io/training-plan-mpc/",
+   "topics": []
+  },
+  "stars": 0,
+  "topics": [],
+  "type": "book"
  },
  "triz-embedding-axes": {
   "asset_kinds": [],

@@ -1,0 +1,128 @@
+{
+ "-59ygqbnNfY": {
+  "product": "fuzzymbc",
+  "public": true,
+  "published": "2026-12-22",
+  "title": "fuzzymbc: Teach your controller what you already know"
+ },
+ "0bLzKWi3bEg": {
+  "product": "gkgnet",
+  "public": true,
+  "published": "2026-12-22",
+  "title": "gkgnet: what 80 million news articles connect"
+ },
+ "3XIWj10M3wc": {
+  "product": "",
+  "public": true,
+  "published": "2026-12-21",
+  "title": "Minek továbbtanulni, ha a ChatGPT mindent megold?"
+ },
+ "K4pdTnhZaqs": {
+  "product": "spmviz",
+  "public": true,
+  "published": "2026-12-22",
+  "title": "spmviz: find the typical paths hidden in an event log"
+ },
+ "Kj8bPVL90r0": {
+  "product": "datareconciliation",
+  "public": true,
+  "published": "2026-12-22",
+  "title": "Data reconciliation in Python: when meters disagree"
+ },
+ "MidnR1nQyiw": {
+  "product": "hingekit",
+  "public": true,
+  "published": "2026-12-22",
+  "title": "hingekit: curved processes from straight pieces in Python"
+ },
+ "QWM6aKY8ve0": {
+  "product": "hatvis",
+  "public": true,
+  "published": "2026-12-22",
+  "title": "hatvis: Draw and analyse hypergraphs in Python"
+ },
+ "S0Dr6BbjTq0": {
+  "product": "pysoftsensor",
+  "public": true,
+  "published": "2026-12-22",
+  "title": "Soft sensors in Python: estimate what you rarely measure"
+ },
+ "UYT3pCc8TcE": {
+  "product": "graphclust",
+  "public": true,
+  "published": "2026-12-22",
+  "title": "graphclust: Cluster and map your data with graphs in Python"
+ },
+ "WqKpcbwVJ8o": {
+  "product": "nocad",
+  "public": true,
+  "published": "2026-12-22",
+  "title": "Where to steer a complex system? nocad in 5 minutes (Python)"
+ },
+ "WqSMwp1PQec": {
+  "product": "fuzzyclust",
+  "public": true,
+  "published": "2026-12-22",
+  "title": "Detecting overlapping groups in data: fuzzyclust in Python"
+ },
+ "cftyFJY9hl4": {
+  "product": "cocross",
+  "public": true,
+  "published": "2026-12-22",
+  "title": "cocross: one clear order for many linked tables (Python)"
+ },
+ "egpZ_vfUWCI": {
+  "product": "alarmkit",
+  "public": true,
+  "published": "2026-12-22",
+  "title": "Too many alarms? Alarm management in Python with alarmkit"
+ },
+ "fpxGTTZgNoo": {
+  "product": "srdkit",
+  "public": true,
+  "published": "2026-12-22",
+  "title": "Good ranking or luck? Comparing rankings in Python with srdkit"
+ },
+ "fyN3owsmBRU": {
+  "product": "easyiec",
+  "public": true,
+  "published": "2026-12-22",
+  "title": "easyiec: optimize what you can only judge, in Python"
+ },
+ "iB5QXS9VwGE": {
+  "product": "biclustkit",
+  "public": true,
+  "published": "2026-12-22",
+  "title": "Finding hidden blocks in data: biclustering in Python with biclustkit"
+ },
+ "l3CluGBf5fc": {
+  "product": "",
+  "public": true,
+  "published": "2026-12-21",
+  "title": "A ruler for abstract concepts: Semantic rulers explained (Paper in 7 minutes)"
+ },
+ "l5JIJJg_xEs": {
+  "product": "visibgraph",
+  "public": true,
+  "published": "2026-12-22",
+  "title": "visibgraph: Turn Time Series into Networks in Python"
+ },
+ "n7lcfs7Hsfc": {
+  "product": "mvtsa",
+  "public": true,
+  "published": "2026-12-22",
+  "title": "Multivariate time series in Python: cut, compare, group (mvtsa)"
+ },
+ "poRMAlSP8DE": {
+  "product": "eqdisco",
+  "public": true,
+  "published": "2026-12-22",
+  "title": "Can Python rediscover Kepler's law? Equations from data"
+ },
+ "uxwBz4zQooc": {
+  "product": "survml",
+  "public": true,
+  "published": "2026-12-22",
+  "title": "Survival analysis meets machine learning in Python: survml"
+ }
+}
