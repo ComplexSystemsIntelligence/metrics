@@ -24,6 +24,7 @@ SECRETS = {
     "GOATCOUNTER_SITE": "example",
     "GOATCOUNTER_TOKEN": "test-gc-token",
     "GOOGLE_SA_JSON": "{}",
+    "YOUTUBE_API_KEY": "test-youtube-key",
 }
 
 _DATE = re.compile(r"^(\d{4})-(\d{2})-(\d{2})(.*)$")
@@ -168,6 +169,17 @@ class FakeHTTP:
         if u.netloc == "zenodo.org":
             self._maybe_fail("zenodo")
             return transform(load("zenodo_records.json"), d, "cum", g) if page == 1 else {"hits": {"hits": [], "total": 0}}
+        if u.netloc == "www.googleapis.com" and path.startswith("/youtube/v3/"):
+            self._maybe_fail("youtube")
+            assert headers == {"X-Goog-Api-Key": "test-youtube-key"} and "key" not in params
+            data = load("youtube.json")[path.rsplit("/", 1)[-1]]
+            if path.endswith("/playlistItems"):
+                return data[1 if params.get("pageToken") else 0]
+            for i in data["items"]:
+                for k in i.get("statistics", {}):
+                    if k in ("viewCount", "subscriberCount"):
+                        i["statistics"][k] = str(int(int(i["statistics"][k]) * g))
+            return data
         if u.netloc.endswith("goatcounter.com"):
             self._maybe_fail("goatcounter")
             if path.endswith("/stats/hits"):

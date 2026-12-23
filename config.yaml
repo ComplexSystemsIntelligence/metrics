@@ -79,6 +79,14 @@ tracking:
   extra_pages: {}
   sleep_seconds: 0.3
 
+youtube:
+  # Secret: YOUTUBE_API_KEY (YouTube Data API v3).
+  handle: "@abonyilab"
+  # A video is linked to a product by the product name in its title, or by the
+  # only product linked in its description. Override: video_id -> repo name
+  # (or null for none).
+  video_map: {}
+
 dashboard:
   title: "Readership and downloads"
   subtitle: "Books, Python packages and website of the Complex Systems Intelligence group"
