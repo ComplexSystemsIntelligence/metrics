@@ -1038,13 +1038,13 @@ date,source,item,dim,metric,value
 2026-12-22,ga4,abonyilab.com,https://complexsystemsintelligence.github.io/hatvis/hatvis-book.pdf,event_click,1
 2026-12-22,ga4,abonyilab.com,https://complexsystemsintelligence.github.io/hatvis/hatvis-book.pdf,event_file_download,1
 2026-12-22,ga4,abonyilab.com,scholar.google.com,source_sessions,3
-2026-12-23,ga4,abonyilab.com,,active_users,15
+2026-12-23,ga4,abonyilab.com,,active_users,18
 2026-12-23,ga4,abonyilab.com,,country_users,1
-2026-12-23,ga4,abonyilab.com,,pageviews,19
-2026-12-23,ga4,abonyilab.com,,sessions,15
-2026-12-23,ga4,abonyilab.com,(direct),source_sessions,14
-2026-12-23,ga4,abonyilab.com,/,page_users,2
-2026-12-23,ga4,abonyilab.com,/,page_views,4
+2026-12-23,ga4,abonyilab.com,,pageviews,22
+2026-12-23,ga4,abonyilab.com,,sessions,18
+2026-12-23,ga4,abonyilab.com,(direct),source_sessions,17
+2026-12-23,ga4,abonyilab.com,/,page_users,3
+2026-12-23,ga4,abonyilab.com,/,page_views,5
 2026-12-23,ga4,abonyilab.com,/about-us/members,page_users,1
 2026-12-23,ga4,abonyilab.com,/about-us/members,page_views,1
 2026-12-23,ga4,abonyilab.com,/about-us/news,page_users,1
@@ -1055,6 +1055,8 @@ date,source,item,dim,metric,value
 2026-12-23,ga4,abonyilab.com,/ai-data-science/ai-llm,page_views,1
 2026-12-23,ga4,abonyilab.com,/ai-data-science/clustering,page_users,1
 2026-12-23,ga4,abonyilab.com,/ai-data-science/clustering,page_views,1
+2026-12-23,ga4,abonyilab.com,/data-science,page_users,1
+2026-12-23,ga4,abonyilab.com,/data-science,page_views,1
 2026-12-23,ga4,abonyilab.com,/data-science/process-mining,page_users,1
 2026-12-23,ga4,abonyilab.com,/data-science/process-mining,page_views,1
 2026-12-23,ga4,abonyilab.com,/environment-sustainability/sustainable-development,page_users,1
@@ -1067,10 +1069,13 @@ date,source,item,dim,metric,value
 2026-12-23,ga4,abonyilab.com,/industry-4-0-5-0/retrofit-for-brownfield-systems,page_views,1
 2026-12-23,ga4,abonyilab.com,/software-and-data,page_users,2
 2026-12-23,ga4,abonyilab.com,/software-and-data,page_views,2
+2026-12-23,ga4,abonyilab.com,/systems-engineering/cyber-physical-systems-and-industry-4-0,page_users,1
+2026-12-23,ga4,abonyilab.com,/systems-engineering/cyber-physical-systems-and-industry-4-0,page_views,1
 2026-12-23,ga4,abonyilab.com,/systems-engineering/safety-and-risk-management,page_users,1
 2026-12-23,ga4,abonyilab.com,/systems-engineering/safety-and-risk-management,page_views,1
-2026-12-23,ga4,abonyilab.com,Brazil,country_users,1
-2026-12-23,ga4,abonyilab.com,China,country_users,8
+2026-12-23,ga4,abonyilab.com,Brazil,country_users,2
+2026-12-23,ga4,abonyilab.com,China,country_users,9
 2026-12-23,ga4,abonyilab.com,Hungary,country_users,2
-2026-12-23,ga4,abonyilab.com,United States,country_users,3
+2026-12-23,ga4,abonyilab.com,Nigeria,country_users,1
+2026-12-23,ga4,abonyilab.com,United States,country_users,4
 2026-12-23,ga4,abonyilab.com,scholar.google.com,source_sessions,1

@@ -2997,8 +2997,8 @@ date,source,item,dim,metric,value
 2026-12-21,search_console,abonyilab.com,where to buy fuzzy regime,query_impressions,1
 2026-12-21,search_console,abonyilab.com,where to buy fuzzy regime,query_position,9
 2026-12-22,search_console,abonyilab.com,,clicks,2
-2026-12-22,search_console,abonyilab.com,,impressions,648
-2026-12-22,search_console,abonyilab.com,,position,12.7963
+2026-12-22,search_console,abonyilab.com,,impressions,657
+2026-12-22,search_console,abonyilab.com,,position,12.7626
 2026-12-22,search_console,abonyilab.com,abonyi,query_clicks,0
 2026-12-22,search_console,abonyilab.com,abonyi,query_impressions,1
 2026-12-22,search_console,abonyilab.com,abonyi,query_position,11
@@ -3090,8 +3090,8 @@ date,source,item,dim,metric,value
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/ai-data-science/ai-llm,page_impressions,7
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/ai-data-science/ai-llm,page_position,5.7143
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/ai-data-science/biclustering,page_clicks,0
-2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/ai-data-science/biclustering,page_impressions,7
-2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/ai-data-science/biclustering,page_position,6.8571
+2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/ai-data-science/biclustering,page_impressions,9
+2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/ai-data-science/biclustering,page_position,7.3333
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/ai-data-science/classification,page_clicks,0
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/ai-data-science/classification,page_impressions,5
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/ai-data-science/classification,page_position,7.4
@@ -3117,7 +3117,7 @@ date,source,item,dim,metric,value
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/ai-data-science/survival-analysis,page_impressions,3
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/ai-data-science/survival-analysis,page_position,11
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/ai-data-science/time-series-mining,page_clicks,0
-2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/ai-data-science/time-series-mining,page_impressions,2
+2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/ai-data-science/time-series-mining,page_impressions,3
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/ai-data-science/time-series-mining,page_position,9
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/books,page_clicks,0
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/books,page_impressions,2
@@ -3153,11 +3153,11 @@ date,source,item,dim,metric,value
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/fclusttoolbox,page_impressions,4
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/fclusttoolbox,page_position,14.75
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/industry-4-0-5-0/data-sharing-knowledge-graph,page_clicks,0
-2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/industry-4-0-5-0/data-sharing-knowledge-graph,page_impressions,17
-2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/industry-4-0-5-0/data-sharing-knowledge-graph,page_position,14.1176
+2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/industry-4-0-5-0/data-sharing-knowledge-graph,page_impressions,18
+2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/industry-4-0-5-0/data-sharing-knowledge-graph,page_position,14.0556
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/industry-4-0-5-0/digital-twins,page_clicks,0
-2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/industry-4-0-5-0/digital-twins,page_impressions,42
-2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/industry-4-0-5-0/digital-twins,page_position,13.3333
+2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/industry-4-0-5-0/digital-twins,page_impressions,44
+2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/industry-4-0-5-0/digital-twins,page_position,13.0455
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/industry-4-0-5-0/human-aspects,page_clicks,0
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/industry-4-0-5-0/human-aspects,page_impressions,2
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/industry-4-0-5-0/human-aspects,page_position,20
@@ -3174,8 +3174,8 @@ date,source,item,dim,metric,value
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/industry-4-0-5-0/operator-4-0-5-0,page_impressions,34
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/industry-4-0-5-0/operator-4-0-5-0,page_position,14.1471
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/industry-4-0-5-0/production-management,page_clicks,0
-2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/industry-4-0-5-0/production-management,page_impressions,3
-2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/industry-4-0-5-0/production-management,page_position,18
+2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/industry-4-0-5-0/production-management,page_impressions,4
+2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/industry-4-0-5-0/production-management,page_position,15.75
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/industry-4-0-5-0/retrofit-for-brownfield-systems,page_clicks,0
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/industry-4-0-5-0/retrofit-for-brownfield-systems,page_impressions,12
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/industry-4-0-5-0/retrofit-for-brownfield-systems,page_position,23.8333
@@ -3189,8 +3189,8 @@ date,source,item,dim,metric,value
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/optimization/design-of-experiments-doe,page_impressions,16
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/optimization/design-of-experiments-doe,page_position,10.25
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/optimization/evolutionary-optimization,page_clicks,0
-2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/optimization/evolutionary-optimization,page_impressions,12
-2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/optimization/evolutionary-optimization,page_position,11.25
+2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/optimization/evolutionary-optimization,page_impressions,13
+2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/optimization/evolutionary-optimization,page_position,10.4615
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/optimization/multi-objective-optimization,page_clicks,0
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/optimization/multi-objective-optimization,page_impressions,28
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/optimization/multi-objective-optimization,page_position,23.75
@@ -3204,8 +3204,8 @@ date,source,item,dim,metric,value
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/systems-engineering,page_impressions,1
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/systems-engineering,page_position,2
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/systems-engineering/alarm-management,page_clicks,0
-2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/systems-engineering/alarm-management,page_impressions,28
-2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/systems-engineering/alarm-management,page_position,7.7143
+2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/systems-engineering/alarm-management,page_impressions,29
+2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/systems-engineering/alarm-management,page_position,8.4483
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/systems-engineering/cyber-physical-systems-and-industry-4-0,page_clicks,0
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/systems-engineering/cyber-physical-systems-and-industry-4-0,page_impressions,9
 2026-12-22,search_console,abonyilab.com,https://www.abonyilab.com/systems-engineering/cyber-physical-systems-and-industry-4-0,page_position,9.8889
@@ -3324,8 +3324,8 @@ date,source,item,dim,metric,value
 2026-12-22,search_console,abonyilab.com,positioning systems,query_impressions,1
 2026-12-22,search_console,abonyilab.com,positioning systems,query_position,8
 2026-12-22,search_console,abonyilab.com,pp11.comai,query_clicks,0
-2026-12-22,search_console,abonyilab.com,pp11.comai,query_impressions,1
-2026-12-22,search_console,abonyilab.com,pp11.comai,query_position,8
+2026-12-22,search_console,abonyilab.com,pp11.comai,query_impressions,2
+2026-12-22,search_console,abonyilab.com,pp11.comai,query_position,8.5
 2026-12-22,search_console,abonyilab.com,process bafflement online,query_clicks,0
 2026-12-22,search_console,abonyilab.com,process bafflement online,query_impressions,1
 2026-12-22,search_console,abonyilab.com,process bafflement online,query_position,4
