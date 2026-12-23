@@ -1,0 +1,9 @@
+{"channels": {"items": [{"id": "UCtest", "statistics": {"viewCount": "900", "subscriberCount": "120", "hiddenSubscriberCount": false, "videoCount": "4"},
+  "contentDetails": {"relatedPlaylists": {"uploads": "UUtest"}}}]},
+ "playlistItems": [{"nextPageToken": "p2", "items": [{"contentDetails": {"videoId": "vidFuzzy"}}, {"contentDetails": {"videoId": "vidEq"}}]},
+  {"items": [{"contentDetails": {"videoId": "vidEssay"}}, {"contentDetails": {"videoId": "vidHidden"}}]}],
+ "videos": {"items": [
+  {"id": "vidFuzzy", "status": {"privacyStatus": "public"}, "snippet": {"title": "Fuzzyclust in 5 minutes", "description": "", "publishedAt": "2026-12-01T09:00:00Z"}, "statistics": {"viewCount": "500", "likeCount": "20", "commentCount": "3"}},
+  {"id": "vidEq", "status": {"privacyStatus": "public"}, "snippet": {"title": "Finding equations in data", "description": "https://github.com/ComplexSystemsIntelligence/eqdisco", "publishedAt": "2026-12-11T09:00:00Z"}, "statistics": {"viewCount": "300", "likeCount": "9"}},
+  {"id": "vidEssay", "status": {"privacyStatus": "public"}, "snippet": {"title": "MI <és> egyetem", "description": "", "publishedAt": "2026-12-05T09:00:00Z"}, "statistics": {"viewCount": "100", "likeCount": "5", "commentCount": "0"}},
+  {"id": "vidHidden", "status": {"privacyStatus": "unlisted"}, "snippet": {"title": "Draft", "description": "", "publishedAt": "2026-12-12T09:00:00Z"}, "statistics": {"viewCount": "2"}}]}}

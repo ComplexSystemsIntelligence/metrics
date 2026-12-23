@@ -43,7 +43,14 @@ a conda és a Zenodo. A többi forrás egy-egy kulccsal kapcsolható be.
 9. Ha kell, változók (Variables fül): `GA4_PROPERTY_ID` = `439259975`, `GSC_SITE_URL` = `sc-domain:abonyilab.com`.
 10. GA4-ben: Admin → Data streams → webes stream → *Enhanced measurement*: legyen bekapcsolva az *Outbound clicks* és a *File downloads*.
 
-## E) Ellenőrzés
+## E) YouTube (`YOUTUBE_API_KEY`)
+
+1. Google Cloud, ugyanaz a projekt: APIs & Services → Library → **YouTube Data API v3** → *Enable*.
+2. APIs & Services → Credentials → *Create credentials* → *API key*.
+3. *API restrictions*: csak a **YouTube Data API v3**. *Application restrictions*: *None*.
+4. A `metrics` tárolóba új titok: `YOUTUBE_API_KEY`, értéke a kulcs.
+
+## F) Ellenőrzés
 
 1. Actions → *Collect metrics* → *Run workflow*.
 2. A futás naplójában forrásonként látszik: `ok`, `skipped` (nincs kulcs) vagy `failed`.

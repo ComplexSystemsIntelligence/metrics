@@ -28,7 +28,7 @@ PALETTE = ["#2370cd", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6
 OTHER = "#9c9c9c"
 EMPTY = "Data collection starts once this source is connected."
 SOURCES = ["github_public", "github_traffic", "pypi", "conda", "zenodo", "goatcounter", "ga4", "search_console",
-           "tracking"]
+           "tracking", "youtube"]
 SOURCE_LABELS = {
     "github_public": "GitHub API (stars, release asset downloads)",
     "github_traffic": "GitHub traffic API (views, clones, referrers)",
@@ -39,6 +39,7 @@ SOURCE_LABELS = {
     "ga4": "Google Analytics 4 (abonyilab.com)",
     "search_console": "Google Search Console (abonyilab.com and the GitHub Pages portal)",
     "tracking": "Daily check of the GitHub Pages sites for the GoatCounter and GA4 snippets",
+    "youtube": "YouTube Data API (public video views, likes, comments and subscribers)",
 }
 TYPE_LABELS = {"package": "Package", "book": "Book", "portal": "Portal", "record": "Zenodo record", "other": "Repository"}
 
@@ -202,6 +203,7 @@ class Model:
         self.df = load_data(data_dir)
         self.catalog = load_json(data_dir / "catalog.json", {})
         self.zen_meta = load_json(data_dir / "zenodo_records.json", {})
+        self.videos = load_json(data_dir / "youtube_videos.json", {})
         self.window = int((self.cfg.get("dashboard") or {}).get("window_days", 28))
         self.site = (self.cfg.get("ga4") or {}).get("site_label", "abonyilab.com")
         self.end = self.df["date"].max() if not self.df.empty else None
@@ -236,6 +238,16 @@ class Model:
     def s_site(self):
         return daily_series(sel(self.df, "ga4", "active_users", dim=""))
 
+    def s_videos(self, product=None):
+        v = sel(self.df, "youtube", "views")
+        if product is not None:
+            v = v[v["dim"].isin([k for k, i in self.videos.items() if i.get("product") == product])]
+        return cumulative_series(v)
+
+    @property
+    def has_videos(self) -> bool:
+        return "youtube" in self.sources_with_data
+
     def tracking(self) -> dict[str, dict]:
         """repo -> {"goatcounter": 0/1, "ga4": 0/1, "reachable": 0/1} from the latest check of its start page."""
         t = sel(self.df, "tracking")
@@ -257,6 +269,8 @@ class Model:
             ("GitHub repository views", "Page views of the repositories", self.s_ghviews(), "daily"),
             (f"{self.site} visitors", "Daily active users, summed", self.s_site(), "daily"),
         ]
+        if self.has_videos:
+            specs.append(("Video views", "Public videos on the YouTube channel", self.s_videos(), "cumulative"))
         out = []
         for label, sub, s, kind in specs:
             if s.empty:
@@ -303,9 +317,13 @@ class Model:
                 "zviews": last_cum(zenodo_rows(df[df["item"] == it], "views")),
                 "zdown": last_cum(zenodo_rows(df[df["item"] == it], "downloads")),
                 "ghviews": total(sel(df, "github_traffic", "views", item=it)),
+                "video": None,
                 "stars": None,
                 "tracked": None,
             }
+            vs = self.s_videos(product=it)
+            if not vs.empty:
+                rec["video"] = float(vs.iloc[-1])
             tr = track.get(it)
             if tr:
                 if not tr.get("reachable", 1):
@@ -460,6 +478,8 @@ def render_products(m: Model) -> str:
             ("assets", "PDF and EPUB", "num"), ("pip", "pip installs", "num"), ("conda", "conda installs", "num"),
             ("zviews", "Zenodo views", "num"), ("zdown", "Zenodo downloads", "num"),
             ("ghviews", "GitHub views", "num"), ("stars", "Stars", "num"), ("tracked", "Page visits measured", "text")]
+    if m.has_videos:
+        cols.insert(-2, ("video", "Video views", "num"))
     head = "".join(f'<th data-kind="{k}" class="{"num" if k == "num" else ""}" tabindex="0" role="button">'
                    f'{esc(t)}</th>' for _, t, k in cols)
     body = []
@@ -624,6 +644,85 @@ def render_site(m: Model) -> str:
     return f'<div class="grid2">{blocks[0]}{blocks[1]}</div><div class="full">{blocks[2]}</div>'
 
 
+def pip_per_day(m: Model, product: str, published: str, days: int = 14):
+    """Mean daily pip installs in the ``days`` before and from publication; None below 7 observed days."""
+    pip = sel(m.df, "pypi", "downloads")
+    s = daily_series(pip[pip["item"] == product])
+    if s.empty or not published:
+        return None, None
+    s = s.reindex(pd.date_range(s.index.min(), pip["date"].max(), freq="D"), fill_value=0)
+    day = pd.Timestamp(published)
+    before = s[(s.index < day) & (s.index >= day - pd.Timedelta(days=days))]
+    after = s[(s.index >= day) & (s.index < day + pd.Timedelta(days=days))]
+    return tuple(float(x.mean()) if len(x) >= 7 else None for x in (before, after))
+
+
+def render_videos(m: Model, charts: dict) -> str:
+    yt = sel(m.df, "youtube")
+    snap = yt["date"].max()
+    now = yt[yt["date"] == snap]
+    public = {k: v for k, v in m.videos.items() if v.get("public")}
+    subs = daily_series(sel(yt, "youtube", "subscribers"))
+    total = m.s_videos()
+    cards = [("Subscribers", float(subs.iloc[-1]) if not subs.empty else None), ("Public videos", len(public)),
+             ("Views, all time", float(total.iloc[-1]) if not total.empty else None)]
+    head = "".join(f'<div class="kpi"><div class="kpi-label">{esc(t)}</div><div class="kpi-value">{fmt_int(v)}</div></div>'
+                   for t, v in cards)
+    parts = [f'<div class="kpis">{head}</div>']
+
+    wait = '<p class="empty">The chart appears after the second daily reading.</p>'
+    new = total.diff().dropna().clip(lower=0)
+    cards2 = [("New views per day", "ts-video", new, "Views per day", "Difference between consecutive daily readings, all videos."),
+              ("Subscribers over time", "ts-subs", subs if len(subs) > 1 else subs[:0], "Subscribers",
+               "YouTube rounds the public subscriber count down to three significant digits above 1,000.")]
+    parts.append('<div class="grid2 full">' + "".join(
+        f'<div class="card"><h3>{t}</h3>'
+        + (chart_div(cid, single_series_chart({t: s}, y), charts, cap) if not s.empty else wait) + "</div>"
+        for t, cid, s, y, cap in cards2) + "</div>")
+
+    def metric(vid, name):
+        r = now[(now["dim"] == vid) & (now["metric"] == name)]["value"]
+        return None if r.empty else float(r.iloc[0])
+
+    rows = []
+    for vid, v in sorted(public.items(), key=lambda kv: -(metric(kv[0], "views") or 0)):
+        s = cumulative_series(sel(yt, "youtube", "views", dim=vid))
+        week = window_cumulative(s, end=snap)[0]
+        if week is None and not s.empty and v["published"] and pd.Timestamp(v["published"]) > snap - pd.Timedelta(days=7):
+            week = float(s.iloc[-1])  # published within the week: every view is recent
+        nums = [metric(vid, "views"), week, metric(vid, "likes"), metric(vid, "comments")]
+        rows.append(f'<tr><td data-v="{esc(v["title"].lower())}"><a href="https://www.youtube.com/watch?v={esc(vid)}">'
+                    f'{esc(v["title"])}</a></td><td data-v="{esc(v["published"])}">{esc(v["published"])}</td>'
+                    + "".join(f'<td class="num" data-v="{"" if n is None else int(n)}">{fmt_int(n)}</td>' for n in nums)
+                    + "</tr>")
+    cols = [("Video", 0), ("Published", 0), ("Views", 1), ("Last 7 days", 1), ("Likes", 1), ("Comments", 1)]
+    th = "".join(f'<th data-kind="{"num" if n else "text"}" class="{"num" if n else ""}" tabindex="0" role="button">{t}</th>'
+                 for t, n in cols)
+    parts.append(f'<div class="card full"><h3>Videos</h3><div class="table-wrap"><table class="sortable"><thead><tr>{th}'
+                 f'</tr></thead><tbody>{"".join(rows)}</tbody></table></div></div>')
+
+    prows = []
+    first: dict[str, str] = {}
+    for v in public.values():
+        if v.get("product") and (m.catalog.get(v["product"]) or {}).get("pypi"):
+            first[v["product"]] = min(first.get(v["product"], v["published"]), v["published"])
+    for p in sorted(first, key=str.lower):
+        s = m.s_videos(product=p)
+        before, after = pip_per_day(m, p, first[p])
+        prows.append(f'<tr><td>{esc(m.label(p))}</td><td>{esc(first[p])}</td>'
+                     f'<td class="num">{fmt_int(None if s.empty else s.iloc[-1])}</td>'
+                     + "".join(f'<td class="num">{fmt_pos(x) or "&ndash;"}</td>' for x in (before, after)) + "</tr>")
+    if prows:
+        parts.append('<div class="card full"><h3>Package videos and pip installs</h3><div class="table-wrap"><table><thead><tr>'
+                     '<th>Package</th><th>First video</th><th class="num">Video views</th>'
+                     '<th class="num">pip installs per day, before</th><th class="num">pip installs per day, after</th>'
+                     f'</tr></thead><tbody>{"".join(prows)}</tbody></table></div><p class="caption">Average daily pip installs in '
+                     'the 14 days before the first video and in the first 14 days from its publication, shown once at least '
+                     'seven days are available. New releases and automated downloads also move these figures, so a rise is '
+                     'not proof that the video caused it.</p></div>')
+    return "".join(parts)
+
+
 def render_funnel(m: Model, charts: dict) -> str:
     df = m.df
     if m.end is None:
@@ -772,11 +871,16 @@ def render(data_dir: Path, cfg: dict, build_date: dt.date | None = None) -> str:
                 f"How attention moves from the website to the products and turns into downloads, last {w} days.",
                 render_funnel(m, charts)),
     ]
+    nav_items = [("overview", "At a glance"), ("products", "Products"), ("trends", "Trends"),
+                 ("referrers", "Referrers"), ("website", m.site), ("funnel", "Website to downloads")]
+    if m.has_videos:
+        body.insert(3, section("videos", "Videos", "How the videos on the AbonyiLab YouTube channel are watched, and how "
+                               "the package videos relate to installs.", render_videos(m, charts)))
+        nav_items.insert(3, ("videos", "Videos"))
     latest_text = f"latest data {m.end.strftime('%Y-%m-%d')}" if m.end is not None else "no data collected yet"
-    sources = "".join(f"<li>{esc(SOURCE_LABELS[s])}</li>" for s in SOURCES)
-    nav = "".join(f'<a href="#{sid}">{esc(t)}</a>' for sid, t in
-                  [("overview", "At a glance"), ("products", "Products"), ("trends", "Trends"),
-                   ("referrers", "Referrers"), ("website", m.site), ("funnel", "Website to downloads")])
+    sources = "".join(f"<li>{esc(SOURCE_LABELS[s])}</li>" for s in SOURCES
+                      if s != "youtube" or m.has_videos)
+    nav = "".join(f'<a href="#{sid}">{esc(t)}</a>' for sid, t in nav_items)
     chart_json = json.dumps(charts, separators=(",", ":")).replace("</", "<\\/")
     return f"""<!DOCTYPE html>
 <html lang="en">

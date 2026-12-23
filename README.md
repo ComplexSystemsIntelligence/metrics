@@ -2,7 +2,7 @@
 
 A small, self-maintaining monitor for the books, Python packages and website of
 the Complex Systems Intelligence group. A GitHub Actions workflow runs once a
-day, collects download and readership figures from eight sources, checks that every GitHub Pages site is actually measured, stores them
+day, collects download and readership figures from nine sources, checks that every GitHub Pages site is actually measured, stores them
 as tidy CSV files in `data/`, and renders a static dashboard into `docs/`,
 which GitHub Pages serves.
 
@@ -23,6 +23,7 @@ are skipped), so a new package or book appears on the dashboard by itself.
 | `ga4` | secret `GOOGLE_SA_JSON`, variable `GA4_PROPERTY_ID` | abonyilab.com: daily users, page views and sessions; views per page; sessions per source; users per country; outbound clicks and file downloads per link |
 | `search_console` | secret `GOOGLE_SA_JSON`, variable `GSC_SITE_URL` | abonyilab.com and every property in `search_console.sites` (by default the GitHub Pages portal): daily Google clicks, impressions and average position, per search query and per page. A property the service account cannot read is skipped |
 | `tracking` | nothing | Daily check of the start page of every GitHub Pages site for the GoatCounter and GA4 snippets; the dashboard flags sites whose visits are not measured yet |
+| `youtube` | secret `YOUTUBE_API_KEY` | Daily snapshot of subscribers and of the views, likes and comments of every public video on the channel |
 
 Each source is independent. If a secret is missing the source is skipped; if
 an API fails it is logged and the others continue. The run always exits
@@ -44,6 +45,7 @@ small, readable diffs. Additional files:
 
 * `data/catalog.json` – discovered products with their type (package, book, portal), PyPI and conda names and Zenodo records.
 * `data/zenodo_records.json` – title, DOI and concept DOI of each Zenodo record.
+* `data/youtube_videos.json` – title, publication date and presented product of each video.
 * `data/cache/` – small caches (for example which repositories exist on PyPI).
 * `data/last_run.json` – per-source status of the last run, for maintenance only; it is not shown on the dashboard.
 
@@ -100,6 +102,12 @@ web stream → *Enhanced measurement*: *Outbound clicks* and *File downloads*
 switched on). The collector reads the `click` and `file_download` events with
 their `linkUrl`.
 
+### 5. YouTube: `YOUTUBE_API_KEY`
+
+1. In the same Google Cloud project: APIs & Services → Library → enable **YouTube Data API v3**.
+2. APIs & Services → Credentials → *Create credentials* → *API key*. Under *API restrictions* allow only **YouTube Data API v3**; leave the application restriction at *None* (GitHub's runners have no fixed address).
+3. Add the key to the `metrics` repository as the secret `YOUTUBE_API_KEY`.
+
 ## Configuration
 
 `config.yaml` holds defaults and overrides:
@@ -112,6 +120,7 @@ their `linkUrl`.
 * `conda.extra` – extra conda-forge names (`conda_name: repo`).
 * `zenodo.query`, `zenodo.extra_queries` – Zenodo search queries.
 * `goatcounter.path_map` – map unusual path prefixes to repositories.
+* `youtube.handle`, `youtube.video_map` – channel, and manual video-to-repository mapping.
 * `ga4`, `search_console` – property id, site URL and the number of days re-read each run.
 
 ## Running locally
@@ -127,6 +136,7 @@ python tests/make_preview.py /tmp/preview   # dashboard from simulated fixture d
 
 ## Known limitations
 
+* **YouTube** reports only current totals, so the history starts on the first run. Watch time and traffic sources are not public and are not collected.
 * **GitHub traffic** is only available for the last 14 days. History starts on the first run and is built up day by day; missed days older than two weeks cannot be recovered. Referrers and popular paths are 14-day totals, not daily values.
 * **PyPI counts** include automated downloads (CI pipelines, dependency resolvers, security scanners). Mirrors are excluded, but the numbers are an upper bound on real users. pypistats.org keeps about 180 days, so "since tracking began" starts there.
 * **conda-forge counts** are cached by anaconda.org and refreshed irregularly; daily differences can be zero for several days and then jump. Only the cumulative total is reliable.
