@@ -1,78 +1,80 @@
 {
  "_run": {
-  "date": "2026-12-23",
-  "started": "2026-12-23T10:00:46+00:00"
+  "date": "2026-12-24",
+  "started": "2026-12-24T10:24:38+00:00"
  },
  "conda": {
   "added": 0,
   "rows": 0,
-  "seconds": 12.4,
+  "seconds": 11.1,
   "status": "ok",
   "updated": 0
  },
  "discovery": {
-  "repos": 42,
+  "repos": 44,
   "status": "ok"
  },
  "ga4": {
-  "added": 5,
+  "added": 100,
   "rows": 218,
-  "seconds": 1.5,
+  "seconds": 2.0,
   "status": "ok",
-  "updated": 9
+  "updated": 25
  },
  "github_public": {
-  "added": 0,
-  "rows": 297,
-  "seconds": 25.8,
+  "added": 356,
+  "rows": 356,
+  "seconds": 23.2,
   "status": "ok",
   "updated": 0
  },
  "github_traffic": {
-  "added": 0,
-  "rows": 2710,
-  "seconds": 34.3,
+  "added": 514,
+  "rows": 2830,
+  "seconds": 32.3,
+  "status": "ok",
+  "updated": 12
+ },
+ "goatcounter": {
+  "added": 1,
+  "rows": 1,
+  "seconds": 1.7,
   "status": "ok",
   "updated": 0
  },
- "goatcounter": {
-  "message": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "seconds": 41.9,
-  "status": "error"
- },
  "pypi": {
-  "added": 0,
-  "rows": 303,
-  "seconds": 21.9,
+  "added": 20,
+  "rows": 323,
+  "seconds": 22.8,
   "status": "ok",
   "updated": 0
  },
  "search_console": {
-  "added": 0,
-  "rows": 2910,
-  "seconds": 2.0,
+  "added": 381,
+  "rows": 2979,
+  "seconds": 2.2,
   "status": "ok",
-  "updated": 17
+  "updated": 94
  },
  "tracking": {
-  "added": 0,
-  "rows": 113,
-  "seconds": 16.1,
+  "added": 119,
+  "rows": 119,
+  "seconds": 14.4,
   "status": "ok",
   "updated": 0
  },
  "youtube": {
-  "added": 0,
+  "added": 65,
   "rows": 65,
-  "seconds": 0.4,
+  "seconds": 0.3,
   "status": "ok",
-  "updated": 4
+  "updated": 0
  },
  "zenodo": {
-  "added": 0,
-  "rows": 208,
-  "seconds": 4.1,
+  "added": 224,
+  "rows": 224,
+  "seconds": 6.5,
   "status": "ok",
-  "updated": 16
+  "updated": 0
  }
 }

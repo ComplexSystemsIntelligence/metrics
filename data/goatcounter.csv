@@ -636,3 +636,4 @@ date,source,item,dim,metric,value
 2026-12-22,goatcounter,vibe-coding,/vibe-coding,visits,0
 2026-12-22,goatcounter,vibe-coding,/vibe-coding/oktatas,visits,0
 2026-12-22,goatcounter,visibgraph,/visibgraph,visits,0
+2026-12-24,goatcounter,all,(direct),referrer_visits,1

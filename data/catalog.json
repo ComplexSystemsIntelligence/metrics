@@ -236,7 +236,10 @@
    "safety-critical-systems",
    "stpa"
   ],
-  "type": "book"
+  "type": "book",
+  "zenodo": [
+   "24413011"
+  ]
  },
  "cocross": {
   "asset_kinds": [
@@ -861,6 +864,30 @@
    "25146451"
   ]
  },
+ "in-context-reconciliation": {
+  "asset_kinds": [],
+  "description": "Correct noisy plant measurements and find faulty sensors with a pretrained tabular network: code, stored runs and results",
+  "full_name": "ComplexSystemsIntelligence/in-context-reconciliation",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/in-context-reconciliation",
+  "name": "in-context-reconciliation",
+  "pages_url": "https://complexsystemsintelligence.github.io/in-context-reconciliation/",
+  "repo": {
+   "archived": false,
+   "description": "Correct noisy plant measurements and find faulty sensors with a pretrained tabular network: code, stored runs and results",
+   "full_name": "ComplexSystemsIntelligence/in-context-reconciliation",
+   "has_pages": true,
+   "homepage": "",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/in-context-reconciliation",
+   "language": "Python",
+   "name": "in-context-reconciliation",
+   "pages_url": "https://complexsystemsintelligence.github.io/in-context-reconciliation/",
+   "topics": []
+  },
+  "stars": 0,
+  "topics": [],
+  "type": "book"
+ },
  "knowing-is-not-using": {
   "asset_kinds": [],
   "description": "Knowing is not using: a System One decision model recalls facts but does not combine them into a decision. Method, package, complete data and results.",
@@ -965,7 +992,7 @@
    "has_pages": true,
    "homepage": "https://complexsystemsintelligence.github.io/modellalapu-donteshozas/",
    "html_url": "https://github.com/ComplexSystemsIntelligence/modellalapu-donteshozas",
-   "language": "HTML",
+   "language": "Jupyter Notebook",
    "name": "modellalapu-donteshozas",
    "pages_url": "https://complexsystemsintelligence.github.io/modellalapu-donteshozas/",
    "topics": [
@@ -1334,7 +1361,10 @@
    "university-of-pannonia",
    "v-model"
   ],
-  "type": "book"
+  "type": "book",
+  "zenodo": [
+   "24414135"
+  ]
  },
  "soft-sensors": {
   "asset_kinds": [],
@@ -1497,6 +1527,30 @@
   "zenodo": [
    "24851665"
   ]
+ },
+ "talking-cells": {
+  "asset_kinds": [],
+  "description": "Talking Cells: a spatial commons (Communicative Resource Lattice) and a qualification test for measuring restraint in language-model agent societies. Code, data and results.",
+  "full_name": "ComplexSystemsIntelligence/talking-cells",
+  "has_pages": true,
+  "html_url": "https://github.com/ComplexSystemsIntelligence/talking-cells",
+  "name": "talking-cells",
+  "pages_url": "https://complexsystemsintelligence.github.io/talking-cells/",
+  "repo": {
+   "archived": false,
+   "description": "Talking Cells: a spatial commons (Communicative Resource Lattice) and a qualification test for measuring restraint in language-model agent societies. Code, data and results.",
+   "full_name": "ComplexSystemsIntelligence/talking-cells",
+   "has_pages": true,
+   "homepage": "",
+   "html_url": "https://github.com/ComplexSystemsIntelligence/talking-cells",
+   "language": "Jupyter Notebook",
+   "name": "talking-cells",
+   "pages_url": "https://complexsystemsintelligence.github.io/talking-cells/",
+   "topics": []
+  },
+  "stars": 0,
+  "topics": [],
+  "type": "book"
  },
  "tcdtree": {
   "asset_kinds": [
