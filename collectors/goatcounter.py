@@ -100,6 +100,8 @@ def collect(ctx: Context) -> list[dict]:
             website = site_of(path, sites)
             item = website or map_path(path, names, cfg.get("path_map") or {}, portal)
             for s in h.get("stats") or []:
+                if s["day"] > ctx.iso():      # the API pads the range with the next day
+                    continue
                 val = s.get("daily")
                 if val is None:
                     val = sum(s.get("hourly") or [])
