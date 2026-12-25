@@ -5,17 +5,107 @@
   "published": "2026-12-22",
   "title": "fuzzymbc: Teach your controller what you already know"
  },
+ "04tBBWx9Ljc": {
+  "product": "modellalapu-donteshozas",
+  "public": true,
+  "published": "2026-12-24",
+  "title": "Who wins when a group decides? | Decision Models in 5 minutes"
+ },
  "0bLzKWi3bEg": {
   "product": "gkgnet",
   "public": true,
   "published": "2026-12-22",
   "title": "gkgnet: what 80 million news articles connect"
  },
+ "1zvmMUMq7hc": {
+  "product": "rendszermernokseg",
+  "public": true,
+  "published": "2026-12-25",
+  "title": "Why do we ignore a real alarm? Human factors in 5 minutes"
+ },
+ "2CXr5LByUP0": {
+  "product": "rendszermernokseg",
+  "public": true,
+  "published": "2026-12-25",
+  "title": "Why do good parts fail together? System integration in 5 minutes"
+ },
+ "2Oc44h68i7k": {
+  "product": "modellalapu-donteshozas",
+  "public": true,
+  "published": "2026-12-24",
+  "title": "What Is a Weight Worth? | Decision Models in 5 minutes"
+ },
+ "2X5RuOIGm7Y": {
+  "product": "rendszermernokseg",
+  "public": true,
+  "published": "2026-12-25",
+  "title": "How does the work really flow? BPMN in 5 minutes"
+ },
+ "2yeXnw1OZlc": {
+  "product": "modellalapu-donteshozas",
+  "public": true,
+  "published": "2026-12-24",
+  "title": "Why do problems keep coming back? System dynamics | Decision Models in 5 minutes"
+ },
+ "3FZw2V6po3o": {
+  "product": "rendszermernokseg",
+  "public": true,
+  "published": "2026-12-25",
+  "title": "Why did the torque drop? Operation and improvement in 5 minutes"
+ },
  "3XIWj10M3wc": {
   "product": "",
   "public": true,
   "published": "2026-12-21",
   "title": "Minek továbbtanulni, ha a ChatGPT mindent megold?"
+ },
+ "4MeCeYG2KVQ": {
+  "product": "modellalapu-donteshozas",
+  "public": true,
+  "published": "2026-12-24",
+  "title": "Are you asking the right question? | Decision Models in 5 minutes"
+ },
+ "53CWZ3VMGqI": {
+  "product": "rendszermernokseg",
+  "public": true,
+  "published": "2026-12-25",
+  "title": "Is your first idea the best one? Concept generation in 5 minutes"
+ },
+ "6UY4Cmag0FU": {
+  "product": "rendszermernokseg",
+  "public": true,
+  "published": "2026-12-25",
+  "title": "How did Hubble's flawed mirror pass its test? Verification in 5 minutes"
+ },
+ "7GY_bJD8oSM": {
+  "product": "modellalapu-donteshozas",
+  "public": true,
+  "published": "2026-12-24",
+  "title": "What will the others do? | Decision Models in 5 minutes"
+ },
+ "7p-C6Wb87pI": {
+  "product": "rendszermernokseg",
+  "public": true,
+  "published": "2026-12-25",
+  "title": "Who was left out? Stakeholder analysis in 5 minutes"
+ },
+ "8YJGjHRLrXk": {
+  "product": "modellalapu-donteshozas",
+  "public": true,
+  "published": "2026-12-24",
+  "title": "Can you trust AI with a decision? | Decision Models in 5 minutes"
+ },
+ "CZ1RTYBu2ts": {
+  "product": "rendszermernokseg",
+  "public": true,
+  "published": "2026-12-25",
+  "title": "Can one fault beat two safeguards? Risk and safety in 5 minutes"
+ },
+ "EE4k6zxpIMY": {
+  "product": "rendszermernokseg",
+  "public": true,
+  "published": "2026-12-25",
+  "title": "Why is a busy process so slow? Process analysis in 5 minutes"
  },
  "K4pdTnhZaqs": {
   "product": "spmviz",
@@ -29,17 +119,65 @@
   "published": "2026-12-22",
   "title": "Data reconciliation in Python: when meters disagree"
  },
+ "LCWM5kt3vIA": {
+  "product": "modellalapu-donteshozas",
+  "public": true,
+  "published": "2026-12-24",
+  "title": "How close is it to the best? TOPSIS explained | Decision Models in 5 minutes"
+ },
+ "Ly0UsYv9_fE": {
+  "product": "modellalapu-donteshozas",
+  "public": true,
+  "published": "2026-12-24",
+  "title": "Monte Carlo simulation: play out the future | Decision Models in 5 minutes"
+ },
  "MidnR1nQyiw": {
   "product": "hingekit",
   "public": true,
   "published": "2026-12-22",
   "title": "hingekit: curved processes from straight pieces in Python"
  },
+ "NBAWqsOaniM": {
+  "product": "rendszermernokseg",
+  "public": true,
+  "published": "2026-12-25",
+  "title": "Why do queues explode? Scheduling, inventory and queueing"
+ },
+ "NkxVOfPaSyU": {
+  "product": "modellalapu-donteshozas",
+  "public": true,
+  "published": "2026-12-24",
+  "title": "How to set priorities? | Decision Models in 5 minutes"
+ },
+ "PLSPtVnS0rY": {
+  "product": "modellalapu-donteshozas",
+  "public": true,
+  "published": "2026-12-24",
+  "title": "What state comes next? Markov chains and queues | Decision Models in 5 minutes"
+ },
+ "PyDqPTGtnPY": {
+  "product": "modellalapu-donteshozas",
+  "public": true,
+  "published": "2026-12-24",
+  "title": "What do strategy charts hide? | Decision Models in 5 minutes"
+ },
  "QWM6aKY8ve0": {
   "product": "hatvis",
   "public": true,
   "published": "2026-12-22",
   "title": "hatvis: Draw and analyse hypergraphs in Python"
+ },
+ "QmDg3mfdRfs": {
+  "product": "rendszermernokseg",
+  "public": true,
+  "published": "2026-12-25",
+  "title": "How fast is fast? Requirements you can check, in 5 minutes"
+ },
+ "RCZyFR0z4Sw": {
+  "product": "modellalapu-donteshozas",
+  "public": true,
+  "published": "2026-12-24",
+  "title": "How to share scarce resources | Decision Models in 5 minutes"
  },
  "S0Dr6BbjTq0": {
   "product": "pysoftsensor",
@@ -53,6 +191,12 @@
   "published": "2026-12-22",
   "title": "graphclust: Cluster and map your data with graphs in Python"
  },
+ "Wl3VZW1IyvI": {
+  "product": "rendszermernokseg",
+  "public": true,
+  "published": "2026-12-25",
+  "title": "Same recipe, burnt cake? Robust design in 5 minutes"
+ },
  "WqKpcbwVJ8o": {
   "product": "nocad",
   "public": true,
@@ -64,6 +208,60 @@
   "public": true,
   "published": "2026-12-22",
   "title": "Detecting overlapping groups in data: fuzzyclust in Python"
+ },
+ "XqnhUlpBKiY": {
+  "product": "modellalapu-donteshozas",
+  "public": true,
+  "published": "2026-12-24",
+  "title": "Cooperation and common resources | Decision Models in 5 minutes"
+ },
+ "YJBfe8mtKYg": {
+  "product": "modellalapu-donteshozas",
+  "public": true,
+  "published": "2026-12-24",
+  "title": "Good Forecast, Wrong Cause | Decision Models in 5 minutes"
+ },
+ "_8VmdUH0EDA": {
+  "product": "modellalapu-donteshozas",
+  "public": true,
+  "published": "2026-12-24",
+  "title": "Why think with models? | Decision Models in 5 minutes"
+ },
+ "ayRd0lMfZ28": {
+  "product": "modellalapu-donteshozas",
+  "public": true,
+  "published": "2026-12-24",
+  "title": "How do good teams decide? | Decision Models in 5 minutes"
+ },
+ "bafj7akIhL8": {
+  "product": "modellalapu-donteshozas",
+  "public": true,
+  "published": "2026-12-24",
+  "title": "Why do groups get results nobody wanted? | Decision Models in 5 minutes"
+ },
+ "c3qnEsbpQJY": {
+  "product": "modellalapu-donteshozas",
+  "public": true,
+  "published": "2026-12-24",
+  "title": "How to decide under deep uncertainty | Decision Models in 5 minutes"
+ },
+ "c5-p6TkifoI": {
+  "product": "rendszermernokseg",
+  "public": true,
+  "published": "2026-12-25",
+  "title": "Every test passed. Why does it fail? The V-model in 5 minutes"
+ },
+ "c9dRVoYXWQc": {
+  "product": "modellalapu-donteshozas",
+  "public": true,
+  "published": "2026-12-24",
+  "title": "What should you measure? | Decision Models in 5 minutes"
+ },
+ "cXDiV2u_Tlo": {
+  "product": "rendszermernokseg",
+  "public": true,
+  "published": "2026-12-25",
+  "title": "When is a wrong model useful? Models and MBSE in 5 minutes"
  },
  "cftyFJY9hl4": {
   "product": "cocross",
@@ -95,6 +293,30 @@
   "published": "2026-12-22",
   "title": "Finding hidden blocks in data: biclustering in Python with biclustkit"
  },
+ "j523aJHXI8k": {
+  "product": "modellalapu-donteshozas",
+  "public": true,
+  "published": "2026-12-24",
+  "title": "How do you find better options? | Decision Models in 5 minutes"
+ },
+ "jp0U1pC5qLs": {
+  "product": "rendszermernokseg",
+  "public": true,
+  "published": "2026-12-25",
+  "title": "Good parts, bad system? System architecture in 5 minutes"
+ },
+ "k9AGbOgobtA": {
+  "product": "rendszermernokseg",
+  "public": true,
+  "published": "2026-12-25",
+  "title": "Why did a Mars probe vanish? Systems Engineering in 3 minutes"
+ },
+ "kniKGDZ-OqM": {
+  "product": "modellalapu-donteshozas",
+  "public": true,
+  "published": "2026-12-24",
+  "title": "How Do You Know You Decided Well? | Decision Models in 5 minutes"
+ },
  "l3CluGBf5fc": {
   "product": "",
   "public": true,
@@ -107,11 +329,47 @@
   "published": "2026-12-22",
   "title": "visibgraph: Turn Time Series into Networks in Python"
  },
+ "m8mTzwOz-lk": {
+  "product": "modellalapu-donteshozas",
+  "public": true,
+  "published": "2026-12-24",
+  "title": "Why ideas take off: tipping points and diffusion | Decision Models in 5 minutes"
+ },
+ "m92ytwLO9pU": {
+  "product": "modellalapu-donteshozas",
+  "public": true,
+  "published": "2026-12-24",
+  "title": "Compare in pairs: from judgements to weights with AHP | Decision Models in 5 minutes"
+ },
  "n7lcfs7Hsfc": {
   "product": "mvtsa",
   "public": true,
   "published": "2026-12-22",
   "title": "Multivariate time series in Python: cut, compare, group (mvtsa)"
+ },
+ "okJ3KdSLRz8": {
+  "product": "rendszermernokseg",
+  "public": true,
+  "published": "2026-12-25",
+  "title": "How hot is crispy? QFD and the house of quality in 5 minutes"
+ },
+ "opFM_X0kFFI": {
+  "product": "rendszermernokseg",
+  "public": true,
+  "published": "2026-12-25",
+  "title": "Best machine, bad coffee? Systems thinking in 5 minutes"
+ },
+ "pJYnp9dHgPA": {
+  "product": "modellalapu-donteshozas",
+  "public": true,
+  "published": "2026-12-24",
+  "title": "Why different minds decide better | Decision Models"
+ },
+ "pnfpSvp86oQ": {
+  "product": "modellalapu-donteshozas",
+  "public": true,
+  "published": "2026-12-24",
+  "title": "Can you trust your judgement? | Decision Models in 5 minutes"
  },
  "poRMAlSP8DE": {
   "product": "eqdisco",
@@ -119,10 +377,52 @@
   "published": "2026-12-22",
   "title": "Can Python rediscover Kepler's law? Equations from data"
  },
+ "skzNcdE_lEo": {
+  "product": "rendszermernokseg",
+  "public": true,
+  "published": "2026-12-25",
+  "title": "Which concept should win? Systems Engineering in 5 minutes"
+ },
+ "toK-TdpKLvA": {
+  "product": "rendszermernokseg",
+  "public": true,
+  "published": "2026-12-25",
+  "title": "Which delay moves the deadline? Project planning in 5 minutes"
+ },
+ "tpHiQJn3Fkw": {
+  "product": "modellalapu-donteshozas",
+  "public": true,
+  "published": "2026-12-24",
+  "title": "Beyond the winner: conditional decisions | Decision Models"
+ },
+ "uxka55hn3dk": {
+  "product": "rendszermernokseg",
+  "public": true,
+  "published": "2026-12-25",
+  "title": "Why do you pull a push door? Validation in 5 minutes"
+ },
  "uxwBz4zQooc": {
   "product": "survml",
   "public": true,
   "published": "2026-12-22",
   "title": "Survival analysis meets machine learning in Python: survml"
+ },
+ "w1SpDLQxyGA": {
+  "product": "modellalapu-donteshozas",
+  "public": true,
+  "published": "2026-12-24",
+  "title": "When options can't be ranked: PROMETHEE and ELECTRE | Decision Models in 5 minutes"
+ },
+ "wAhcPXZ7NKo": {
+  "product": "rendszermernokseg",
+  "public": true,
+  "published": "2026-12-25",
+  "title": "What is the real problem? Systems Engineering in 5 minutes"
+ },
+ "ycgT0WQxfbY": {
+  "product": "modellalapu-donteshozas",
+  "public": true,
+  "published": "2026-12-24",
+  "title": "How to decide when you can't be sure | Decision Models in 5 minutes"
  }
 }
