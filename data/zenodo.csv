@@ -2449,12 +2449,12 @@ date,source,item,dim,metric,value
 2026-12-25,zenodo,who-gains-crossing-borders,24715109,views,29
 2026-12-25,zenodo,zenodo-17310641,17310641,downloads,16
 2026-12-25,zenodo,zenodo-17310641,17310641,unique_downloads,15
-2026-12-25,zenodo,zenodo-17310641,17310641,unique_views,22
+2026-12-25,zenodo,zenodo-17310641,17310641,unique_views,23
 2026-12-25,zenodo,zenodo-17310641,17310641,version_downloads,16
 2026-12-25,zenodo,zenodo-17310641,17310641,version_unique_downloads,15
-2026-12-25,zenodo,zenodo-17310641,17310641,version_unique_views,22
-2026-12-25,zenodo,zenodo-17310641,17310641,version_views,26
-2026-12-25,zenodo,zenodo-17310641,17310641,views,26
+2026-12-25,zenodo,zenodo-17310641,17310641,version_unique_views,23
+2026-12-25,zenodo,zenodo-17310641,17310641,version_views,28
+2026-12-25,zenodo,zenodo-17310641,17310641,views,28
 2026-12-25,zenodo,zenodo-18835866,18835866,downloads,0
 2026-12-25,zenodo,zenodo-18835866,18835866,unique_downloads,0
 2026-12-25,zenodo,zenodo-18835866,18835866,unique_views,53
