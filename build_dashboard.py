@@ -754,8 +754,9 @@ def site_page_name(path: str, prefix: str) -> str:
 
 def render_website(m: Model, s: dict, charts: dict, idx: int) -> str:
     v = sel(m.df, "goatcounter", "visits", item=s["label"])
-    if v.empty or m.end is None:
+    if m.end is None or not (v["value"] > 0).any():
         return empty_note()
+    v = v[v["date"] >= v.loc[v["value"] > 0, "date"].min()]    # zeros before the counter was installed
     v = v.assign(page=[site_page_name(p, s["prefix"]) for p in v["dim"]])
     lang = {"hu": "Hungarian", "en": "English"}
     v = v.assign(lang=[lang.get(p.strip("/").split("/")[0], "Other") for p in v["page"]])
