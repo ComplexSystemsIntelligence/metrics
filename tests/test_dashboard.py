@@ -82,3 +82,16 @@ def test_domain_normalisation():
     assert bd.domain_of("(direct)") == "direct / unknown"
     assert bd.link_category("https://github.com/x/y", "event_click") == "GitHub"
     assert bd.link_category("https://example.org/a.pdf", "event_click") == "PDF and files"
+
+
+def test_external_website_is_separate_from_books(tmp_path, sample_dir):
+    data, cfg = sample_dir
+    m = bd.Model(data, cfg)
+    site = "macroscope.abonyilab.com"
+    kp = {k["label"]: k for k in m.kpis()}
+    all_visits = bd.sel(m.df, "goatcounter", "visits")["value"].sum()
+    assert kp[f"{site} visits"]["total"] > 0
+    assert kp["Book readers"]["total"] + kp[f"{site} visits"]["total"] == all_visits
+    assert site not in {p["item"] for p in m.products()}
+    page = bd.build(data, tmp_path / "site", cfg, dt.date(2026, 12, 13)).read_text()
+    assert 'id="ts-website0"' in page and "https://macroscope.abonyilab.com/en/orszag/HU" in page

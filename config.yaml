@@ -54,6 +54,14 @@ goatcounter:
   # By default the first path segment is matched against repo names and
   # everything else is attributed to the portal repository.
   path_map: {}
+  # Websites outside GitHub Pages counted in the same GoatCounter account.
+  # Their pages are reported under `prefix`, and they get their own section on
+  # the dashboard instead of being added to the book reads.
+  sites:
+    - label: macroscope.abonyilab.com
+      prefix: /macroscope/
+      url: https://macroscope.abonyilab.com/
+      about: the interactive, bilingual map of what the world is talking about
 
 ga4:
   # Secret GOOGLE_SA_JSON; variable GA4_PROPERTY_ID overrides the value below.

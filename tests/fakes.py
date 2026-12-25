@@ -184,6 +184,8 @@ class FakeHTTP:
             self._maybe_fail("goatcounter")
             if path.endswith("/stats/hits"):
                 return transform(load("goatcounter_hits.json"), d, "daily")
+            if "/stats/hits/" in path:
+                return {"refs": [{"name": "facebook.com", "count": 3}, {"name": "", "count": 1}], "more": False}
             if path.endswith("/stats/toprefs"):
                 day = (params or {}).get("start", "")
                 data = load("goatcounter_toprefs.json")

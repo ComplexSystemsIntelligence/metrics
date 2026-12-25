@@ -35,7 +35,7 @@ SOURCE_LABELS = {
     "pypi": "PyPI via pypistats.org (downloads without mirrors)",
     "conda": "Anaconda.org (conda-forge downloads)",
     "zenodo": "Zenodo (record views and downloads)",
-    "goatcounter": "GoatCounter (book page visits)",
+    "goatcounter": "GoatCounter (visits to the online books and to macroscope.abonyilab.com)",
     "ga4": "Google Analytics 4 (abonyilab.com)",
     "search_console": "Google Search Console (abonyilab.com and the GitHub Pages portal)",
     "tracking": "Daily check of the GitHub Pages sites for the GoatCounter and GA4 snippets",
@@ -206,6 +206,7 @@ class Model:
         self.videos = load_json(data_dir / "youtube_videos.json", {})
         self.window = int((self.cfg.get("dashboard") or {}).get("window_days", 28))
         self.site = (self.cfg.get("ga4") or {}).get("site_label", "abonyilab.com")
+        self.websites = (self.cfg.get("goatcounter") or {}).get("sites") or []
         self.end = self.df["date"].max() if not self.df.empty else None
         self.sources_with_data = sorted(set(self.df["source"])) if not self.df.empty else []
 
@@ -217,8 +218,16 @@ class Model:
         return (self.catalog.get(item) or {}).get("type", "other")
 
     # series used in several places
+    def book_rows(self):
+        """GoatCounter visits without the separately reported websites."""
+        v = sel(self.df, "goatcounter", "visits")
+        return v[~v["item"].isin([s["label"] for s in self.websites])]
+
     def s_book(self):
-        return daily_series(sel(self.df, "goatcounter", "visits"))
+        return daily_series(self.book_rows())
+
+    def s_website(self, label: str):
+        return daily_series(sel(self.df, "goatcounter", "visits", item=label))
 
     def s_assets(self, item=None):
         return cumulative_series(sel(self.df, "github_public", ["downloads_book_pdf", "downloads_book_epub"], item=item))
@@ -269,6 +278,9 @@ class Model:
             ("GitHub repository views", "Page views of the repositories", self.s_ghviews(), "daily"),
             (f"{self.site} visitors", "Daily active users, summed", self.s_site(), "daily"),
         ]
+        for s in self.websites:
+            specs.append((f"{s['label']} visits", "Visits to all pages, repeat views counted once",
+                          self.s_website(s["label"]), "daily"))
         if self.has_videos:
             specs.append(("Video views", "Public videos on the YouTube channel", self.s_videos(), "cumulative"))
         out = []
@@ -295,6 +307,7 @@ class Model:
             items |= set(sel(df, src)["item"])
         items.discard("all")
         items.discard("")
+        items -= {s["label"] for s in self.websites}   # shown in their own section
         rows = []
         track = self.tracking()
         for it in sorted(items, key=str.lower):
@@ -530,7 +543,7 @@ def render_timeseries(m: Model, charts: dict) -> str:
                  + chart_div("ts-gh", multi_line(gh, "Views per day", m.label), charts,
                              "Daily page views of each repository on github.com, as reported by the GitHub traffic API.")
                  + "</div>")
-    book = per_item_daily(sel(df, "goatcounter", "visits"))
+    book = per_item_daily(m.book_rows())
     parts.append('<div class="card"><h3>Book reads per book</h3>'
                  + chart_div("ts-book", multi_line(book, "Visits per day", m.label), charts,
                              "Daily visits to the pages of each online book, attributed by the first part of the page address.")
@@ -548,6 +561,8 @@ def render_referrers(m: Model, charts: dict) -> str:
     df = m.df
     agg: dict[str, dict[str, float]] = {}
     labels = {"gh": "GitHub repositories", "ga": m.site, "gc": "Online books"}
+    site_keys = {s["label"]: f"site{i}" for i, s in enumerate(m.websites)}
+    labels.update({k: name for name, k in site_keys.items()})
 
     gh = sel(df, "github_traffic", "referrer_14d_views")
     if not gh.empty:
@@ -562,12 +577,20 @@ def render_referrers(m: Model, charts: dict) -> str:
             agg.setdefault(domain_of(name), {}).setdefault("ga", 0)
             agg[domain_of(name)]["ga"] += v
         gc = sel(df, "goatcounter", "referrer_visits")
-        for name, v in gc[gc["date"] > start].groupby("dim")["value"].sum().items():
-            agg.setdefault(domain_of(name), {}).setdefault("gc", 0)
-            agg[domain_of(name)]["gc"] += v
+        gc = gc[gc["date"] > start]
+        for (item, name), v in gc.groupby(["item", "dim"])["value"].sum().items():
+            d = agg.setdefault(domain_of(name), {})
+            if item in site_keys:       # part of "all", so take it out of the books
+                d[site_keys[item]] = d.get(site_keys[item], 0) + v
+                d["gc"] = d.get("gc", 0) - v
+            else:
+                d["gc"] = d.get("gc", 0) + v
+        for d in agg.values():
+            if "gc" in d:
+                d["gc"] = max(d["gc"], 0)
     if not agg:
         return empty_note()
-    present = [k for k in ("gh", "ga", "gc") if any(k in v for v in agg.values())]
+    present = [k for k in labels if any(k in v for v in agg.values())]
     top = sorted(agg, key=lambda d: -sum(agg[d].values()))[:12]
     spec = stacked_hbar(top, {labels[k]: [agg[d].get(k, 0) for d in top] for k in present})
     rows = "".join(
@@ -577,7 +600,7 @@ def render_referrers(m: Model, charts: dict) -> str:
     table = (f'<div class="table-wrap"><table><thead><tr><th>Referring site</th>{head}<th class="num">Total</th>'
              f'</tr></thead><tbody>{rows}</tbody></table></div>')
     cap = (f"Referring sites grouped by domain. GitHub reports totals for the last 14 days; {esc(m.site)} sessions and "
-           f"book visits cover the last {m.window} days. Visits without a referrer appear as direct or unknown.")
+           f"the visits counted by GoatCounter cover the last {m.window} days. Visits without a referrer appear as direct or unknown.")
     return chart_div("ref-chart", spec, charts, cap) + table
 
 
@@ -723,6 +746,40 @@ def render_videos(m: Model, charts: dict) -> str:
     return "".join(parts)
 
 
+def site_page_name(path: str, prefix: str) -> str:
+    """Readable page address on the website itself: /macroscope/hu/orszag/HU -> /hu/orszag/HU"""
+    p = "/" + prefix.strip("/")
+    return (path[len(p):] if path == p or path.startswith(p + "/") else path) or "/"
+
+
+def render_website(m: Model, s: dict, charts: dict, idx: int) -> str:
+    v = sel(m.df, "goatcounter", "visits", item=s["label"])
+    if v.empty or m.end is None:
+        return empty_note()
+    v = v.assign(page=[site_page_name(p, s["prefix"]) for p in v["dim"]])
+    lang = {"hu": "Hungarian", "en": "English"}
+    v = v.assign(lang=[lang.get(p.strip("/").split("/")[0], "Other") for p in v["page"]])
+    series = {k: daily_series(g) for k, g in v.groupby("lang")}
+    spec = single_series_chart(series, "Visits per day")
+    for trace in spec["data"]:
+        trace["mode"] = "lines+markers"     # a first single day would be invisible as a line
+    out = ['<div class="card"><h3>Visits per day</h3>'
+           + chart_div(f"ts-website{idx}", spec, charts,
+                       f"Daily visits to {esc(s['label'])} by page language. Counting began on "
+                       f"{v['date'].min().strftime('%Y-%m-%d')}.") + "</div>"]
+    recent = v[v["date"] > m.end - pd.Timedelta(days=m.window)]
+    top = recent.groupby("page")["value"].sum()
+    top = top[top > 0].sort_values(ascending=False).head(15)
+    base = s["url"].rstrip("/")
+    rows = "".join(f'<tr><td class="path"><a href="{esc(base + p)}">{esc(p)}</a></td>'
+                   f'<td class="num">{fmt_int(n)}</td></tr>' for p, n in top.items())
+    table = (f'<div class="table-wrap"><table><thead><tr><th>Page</th><th class="num">Visits</th></tr></thead>'
+             f'<tbody>{rows}</tbody></table></div>' if rows else empty_note())
+    out.append(f'<div class="card"><h3>Top pages</h3>{table}<p class="caption">Last {m.window} days. Shared links '
+               'open a country or topic page of their own.</p></div>')
+    return f'<div class="grid2">{"".join(out)}</div>'
+
+
 def render_funnel(m: Model, charts: dict) -> str:
     df = m.df
     if m.end is None:
@@ -735,7 +792,7 @@ def render_funnel(m: Model, charts: dict) -> str:
                        if link_category(u, e) in ("GitHub", "Zenodo", "PDF and files")))
     gh = sel(df, "github_traffic", "views")
     gh_views = float(gh[gh["date"] > start]["value"].sum())
-    bk = sel(df, "goatcounter", "visits")
+    bk = m.book_rows()
     book = float(bk[bk["date"] > start]["value"].sum())
     pip = sel(df, "pypi", "downloads")
     downloads = float(pip[pip["date"] > start]["value"].sum())
@@ -873,6 +930,12 @@ def render(data_dir: Path, cfg: dict, build_date: dt.date | None = None) -> str:
     ]
     nav_items = [("overview", "At a glance"), ("products", "Products"), ("trends", "Trends"),
                  ("referrers", "Referrers"), ("website", m.site), ("funnel", "Website to downloads")]
+    for i, s in enumerate(m.websites):
+        about = f", {esc(s['about'])}" if s.get("about") else ""
+        body.insert(-1, section(f"website{i}", s["label"],
+                                f'Visits to <a href="{esc(s["url"])}">{esc(s["label"])}</a>{about}.',
+                                render_website(m, s, charts, i)))
+        nav_items.insert(-1, (f"website{i}", s["label"]))
     if m.has_videos:
         body.insert(3, section("videos", "Videos", "How the videos on the AbonyiLab YouTube channel are watched, and how "
                                "the package videos relate to installs.", render_videos(m, charts)))

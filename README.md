@@ -120,6 +120,7 @@ their `linkUrl`.
 * `conda.extra` – extra conda-forge names (`conda_name: repo`).
 * `zenodo.query`, `zenodo.extra_queries` – Zenodo search queries.
 * `goatcounter.path_map` – map unusual path prefixes to repositories.
+* `goatcounter.sites` – websites outside GitHub Pages that report to the same GoatCounter account under a path prefix (for example `macroscope.abonyilab.com` under `/macroscope/`); each gets its own dashboard section and is left out of the book reads.
 * `youtube.handle`, `youtube.video_map` – channel, and manual video-to-repository mapping.
 * `ga4`, `search_console` – property id, site URL and the number of days re-read each run.
 

@@ -297,3 +297,17 @@ def test_tracking_redirect():
     from collectors.tracking import is_redirect
     assert is_redirect('<html><head><meta http-equiv="refresh" content="0; url=/x/"></head></html>')
     assert not is_redirect("<html><head><script src='//gc.zgo.at/count.js'></script></head></html>")
+
+
+def test_goatcounter_external_site(tmp_path, cfg):
+    run(tmp_path, cfg, only=["github_public", "goatcounter"])
+    rows = csv_rows(tmp_path, "goatcounter")
+    site = "macroscope.abonyilab.com"
+    assert {r["dim"] for r in rows if r["item"] == site and r["metric"] == "visits"} == {
+        "/macroscope/hu", "/macroscope/en/orszag/HU"}
+    refs = {(r["date"], r["dim"]): int(r["value"]) for r in rows
+            if r["item"] == site and r["metric"] == "referrer_visits"}
+    assert refs[("2026-12-12", "facebook.com")] == 6 and refs[("2026-12-12", "(direct)")] == 2
+    sites = cfg["goatcounter"]["sites"]
+    assert goatcounter.site_of("/macroscope", sites) == site
+    assert goatcounter.site_of("/macroscopes/x", sites) is None
