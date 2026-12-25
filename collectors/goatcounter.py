@@ -47,6 +47,19 @@ def map_path(path: str, repo_names: list[str], path_map: dict, portal: str) -> s
     return portal
 
 
+def get_hits(ctx: Context, url: str, params: dict, headers: dict) -> dict:
+    """GoatCounter now and then answers a valid request with 404; ask again before giving up."""
+    for attempt in range(4):
+        try:
+            return ctx.http.get_json(url, params=params, headers=headers) or {}
+        except Exception as exc:  # noqa: BLE001
+            if "404" not in str(exc) or attempt == 3:
+                raise
+            log.info("goatcounter: 404, asking again")
+            ctx.sleep(5 * (attempt + 1))
+    return {}
+
+
 def collect(ctx: Context) -> list[dict]:
     site, token = ctx.secret("GOATCOUNTER_SITE"), ctx.secret("GOATCOUNTER_TOKEN")
     if not site or not token:
@@ -62,21 +75,15 @@ def collect(ctx: Context) -> list[dict]:
     sites = cfg.get("sites") or []
     site_days: dict[tuple, dict[int, int]] = {}      # (site, day) -> {path_id: visits}
 
-    exclude: list[int] = []
+    seen: list[int] = []
     for _ in range(50):  # pagination via exclude_paths
         params = {"start": start, "end": end, "limit": 100, "daily": "true"}
-        if exclude:
-            params["exclude_paths"] = exclude
-        try:
-            data = ctx.http.get_json(f"{api}/stats/hits", params=params, headers=headers) or {}
-        except Exception as exc:  # noqa: BLE001
-            # GoatCounter answers 404 while a site has not recorded any pageview yet.
-            if "404" in str(exc):
-                log.info("goatcounter: no pageviews recorded yet")
-                data = {}
-            else:
-                raise
-        hits = data.get("hits") or []
+        if seen:
+            # One comma-separated value: a repeated parameter is only honoured
+            # once, so every page would return the same paths again.
+            params["exclude_paths"] = ",".join(map(str, seen))
+        data = get_hits(ctx, f"{api}/stats/hits", params, headers)
+        hits = [h for h in data.get("hits") or [] if h.get("path_id") not in seen]
         for h in hits:
             if h.get("event"):
                 continue
@@ -91,7 +98,7 @@ def collect(ctx: Context) -> list[dict]:
                 if website and val and h.get("path_id") is not None:
                     site_days.setdefault((website, s["day"]), {})[h["path_id"]] = val
             if h.get("path_id") is not None:
-                exclude.append(h["path_id"])
+                seen.append(h["path_id"])
         if not data.get("more") or not hits:
             break
         ctx.sleep(0.3)

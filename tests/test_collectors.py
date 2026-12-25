@@ -311,3 +311,24 @@ def test_goatcounter_external_site(tmp_path, cfg):
     sites = cfg["goatcounter"]["sites"]
     assert goatcounter.site_of("/macroscope", sites) == site
     assert goatcounter.site_of("/macroscopes/x", sites) is None
+
+
+def test_goatcounter_pagination_and_transient_404(tmp_path, cfg):
+    class Paged(FakeHTTP):
+        failed = False
+
+        def get_json(self, url, params=None, headers=None, allow_404=False):
+            if url.endswith("/stats/hits"):
+                if not self.failed:
+                    self.failed = True
+                    raise RuntimeError("404 Client Error: Not Found")
+                skip = {int(i) for i in str((params or {}).get("exclude_paths", "")).split(",") if i}
+                left = [i for i in range(1, 251) if i not in skip]
+                return {"more": len(left) > 100, "hits": [
+                    {"path_id": i, "path": f"/p{i}", "stats": [{"day": "2026-12-13", "daily": 1}]} for i in left[:100]]}
+            return super().get_json(url, params=params, headers=headers, allow_404=allow_404)
+
+    status = run(tmp_path, cfg, http=Paged(), only=["github_public", "goatcounter"])
+    assert status["goatcounter"]["status"] == "ok"
+    rows = csv_rows(tmp_path, "goatcounter")
+    assert len({r["dim"] for r in rows if r["metric"] == "visits"}) == 250

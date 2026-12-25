@@ -49,7 +49,7 @@ zenodo:
 
 goatcounter:
   # Secrets: GOATCOUNTER_SITE (e.g. "abonyilab"), GOATCOUNTER_TOKEN.
-  days: 3
+  days: 14
   # Optional explicit path prefix mapping, e.g. "/old-book-name/": new-repo.
   # By default the first path segment is matched against repo names and
   # everything else is attributed to the portal repository.

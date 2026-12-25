@@ -19,7 +19,7 @@ are skipped), so a new package or book appears on the dashboard by itself.
 | `pypi` | nothing | Daily downloads without mirrors from pypistats.org for every repository that exists on PyPI **and whose PyPI metadata points back to the group** (repository/docs URL or author e-mail; see `pypi.owner_markers`), so same-named projects of other people are not counted. Names not yet on PyPI are re-checked daily. The first run back-fills about 180 days |
 | `conda` | nothing | Lifetime conda-forge download total per package, as a daily snapshot |
 | `zenodo` | nothing | Views, unique views, downloads and unique downloads (this version and all versions) of every Zenodo record matching the search query, mapped to repositories |
-| `goatcounter` | secrets `GOATCOUNTER_SITE`, `GOATCOUNTER_TOKEN` | Daily visits per book page (last 3 days re-read every run) and daily referrers |
+| `goatcounter` | secrets `GOATCOUNTER_SITE`, `GOATCOUNTER_TOKEN` | Daily visits per book page (the last days are re-read every run) and daily referrers |
 | `ga4` | secret `GOOGLE_SA_JSON`, variable `GA4_PROPERTY_ID` | abonyilab.com: daily users, page views and sessions; views per page; sessions per source; users per country; outbound clicks and file downloads per link |
 | `search_console` | secret `GOOGLE_SA_JSON`, variable `GSC_SITE_URL` | abonyilab.com and every property in `search_console.sites` (by default the GitHub Pages portal): daily Google clicks, impressions and average position, per search query and per page. A property the service account cannot read is skipped |
 | `tracking` | nothing | Daily check of the start page of every GitHub Pages site for the GoatCounter and GA4 snippets; the dashboard flags sites whose visits are not measured yet |
