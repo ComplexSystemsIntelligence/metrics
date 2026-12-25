@@ -47,6 +47,15 @@ def map_path(path: str, repo_names: list[str], path_map: dict, portal: str) -> s
     return portal
 
 
+def day_start(day) -> str:
+    return f"{day}T00:00:00Z"
+
+
+def day_end(day) -> str:
+    """A bare date means midnight at its start, which would leave the day itself out."""
+    return f"{day}T23:59:59Z"
+
+
 def get_hits(ctx: Context, url: str, params: dict, headers: dict) -> dict:
     """GoatCounter now and then answers a valid request with 404; ask again before giving up."""
     for attempt in range(4):
@@ -70,7 +79,7 @@ def collect(ctx: Context) -> list[dict]:
     headers = {"Authorization": f"Bearer {token}", "Content-Type": "application/json"}
     names = ctx.repo_names()
     portal = next((n for n in names if n.lower().endswith(".github.io")), "portal")
-    start, end = ctx.iso(days - 1), ctx.iso()
+    start, end = day_start(ctx.iso(days - 1)), day_end(ctx.iso())
     rows: list[dict] = []
     sites = cfg.get("sites") or []
     site_days: dict[tuple, dict[int, int]] = {}      # (site, day) -> {path_id: visits}
@@ -107,7 +116,7 @@ def collect(ctx: Context) -> list[dict]:
         day = ctx.today - dt.timedelta(days=i)
         try:
             refs = ctx.http.get_json(f"{api}/stats/toprefs", headers=headers,
-                                     params={"start": day.isoformat(), "end": day.isoformat(), "limit": 100}) or {}
+                                     params={"start": day_start(day), "end": day_end(day), "limit": 100}) or {}
         except Exception as exc:  # noqa: BLE001
             log.warning("goatcounter toprefs %s: %s", day, exc)
             continue
@@ -121,7 +130,7 @@ def collect(ctx: Context) -> list[dict]:
         for path_id, count in visits.items():
             try:
                 data = ctx.http.get_json(f"{api}/stats/hits/{path_id}", headers=headers,
-                                         params={"start": day, "end": day, "limit": 100}) or {}
+                                         params={"start": day_start(day), "end": day_end(day), "limit": 100}) or {}
             except Exception as exc:  # noqa: BLE001
                 log.warning("goatcounter referrers %s %s: %s", website, day, exc)
                 continue
