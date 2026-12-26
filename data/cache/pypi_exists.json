@@ -1,11 +1,11 @@
 {
  "adatbanyaszat": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "exists": false,
   "owned": false
  },
  "ai-material-constraints": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "exists": false,
   "owned": false
  },
@@ -20,7 +20,7 @@
   "owned": true
  },
  "biztonsagkritikus-rendszerek": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "exists": false,
   "owned": false
  },
@@ -30,12 +30,12 @@
   "owned": true
  },
  "complexsystemsintelligence": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "exists": false,
   "owned": false
  },
  "context-response-distributions": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "exists": false,
   "owned": false
  },
@@ -60,7 +60,7 @@
   "owned": true
  },
  "erasmus-network": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "exists": false,
   "owned": false
  },
@@ -95,27 +95,27 @@
   "owned": true
  },
  "in-context-reconciliation": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "exists": false,
   "owned": false
  },
  "knowing-is-not-using": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "exists": false,
   "owned": false
  },
  "llm-ontology-feedback": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "exists": false,
   "owned": false
  },
  "mi-kommunikacio": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "exists": false,
   "owned": false
  },
  "modellalapu-donteshozas": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "exists": false,
   "owned": false
  },
@@ -130,17 +130,17 @@
   "owned": true
  },
  "oejts-embedding-axes": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "exists": false,
   "owned": false
  },
  "periodic-precedence-networks": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "exists": false,
   "owned": false
  },
  "pm2sim": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "exists": false,
   "owned": false
  },
@@ -150,17 +150,17 @@
   "owned": true
  },
  "rendezvenynaptar": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "exists": false,
   "owned": false
  },
  "rendszermernokseg": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "exists": false,
   "owned": false
  },
  "soft-sensors": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "exists": false,
   "owned": false
  },
@@ -180,7 +180,7 @@
   "owned": true
  },
  "talking-cells": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "exists": false,
   "owned": false
  },
@@ -190,12 +190,12 @@
   "owned": true
  },
  "training-plan-mpc": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "exists": false,
   "owned": false
  },
  "triz-embedding-axes": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "exists": false,
   "owned": false
  },
@@ -210,7 +210,7 @@
   "owned": true
  },
  "who-gains-crossing-borders": {
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "exists": false,
   "owned": false
  }
