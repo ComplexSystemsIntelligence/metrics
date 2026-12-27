@@ -62,6 +62,11 @@ goatcounter:
       prefix: /macroscope/
       url: https://macroscope.abonyilab.com/
       about: the interactive, bilingual map of what the world is talking about
+    - label: balatonecho.abonyilab.com
+      prefix: /balatonecho/
+      url: https://balatonecho.abonyilab.com/
+      about: the public portal on the state of Lake Balaton and the life around it
+      total_only: true      # one total for the whole website, no figures per page
 
 ga4:
   # Secret GOOGLE_SA_JSON; variable GA4_PROPERTY_ID overrides the value below.
