@@ -95,3 +95,18 @@ def test_external_website_is_separate_from_books(tmp_path, sample_dir):
     assert site not in {p["item"] for p in m.products()}
     page = bd.build(data, tmp_path / "site", cfg, dt.date(2026, 12, 13)).read_text()
     assert 'id="ts-website0"' in page and "https://macroscope.abonyilab.com/en/orszag/HU" in page
+
+
+def test_total_only_website_has_no_page_figures(tmp_path, sample_dir):
+    data, cfg = sample_dir
+    site = "balatonecho.abonyilab.com"
+    conf = next(s for s in cfg["goatcounter"]["sites"] if s["label"] == site)
+    assert conf["total_only"] is True
+    with (data / "goatcounter.csv").open("a", encoding="utf-8") as f:
+        for day, n in (("2026-12-11", 0), ("2026-12-12", 7), ("2026-12-13", 5)):
+            f.write(f"{day},goatcounter,{site},/balatonecho,visits,{n}\n")
+    m = bd.Model(data, cfg)
+    html = bd.render_website(m, conf, {}, 1)
+    assert 'id="ts-website1"' in html and "12 in the last" in html and "Counting began on 2026-12-12" in html
+    assert "Top pages" not in html and "/balatonecho" not in html
+    assert site not in {p["item"] for p in m.products()}

@@ -35,7 +35,7 @@ SOURCE_LABELS = {
     "pypi": "PyPI via pypistats.org (downloads without mirrors)",
     "conda": "Anaconda.org (conda-forge downloads)",
     "zenodo": "Zenodo (record views and downloads)",
-    "goatcounter": "GoatCounter (visits to the online books and to macroscope.abonyilab.com)",
+    "goatcounter": "GoatCounter (visits to the online books, macroscope.abonyilab.com and balatonecho.abonyilab.com)",
     "ga4": "Google Analytics 4 (abonyilab.com)",
     "search_console": "Google Search Console (abonyilab.com and the GitHub Pages portal)",
     "tracking": "Daily check of the GitHub Pages sites for the GoatCounter and GA4 snippets",
@@ -757,6 +757,15 @@ def render_website(m: Model, s: dict, charts: dict, idx: int) -> str:
     if m.end is None or not (v["value"] > 0).any():
         return empty_note()
     v = v[v["date"] >= v.loc[v["value"] > 0, "date"].min()]    # zeros before the counter was installed
+    if s.get("total_only"):     # the website sends one shared path, so there is nothing to break down
+        spec = single_series_chart({"Visits": daily_series(v)}, "Visits per day")
+        for trace in spec["data"]:
+            trace["mode"] = "lines+markers"
+        n = v.loc[v["date"] > m.end - pd.Timedelta(days=m.window), "value"].sum()
+        return ('<div class="card"><h3>Visits per day</h3>'
+                + chart_div(f"ts-website{idx}", spec, charts,
+                            f"Daily visits to {esc(s['label'])}, all pages together; {fmt_int(n)} in the last {m.window} days. "
+                            f"Counting began on {v['date'].min().strftime('%Y-%m-%d')}.") + "</div>")
     v = v.assign(page=[site_page_name(p, s["prefix"]) for p in v["dim"]])
     lang = {"hu": "Hungarian", "en": "English"}
     v = v.assign(lang=[lang.get(p.strip("/").split("/")[0], "Other") for p in v["page"]])
