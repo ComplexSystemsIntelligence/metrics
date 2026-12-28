@@ -201,6 +201,13 @@ def test_total_network_failure_exits_zero(tmp_path, cfg, monkeypatch):
     assert status["github_public"]["status"] in ("ok", "error")
 
 
+def test_goatcounter_days_follow_the_account_time_zone():
+    assert goatcounter.day_start("2026-12-28", "Europe/Budapest") == "2026-12-27T23:00:00Z"
+    assert goatcounter.day_end("2026-12-28", "Europe/Budapest") == "2026-12-28T22:59:59Z"
+    assert goatcounter.day_start("2026-07-01", "Europe/Budapest") == "2026-06-30T22:00:00Z"     # summer time
+    assert goatcounter.day_start("2026-12-28") == "2026-12-28T00:00:00Z"
+
+
 def test_partial_run_keeps_catalog_and_other_sources(tmp_path, cfg):
     run(tmp_path, cfg)
     catalog, pypi = (tmp_path / "catalog.json").read_text(), (tmp_path / "pypi.csv").read_text()
