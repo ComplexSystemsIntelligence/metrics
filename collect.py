@@ -3,6 +3,10 @@
 tidy rows into data/<source>.csv, write data/catalog.json and
 data/last_run.json. A failing or unconfigured source only logs a warning;
 the process always exits 0.
+
+With ``--auto`` (the scheduled runs) everything is collected once a day and
+only the visit counts in between, so the dashboard follows new visitors
+within hours instead of a day.
 """
 from __future__ import annotations
 
@@ -21,6 +25,21 @@ from collectors import ALL, github_public
 from collectors.common import HTTP, Context, SourceSkipped, log
 
 ROOT = Path(__file__).resolve().parent
+FREQUENT = ["goatcounter"]      # sources refreshed by every scheduled run
+FULL_FROM_HOUR = 3              # UTC; the daily full collection is due from this hour on
+
+
+def sources_due(last_run: dict, now: dt.datetime) -> list[str] | None:
+    """None if today's full collection is still missing, otherwise the frequently refreshed sources.
+
+    The decision rests on the last full run and not on the clock alone, because
+    GitHub often starts scheduled runs hours late or drops them.
+    """
+    last = str((last_run.get("_run") or {}).get("date") or "")
+    if not last:
+        return None
+    due = now.date() if now.hour >= FULL_FROM_HOUR else now.date() - dt.timedelta(days=1)
+    return None if last < due.isoformat() else list(FREQUENT)
 
 
 def load_config(path: Path) -> dict:
@@ -123,6 +142,12 @@ def run(data_dir: Path, cfg: dict, today: dt.date | None = None, http=None, env=
         if name in labels:
             prod["label"] = labels[name]
         catalog[name] = prod
+    last_run = load_json(data_dir / "last_run.json", {})
+    if only and previous and last_run:
+        # A partial run has not asked every source: keep the full catalog and the status of the others.
+        ran = {**(last_run.get("_run") or {}), "partial": status["_run"]["started"]}
+        write_json(data_dir / "last_run.json", {**last_run, **status, "_run": ran})
+        return status
     write_json(data_dir / "catalog.json", catalog)
     write_json(data_dir / "last_run.json", status)
     return status
@@ -133,12 +158,18 @@ def main(argv=None) -> int:
     ap.add_argument("--config", default=str(ROOT / "config.yaml"))
     ap.add_argument("--data-dir", default=str(ROOT / "data"))
     ap.add_argument("--only", nargs="*", help="run only these sources")
+    ap.add_argument("--auto", action="store_true",
+                    help="everything if today's full collection is missing, otherwise only the visit counts")
     ap.add_argument("-v", "--verbose", action="store_true")
     args = ap.parse_args(argv)
     logging.basicConfig(level=logging.DEBUG if args.verbose else logging.INFO,
                         format="%(levelname)s %(message)s", stream=sys.stdout)
+    only = args.only
+    if args.auto and not only:
+        only = sources_due(load_json(Path(args.data_dir) / "last_run.json", {}), dt.datetime.now(dt.timezone.utc))
+        log.info("scheduled run: %s", ", ".join(only) if only else "all sources")
     try:
-        run(Path(args.data_dir), load_config(Path(args.config)), only=args.only)
+        run(Path(args.data_dir), load_config(Path(args.config)), only=only)
     except Exception as exc:  # noqa: BLE001 - never fail the workflow
         log.warning("collection run aborted: %s", exc)
     return 0

@@ -26,6 +26,8 @@ def test_renders_with_empty_data(tmp_path, cfg):
     assert "cdn.jsdelivr.net" in page and "Raleway" in page
     assert '"chart-data">{}' in page
     assert (tmp_path / "site" / ".nojekyll").exists()
+    assert "Updated 2026-12-13 " in page
+    assert re.search(r"Updated \d{4}-\d\d-\d\d, \d\d:\d\d \(Budapest time\)", bd.render(tmp_path / "data", cfg))
 
 
 def test_renders_with_sample_data(tmp_path, sample_dir):

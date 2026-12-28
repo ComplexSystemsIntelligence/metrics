@@ -1,10 +1,14 @@
 # Readership and download monitor
 
 A small, self-maintaining monitor for the books, Python packages and website of
-the Complex Systems Intelligence group. A GitHub Actions workflow runs once a
-day, collects download and readership figures from nine sources, checks that every GitHub Pages site is actually measured, stores them
-as tidy CSV files in `data/`, and renders a static dashboard into `docs/`,
-which GitHub Pages serves.
+the Complex Systems Intelligence group. A GitHub Actions workflow runs every
+two hours. Once a day it collects download and readership figures from nine
+sources and checks that every GitHub Pages site is actually measured; in
+between it refreshes only the visit counts from GoatCounter
+(`collect.py --auto`). The figures are stored as tidy CSV files in `data/` and
+rendered into a static dashboard in `docs/`, which GitHub Pages serves. GitHub
+may start scheduled runs late; the first run after a missed daily collection
+makes up for it.
 
 Nothing is hard-coded per product: every run lists the public repositories of
 the `ComplexSystemsIntelligence` account (forks and this `metrics` repository
@@ -47,7 +51,7 @@ small, readable diffs. Additional files:
 * `data/zenodo_records.json` – title, DOI and concept DOI of each Zenodo record.
 * `data/youtube_videos.json` – title, publication date and presented product of each video.
 * `data/cache/` – small caches (for example which repositories exist on PyPI).
-* `data/last_run.json` – per-source status of the last run, for maintenance only; it is not shown on the dashboard.
+* `data/last_run.json` – per-source status; `_run.date` is the day of the last full collection, `_run.partial` the time of the last visits-only refresh. For maintenance only, not shown on the dashboard.
 
 ## Setup
 

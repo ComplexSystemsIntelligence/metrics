@@ -2,7 +2,8 @@ name: Collect metrics
 
 on:
   schedule:
-    - cron: '17 3 * * *'
+    # Every two hours; collect.py --auto collects everything once a day and only the visit counts in between.
+    - cron: '17 */2 * * *'
   workflow_dispatch:
 
 permissions:
@@ -40,7 +41,8 @@ jobs:
           GOOGLE_SA_JSON: ${{ secrets.GOOGLE_SA_JSON }}
           GA4_PROPERTY_ID: ${{ vars.GA4_PROPERTY_ID }}
           GSC_SITE_URL: ${{ vars.GSC_SITE_URL }}
-        run: python collect.py
+        # A manual start always collects everything.
+        run: python collect.py ${{ github.event_name == 'schedule' && '--auto' || '' }}
 
       - name: Build dashboard
         run: python build_dashboard.py
@@ -54,5 +56,5 @@ jobs:
             echo "No changes to commit."
             exit 0
           fi
-          git commit -m "data: daily update $(date -u +%Y-%m-%d)"
+          git commit -m "data: update $(date -u +'%Y-%m-%d %H:%M') UTC"
           git push origin "HEAD:${GITHUB_REF_NAME}"

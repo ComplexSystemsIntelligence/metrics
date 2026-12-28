@@ -1,7 +1,8 @@
 # Beállítás röviden
 
-A rendszer naponta egyszer fut a GitHubon, összegyűjti a letöltéseket és
-olvasottságot, és frissíti a műszerfalat:
+A rendszer kétóránként fut a GitHubon: naponta egyszer minden forrást
+lekérdez, közben csak a látogatásszámokat frissíti (a GitHub az ütemezett
+futásokat késleltetheti). A műszerfal:
 `https://complexsystemsintelligence.github.io/metrics/`.
 Titkos kulcs nélkül is működik a GitHub-csillag, a kiadási letöltés, a PyPI,
 a conda és a Zenodo. A többi forrás egy-egy kulccsal kapcsolható be.

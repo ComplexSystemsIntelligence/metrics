@@ -201,6 +201,30 @@ def test_total_network_failure_exits_zero(tmp_path, cfg, monkeypatch):
     assert status["github_public"]["status"] in ("ok", "error")
 
 
+def test_partial_run_keeps_catalog_and_other_sources(tmp_path, cfg):
+    run(tmp_path, cfg)
+    catalog, pypi = (tmp_path / "catalog.json").read_text(), (tmp_path / "pypi.csv").read_text()
+    full = json.loads((tmp_path / "last_run.json").read_text())
+    status = run(tmp_path, cfg, only=["goatcounter"])
+    assert status["goatcounter"]["status"] == "ok" and "pypi" not in status
+    assert (tmp_path / "catalog.json").read_text() == catalog and (tmp_path / "pypi.csv").read_text() == pypi
+    last = json.loads((tmp_path / "last_run.json").read_text())
+    assert last["pypi"] == full["pypi"] and last["_run"]["date"] == full["_run"]["date"] and last["_run"]["partial"]
+
+
+@pytest.mark.parametrize("last, now, full", [
+    (None, "2026-12-28T09:17", True),                # never collected
+    ("2026-12-27", "2026-12-28T01:17", False),       # before the daily collection is due
+    ("2026-12-27", "2026-12-28T03:17", True),
+    ("2026-12-27", "2026-12-28T10:40", True),        # GitHub started the morning runs late
+    ("2026-12-28", "2026-12-28T11:17", False),
+    ("2026-12-26", "2026-12-28T01:17", True),        # a whole day was missed
+])
+def test_sources_due(last, now, full):
+    due = collect.sources_due({"_run": {"date": last}} if last else {}, dt.datetime.fromisoformat(now))
+    assert due == (None if full else ["goatcounter"])
+
+
 class _Resp:
     def __init__(self, code, payload=None, headers=None):
         self.status_code = code

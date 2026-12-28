@@ -14,6 +14,7 @@ import json
 import re
 from pathlib import Path
 from urllib.parse import urlparse
+from zoneinfo import ZoneInfo
 
 import pandas as pd
 import yaml
@@ -912,12 +913,19 @@ JS = """
 """
 
 
+def update_text(build_date: dt.date | None) -> str:
+    """Time of the update in Budapest, so a visitor can tell how fresh the counts are."""
+    if build_date is not None:
+        return build_date.isoformat()
+    return dt.datetime.now(ZoneInfo("Europe/Budapest")).strftime("%Y-%m-%d, %H:%M") + " (Budapest time)"
+
+
 def render(data_dir: Path, cfg: dict, build_date: dt.date | None = None) -> str:
     m = Model(data_dir, cfg)
     dcfg = cfg.get("dashboard") or {}
     title = dcfg.get("title", "Readership and downloads")
     subtitle = dcfg.get("subtitle", "")
-    build_date = build_date or dt.datetime.now(dt.timezone.utc).date()
+    updated = update_text(build_date)
     charts: dict = {}
     w = m.window
     body = [
@@ -971,14 +979,15 @@ def render(data_dir: Path, cfg: dict, build_date: dt.date | None = None) -> str:
 <header><div class="wrap">
 <h1>{esc(title)}</h1>
 <p class="subtitle">{esc(subtitle)}</p>
-<p class="updated">Updated {build_date.isoformat()} &middot; {latest_text}</p>
+<p class="updated">Updated {updated} &middot; {latest_text}</p>
 <nav>{nav}</nav>
 </div></header>
 <main class="wrap">
 {''.join(body)}
 </main>
 <footer><div class="wrap">
-<p>Last update: {build_date.isoformat()}. Figures are refreshed once a day. Sources:</p>
+<p>Last update: {updated}. Visits to the online books and websites are refreshed several times a day, all other
+figures once a day; the count of the current day is not final. Sources:</p>
 <ul>{sources}</ul>
 <p>PyPI history covers the last 180 days before tracking began; GitHub traffic is kept for 14 days by GitHub and
 is accumulated here from the first collection onwards.</p>
