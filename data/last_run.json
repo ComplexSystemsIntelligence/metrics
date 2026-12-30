@@ -1,13 +1,12 @@
 {
  "_run": {
-  "date": "2026-12-29",
-  "partial": "2026-12-30T02:42:42+00:00",
-  "started": "2026-12-29T04:14:08+00:00"
+  "date": "2026-12-30",
+  "started": "2026-12-30T11:53:22+00:00"
  },
  "conda": {
   "added": 0,
   "rows": 0,
-  "seconds": 10.9,
+  "seconds": 12.7,
   "status": "ok",
   "updated": 0
  },
@@ -16,65 +15,65 @@
   "status": "ok"
  },
  "ga4": {
-  "added": 80,
-  "rows": 202,
-  "seconds": 2.0,
+  "added": 102,
+  "rows": 216,
+  "seconds": 1.8,
   "status": "ok",
-  "updated": 18
+  "updated": 16
  },
  "github_public": {
   "added": 356,
   "rows": 356,
-  "seconds": 21.8,
+  "seconds": 25.7,
   "status": "ok",
   "updated": 0
  },
  "github_traffic": {
-  "added": 454,
-  "rows": 2874,
-  "seconds": 29.2,
+  "added": 702,
+  "rows": 2814,
+  "seconds": 37.0,
   "status": "ok",
   "updated": 0
  },
  "goatcounter": {
-  "added": 301,
-  "rows": 4295,
-  "seconds": 22.0,
+  "added": 186,
+  "rows": 4481,
+  "seconds": 29.5,
   "status": "ok",
-  "updated": 7
+  "updated": 15
  },
  "pypi": {
-  "added": 16,
-  "rows": 412,
-  "seconds": 23.1,
+  "added": 15,
+  "rows": 427,
+  "seconds": 24.1,
   "status": "ok",
   "updated": 0
  },
  "search_console": {
-  "added": 258,
-  "rows": 3018,
-  "seconds": 3.1,
+  "added": 474,
+  "rows": 3183,
+  "seconds": 2.1,
   "status": "ok",
-  "updated": 60
+  "updated": 74
  },
  "tracking": {
   "added": 119,
   "rows": 119,
-  "seconds": 14.0,
+  "seconds": 15.9,
   "status": "ok",
   "updated": 0
  },
  "youtube": {
   "added": 215,
   "rows": 215,
-  "seconds": 0.5,
+  "seconds": 0.6,
   "status": "ok",
   "updated": 0
  },
  "zenodo": {
   "added": 224,
   "rows": 224,
-  "seconds": 12.4,
+  "seconds": 3.0,
   "status": "ok",
   "updated": 0
  }
