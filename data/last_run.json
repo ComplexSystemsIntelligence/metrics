@@ -1,7 +1,7 @@
 {
  "_run": {
   "date": "2026-12-30",
-  "partial": "2026-12-30T19:32:26+00:00",
+  "partial": "2026-12-31T01:03:35+00:00",
   "started": "2026-12-30T11:53:22+00:00"
  },
  "conda": {
@@ -37,11 +37,11 @@
   "updated": 0
  },
  "goatcounter": {
-  "added": 420,
-  "rows": 4901,
-  "seconds": 43.4,
+  "added": 568,
+  "rows": 4862,
+  "seconds": 58.6,
   "status": "ok",
-  "updated": 27
+  "updated": 62
  },
  "pypi": {
   "added": 15,
