@@ -440,3 +440,16 @@ date,source,item,dim,metric,value
 2026-12-30,pypi,pysoftsensor,,downloads,1
 2026-12-30,pypi,srdkit,,downloads,2
 2026-12-30,pypi,visibgraph,,downloads,1
+2026-12-31,pypi,alarmkit,,downloads,5
+2026-12-31,pypi,biclustkit,,downloads,2
+2026-12-31,pypi,cocross,,downloads,1
+2026-12-31,pypi,datareconciliation,,downloads,2
+2026-12-31,pypi,fuzzyclust,,downloads,4
+2026-12-31,pypi,fuzzymbc,,downloads,6
+2026-12-31,pypi,hingekit,,downloads,4
+2026-12-31,pypi,mvtsa,,downloads,3
+2026-12-31,pypi,nocad,,downloads,2
+2026-12-31,pypi,pysoftsensor,,downloads,2
+2026-12-31,pypi,srdkit,,downloads,2
+2026-12-31,pypi,survml,,downloads,2
+2026-12-31,pypi,visibgraph,,downloads,2
