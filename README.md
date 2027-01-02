@@ -1,14 +1,14 @@
 # Readership and download monitor
 
 A small, self-maintaining monitor for the books, Python packages and website of
-the Complex Systems Intelligence group. A GitHub Actions workflow runs every
-two hours. Once a day it collects download and readership figures from nine
+the Complex Systems Intelligence group. A GitHub Actions workflow is due every
+hour. Once a day it collects download and readership figures from nine
 sources and checks that every GitHub Pages site is actually measured; in
 between it refreshes only the visit counts from GoatCounter
 (`collect.py --auto`). The figures are stored as tidy CSV files in `data/` and
 rendered into a static dashboard in `docs/`, which GitHub Pages serves. GitHub
-may start scheduled runs late; the first run after a missed daily collection
-makes up for it.
+starts scheduled runs late and drops most of them, so expect a few updates a
+day; the first run after a missed daily collection makes up for it.
 
 Nothing is hard-coded per product: every run lists the public repositories of
 the `ComplexSystemsIntelligence` account (forks and this `metrics` repository

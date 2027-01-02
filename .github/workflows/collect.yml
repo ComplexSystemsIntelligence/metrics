@@ -2,8 +2,9 @@ name: Collect metrics
 
 on:
   schedule:
-    # Every two hours; collect.py --auto collects everything once a day and only the visit counts in between.
-    - cron: '17 */2 * * *'
+    # Every hour; collect.py --auto collects everything once a day and only the visit counts in between.
+    # GitHub drops most scheduled runs (a two-hourly schedule gave three a day), so ask more often than needed.
+    - cron: '17 * * * *'
   workflow_dispatch:
 
 permissions:

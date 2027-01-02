@@ -112,3 +112,15 @@ def test_total_only_website_has_no_page_figures(tmp_path, sample_dir):
     assert 'id="ts-website1"' in html and "12 in the last" in html and "Counting began on 2026-12-12" in html
     assert "Top pages" not in html and "/balatonecho" not in html
     assert site not in {p["item"] for p in m.products()}
+
+
+def test_running_day_is_not_joined_to_the_line():
+    days = pd.date_range("2026-12-30", "2027-01-02")
+    series = {"Visits": pd.Series([16, 8, 4, 0], index=days)}
+    spec, running = bd.visits_chart(series, pd.Timestamp("2027-01-02"))
+    line, point = spec["data"]
+    assert running and line["x"][-1] == "2027-01-01" and line["y"] == [16, 8, 4]
+    assert point["x"] == ["2027-01-02"] and point["y"] == [0] and point["marker"]["symbol"] == "circle-open"
+    spec, running = bd.visits_chart(series, pd.Timestamp("2027-01-03"))      # every day is over
+    assert not running and len(spec["data"]) == 1 and spec["data"][0]["y"] == [16, 8, 4, 0]
+    assert bd.visits_chart({}, pd.Timestamp("2027-01-03")) == (None, False)

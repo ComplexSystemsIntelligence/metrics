@@ -424,6 +424,37 @@ def single_series_chart(series: dict[str, pd.Series], ytitle: str) -> dict | Non
     return {"data": traces, "layout": layout}
 
 
+def local_today() -> pd.Timestamp:
+    """The running day in Budapest, the time zone of the GoatCounter account."""
+    return pd.Timestamp(dt.datetime.now(ZoneInfo("Europe/Budapest")).date())
+
+
+def visits_chart(series: dict[str, pd.Series], today: pd.Timestamp) -> tuple[dict | None, bool]:
+    """Daily visits; the running day is an open circle that is not joined to the line.
+
+    Joined to the line, a day that has just begun looked as if the visits had
+    collapsed or the counter had stopped.
+    """
+    spec = single_series_chart(series, "Visits per day")
+    if not spec:
+        return None, False
+    key = today.strftime("%Y-%m-%d")
+    open_points = []
+    for trace in spec["data"]:
+        trace["mode"] = "lines+markers"     # a first single day would be invisible as a line
+        if key in trace["x"]:
+            i = trace["x"].index(key)
+            y = trace["y"][i]
+            trace["x"], trace["y"] = trace["x"][:i], trace["y"][:i]
+            open_points.append({"type": "scatter", "mode": "markers", "name": trace["name"], "x": [key], "y": [y],
+                                "showlegend": False, "cliponaxis": False,
+                                "marker": {"symbol": "circle-open", "size": 9,
+                                           "line": {"width": 2}, "color": trace["line"]["color"]},
+                                "hovertemplate": "%{y:,.0f} so far today<extra>" + html.escape(trace["name"]) + "</extra>"})
+    spec["data"] += open_points
+    return spec, bool(open_points)
+
+
 def hbar(labels: list[str], values: list[float], height: int | None = None, xtitle: str = "") -> dict:
     lab = list(reversed(labels))
     val = list(reversed(values))
@@ -747,6 +778,9 @@ def render_videos(m: Model, charts: dict) -> str:
     return "".join(parts)
 
 
+RUNNING_DAY = "The open circle is today so far. "
+
+
 def site_page_name(path: str, prefix: str) -> str:
     """Readable page address on the website itself: /macroscope/hu/orszag/HU -> /hu/orszag/HU"""
     p = "/" + prefix.strip("/")
@@ -759,24 +793,24 @@ def render_website(m: Model, s: dict, charts: dict, idx: int) -> str:
         return empty_note()
     v = v[v["date"] >= v.loc[v["value"] > 0, "date"].min()]    # zeros before the counter was installed
     if s.get("total_only"):     # the website sends one shared path, so there is nothing to break down
-        spec = single_series_chart({"Visits": daily_series(v)}, "Visits per day")
-        for trace in spec["data"]:
-            trace["mode"] = "lines+markers"
+        spec, running = visits_chart({"Visits": daily_series(v)}, local_today())
         n = v.loc[v["date"] > m.end - pd.Timedelta(days=m.window), "value"].sum()
         return ('<div class="card"><h3>Visits per day</h3>'
                 + chart_div(f"ts-website{idx}", spec, charts,
                             f"Daily visits to {esc(s['label'])}, all pages together; {fmt_int(n)} in the last {m.window} days. "
-                            f"Counting began on {v['date'].min().strftime('%Y-%m-%d')}.") + "</div>")
+                            "A visitor counts once in eight hours, however many pages are opened. "
+                            + (RUNNING_DAY if running else "")
+                            + f"Counting began on {v['date'].min().strftime('%Y-%m-%d')}.") + "</div>")
     v = v.assign(page=[site_page_name(p, s["prefix"]) for p in v["dim"]])
     lang = {"hu": "Hungarian", "en": "English"}
     v = v.assign(lang=[lang.get(p.strip("/").split("/")[0], "Other") for p in v["page"]])
     series = {k: daily_series(g) for k, g in v.groupby("lang")}
-    spec = single_series_chart(series, "Visits per day")
-    for trace in spec["data"]:
-        trace["mode"] = "lines+markers"     # a first single day would be invisible as a line
+    spec, running = visits_chart(series, local_today())
     out = ['<div class="card"><h3>Visits per day</h3>'
            + chart_div(f"ts-website{idx}", spec, charts,
-                       f"Daily visits to {esc(s['label'])} by page language. Counting began on "
+                       f"Daily visits to {esc(s['label'])} by page language. "
+                       "A visitor counts once in eight hours on each page. "
+                       + (RUNNING_DAY if running else "") + "Counting began on "
                        f"{v['date'].min().strftime('%Y-%m-%d')}.") + "</div>"]
     recent = v[v["date"] > m.end - pd.Timedelta(days=m.window)]
     top = recent.groupby("page")["value"].sum()
