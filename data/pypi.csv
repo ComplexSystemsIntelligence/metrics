@@ -453,3 +453,16 @@ date,source,item,dim,metric,value
 2026-12-31,pypi,srdkit,,downloads,2
 2026-12-31,pypi,survml,,downloads,2
 2026-12-31,pypi,visibgraph,,downloads,2
+2027-01-01,pypi,alarmkit,,downloads,1
+2027-01-01,pypi,biclustkit,,downloads,2
+2027-01-01,pypi,cocross,,downloads,1
+2027-01-01,pypi,datareconciliation,,downloads,3
+2027-01-01,pypi,fuzzyclust,,downloads,2
+2027-01-01,pypi,fuzzymbc,,downloads,3
+2027-01-01,pypi,hingekit,,downloads,1
+2027-01-01,pypi,mvtsa,,downloads,2
+2027-01-01,pypi,nocad,,downloads,2
+2027-01-01,pypi,pysoftsensor,,downloads,4
+2027-01-01,pypi,srdkit,,downloads,1
+2027-01-01,pypi,survml,,downloads,3
+2027-01-01,pypi,visibgraph,,downloads,1
