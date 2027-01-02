@@ -6444,8 +6444,8 @@ date,source,item,dim,metric,value
 2026-12-31,search_console,abonyilab.com,which providers offer machine-learning-based soft sensors for bioprocess control?,query_impressions,3
 2026-12-31,search_console,abonyilab.com,which providers offer machine-learning-based soft sensors for bioprocess control?,query_position,9
 2027-01-01,search_console,abonyilab.com,,clicks,1
-2027-01-01,search_console,abonyilab.com,,impressions,219
-2027-01-01,search_console,abonyilab.com,,position,14.4977
+2027-01-01,search_console,abonyilab.com,,impressions,224
+2027-01-01,search_console,abonyilab.com,,position,14.5134
 2027-01-01,search_console,abonyilab.com,abonyi jános,query_clicks,0
 2027-01-01,search_console,abonyilab.com,abonyi jános,query_impressions,1
 2027-01-01,search_console,abonyilab.com,abonyi jános,query_position,10
@@ -6492,7 +6492,7 @@ date,source,item,dim,metric,value
 2027-01-01,search_console,abonyilab.com,fuzzy model,query_impressions,5
 2027-01-01,search_console,abonyilab.com,fuzzy model,query_position,8.8
 2027-01-01,search_console,abonyilab.com,fuzzy model near me,query_clicks,0
-2027-01-01,search_console,abonyilab.com,fuzzy model near me,query_impressions,1
+2027-01-01,search_console,abonyilab.com,fuzzy model near me,query_impressions,2
 2027-01-01,search_console,abonyilab.com,fuzzy model near me,query_position,4
 2027-01-01,search_console,abonyilab.com,fuzzy modeling,query_clicks,0
 2027-01-01,search_console,abonyilab.com,fuzzy modeling,query_impressions,2
@@ -6528,8 +6528,8 @@ date,source,item,dim,metric,value
 2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/ai-data-science/frequent-itemset-and-association-rule-mining,page_impressions,1
 2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/ai-data-science/frequent-itemset-and-association-rule-mining,page_position,9
 2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/ai-data-science/fuzzy-modeling-and-control,page_clicks,0
-2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/ai-data-science/fuzzy-modeling-and-control,page_impressions,13
-2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/ai-data-science/fuzzy-modeling-and-control,page_position,9.0769
+2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/ai-data-science/fuzzy-modeling-and-control,page_impressions,14
+2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/ai-data-science/fuzzy-modeling-and-control,page_position,8.7143
 2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/ai-data-science/regression,page_clicks,0
 2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/ai-data-science/regression,page_impressions,2
 2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/ai-data-science/regression,page_position,9
@@ -6582,14 +6582,14 @@ date,source,item,dim,metric,value
 2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/optimization/evolutionary-optimization,page_impressions,7
 2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/optimization/evolutionary-optimization,page_position,7.4286
 2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/optimization/multi-objective-optimization,page_clicks,0
-2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/optimization/multi-objective-optimization,page_impressions,24
-2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/optimization/multi-objective-optimization,page_position,20.5833
+2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/optimization/multi-objective-optimization,page_impressions,25
+2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/optimization/multi-objective-optimization,page_position,20.88
 2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/optimization/optimization-under-uncertainty,page_clicks,0
 2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/optimization/optimization-under-uncertainty,page_impressions,11
 2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/optimization/optimization-under-uncertainty,page_position,9.6364
 2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/systems-engineering/alarm-management,page_clicks,0
-2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/systems-engineering/alarm-management,page_impressions,5
-2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/systems-engineering/alarm-management,page_position,10.4
+2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/systems-engineering/alarm-management,page_impressions,6
+2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/systems-engineering/alarm-management,page_position,9.3333
 2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/systems-engineering/cyber-physical-systems-and-industry-4-0,page_clicks,0
 2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/systems-engineering/cyber-physical-systems-and-industry-4-0,page_impressions,4
 2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/systems-engineering/cyber-physical-systems-and-industry-4-0,page_position,11
@@ -6600,8 +6600,11 @@ date,source,item,dim,metric,value
 2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/systems-engineering/process-control,page_impressions,5
 2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/systems-engineering/process-control,page_position,22
 2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/systems-engineering/process-monitoring,page_clicks,0
-2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/systems-engineering/process-monitoring,page_impressions,40
-2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/systems-engineering/process-monitoring,page_position,16.325
+2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/systems-engineering/process-monitoring,page_impressions,41
+2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/systems-engineering/process-monitoring,page_position,16.2927
+2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/systems-engineering/supply-chain-management,page_clicks,0
+2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/systems-engineering/supply-chain-management,page_impressions,1
+2027-01-01,search_console,abonyilab.com,https://www.abonyilab.com/systems-engineering/supply-chain-management,page_position,25
 2027-01-01,search_console,abonyilab.com,in-process monitoring,query_clicks,0
 2027-01-01,search_console,abonyilab.com,in-process monitoring,query_impressions,1
 2027-01-01,search_console,abonyilab.com,in-process monitoring,query_position,12
@@ -6624,7 +6627,7 @@ date,source,item,dim,metric,value
 2027-01-01,search_console,abonyilab.com,multi object optmisation,query_impressions,1
 2027-01-01,search_console,abonyilab.com,multi object optmisation,query_position,23
 2027-01-01,search_console,abonyilab.com,multi objective,query_clicks,0
-2027-01-01,search_console,abonyilab.com,multi objective,query_impressions,2
+2027-01-01,search_console,abonyilab.com,multi objective,query_impressions,3
 2027-01-01,search_console,abonyilab.com,multi objective,query_position,28
 2027-01-01,search_console,abonyilab.com,multi objective algorithm,query_clicks,0
 2027-01-01,search_console,abonyilab.com,multi objective algorithm,query_impressions,2
@@ -6678,8 +6681,8 @@ date,source,item,dim,metric,value
 2027-01-01,search_console,abonyilab.com,process data monitoring,query_impressions,1
 2027-01-01,search_console,abonyilab.com,process data monitoring,query_position,17
 2027-01-01,search_console,abonyilab.com,process monitoring,query_clicks,0
-2027-01-01,search_console,abonyilab.com,process monitoring,query_impressions,22
-2027-01-01,search_console,abonyilab.com,process monitoring,query_position,14.8182
+2027-01-01,search_console,abonyilab.com,process monitoring,query_impressions,23
+2027-01-01,search_console,abonyilab.com,process monitoring,query_position,14.8261
 2027-01-01,search_console,abonyilab.com,process monitoring and measuring,query_clicks,0
 2027-01-01,search_console,abonyilab.com,process monitoring and measuring,query_impressions,1
 2027-01-01,search_console,abonyilab.com,process monitoring and measuring,query_position,11

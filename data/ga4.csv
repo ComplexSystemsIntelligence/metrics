@@ -1901,10 +1901,10 @@ date,source,item,dim,metric,value
 2027-01-01,ga4,abonyilab.com,complexsystemsintelligence.github.io,source_sessions,1
 2027-01-01,ga4,abonyilab.com,google,source_sessions,1
 2027-01-01,ga4,abonyilab.com,scholar.google.com,source_sessions,1
-2027-01-02,ga4,abonyilab.com,,active_users,12
-2027-01-02,ga4,abonyilab.com,,pageviews,12
-2027-01-02,ga4,abonyilab.com,,sessions,12
-2027-01-02,ga4,abonyilab.com,(direct),source_sessions,12
+2027-01-02,ga4,abonyilab.com,,active_users,13
+2027-01-02,ga4,abonyilab.com,,pageviews,13
+2027-01-02,ga4,abonyilab.com,,sessions,13
+2027-01-02,ga4,abonyilab.com,(direct),source_sessions,13
 2027-01-02,ga4,abonyilab.com,(not set),source_sessions,1
 2027-01-02,ga4,abonyilab.com,/data-science/time-series-mining,page_users,2
 2027-01-02,ga4,abonyilab.com,/data-science/time-series-mining,page_views,2
@@ -1912,6 +1912,8 @@ date,source,item,dim,metric,value
 2027-01-02,ga4,abonyilab.com,/easy_iec/easy_iec_help/easy_iec_userfun,page_views,1
 2027-01-02,ga4,abonyilab.com,/industry-4-0-5-0/data-sharing-knowledge-graph,page_users,2
 2027-01-02,ga4,abonyilab.com,/industry-4-0-5-0/data-sharing-knowledge-graph,page_views,2
+2027-01-02,ga4,abonyilab.com,/industry-4-0-5-0/i4-0-regional-development-potentials-of-i4-0,page_users,1
+2027-01-02,ga4,abonyilab.com,/industry-4-0-5-0/i4-0-regional-development-potentials-of-i4-0,page_views,1
 2027-01-02,ga4,abonyilab.com,/industry-4-0-5-0/indoor-positioning-systems,page_users,1
 2027-01-02,ga4,abonyilab.com,/industry-4-0-5-0/indoor-positioning-systems,page_views,1
 2027-01-02,ga4,abonyilab.com,/systems-engineering/alarm-management,page_users,2
@@ -1923,4 +1925,5 @@ date,source,item,dim,metric,value
 2027-01-02,ga4,abonyilab.com,/systems-engineering/soft-sensors,page_users,2
 2027-01-02,ga4,abonyilab.com,/systems-engineering/soft-sensors,page_views,2
 2027-01-02,ga4,abonyilab.com,China,country_users,9
+2027-01-02,ga4,abonyilab.com,Singapore,country_users,1
 2027-01-02,ga4,abonyilab.com,United States,country_users,3

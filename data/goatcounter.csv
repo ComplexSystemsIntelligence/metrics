@@ -8795,10 +8795,11 @@ date,source,item,dim,metric,value
 2027-01-02,goatcounter,alarmkit,/alarmkit/book/preface.html,visits,0
 2027-01-02,goatcounter,alarmkit,/alarmkit/choosing.html,visits,0
 2027-01-02,goatcounter,alarmkit,/alarmkit/installation.html,visits,0
-2027-01-02,goatcounter,all,(direct),referrer_visits,1
+2027-01-02,goatcounter,all,(direct),referrer_visits,2
 2027-01-02,goatcounter,all,macroscope.abonyilab.com/hu/fedezd-fel/hany-evre,referrer_visits,1
 2027-01-02,goatcounter,all,www.linkedin.com,referrer_visits,1
-2027-01-02,goatcounter,balatonecho.abonyilab.com,/balatonecho,visits,0
+2027-01-02,goatcounter,balatonecho.abonyilab.com,(direct),referrer_visits,1
+2027-01-02,goatcounter,balatonecho.abonyilab.com,/balatonecho,visits,1
 2027-01-02,goatcounter,biclustkit,/biclustkit,visits,0
 2027-01-02,goatcounter,biclustkit,/biclustkit/auto_examples/06_factors/plot_01_factors.html,visits,0
 2027-01-02,goatcounter,biclustkit,/biclustkit/auto_examples/index.html,visits,0
